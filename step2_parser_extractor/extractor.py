@@ -43,7 +43,7 @@ class AnchorExtractor:
 
     TEXT_EXTENSIONS = {".txt", ".md", ".csv", ".json"}
     HTML_EXTENSIONS = {".html", ".htm"}
-    MOCK_BINARY_EXTENSIONS = {".pdf", ".docx", ".png", ".jpg", ".jpeg", ".bmp", ".gif", ".tif", ".tiff", ".webp"}
+    MOCK_BINARY_EXTENSIONS = {".docx", ".png", ".jpg", ".jpeg", ".bmp", ".gif", ".tif", ".tiff", ".webp"}
 
     def __init__(self, input_path: Path) -> None:
         self.input_path = input_path
@@ -79,6 +79,8 @@ class AnchorExtractor:
             parser = TextOnlyHTMLParser()
             parser.feed(file_path.read_text(encoding="utf-8", errors="ignore"))
             return parser.text()
+        if suffix == ".pdf":
+            return self._extract_pdf(file_path)
         if suffix in self.MOCK_BINARY_EXTENSIONS:
             return self._mock_binary_text(file_path)
         LOGGER.warning("Unsupported extension %s; treating as text", suffix)
@@ -97,27 +99,49 @@ class AnchorExtractor:
             if len(chunk) >= 20
         ]
 
+    def _extract_pdf(self, file_path: Path) -> str:
+        try:
+            import pypdfium2 as pdfium
+            import pytesseract
+
+            pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+            tessdata = str(Path(__file__).resolve().parent.parent / "tessdata")
+
+            pdf = pdfium.PdfDocument(str(file_path))
+            pages_text = []
+            for page in pdf:
+                bitmap = page.render(scale=2.0)
+                image = bitmap.to_pil()
+                text = pytesseract.image_to_string(image, lang="vie", config=f"--tessdata-dir {tessdata}")
+                if text.strip():
+                    pages_text.append(text.strip())
+            LOGGER.info("OCR %s: %d trang", file_path.name, len(pages_text))
+            return "\n\n".join(pages_text)
+        except Exception as exc:
+            LOGGER.warning("PDF OCR thất bại cho %s: %s", file_path, exc)
+            return self._mock_binary_text(file_path)
+
     def _mock_binary_text(self, file_path: Path) -> str:
         suffix = file_path.suffix.lower().lstrip(".")
         return (
-            f"Mock extraction from {file_path.name} ({suffix}). The anchor states that PCCC access controls, "
-            "department approval, and restricted-zone supervision must be preserved in generated documents.\n\n"
-            "General Cleaning may proceed in ordinary areas after work permits are signed, but restricted areas "
-            "require special authorization and documented isolation steps."
+            f"Trích xuất mô phỏng từ {file_path.name} ({suffix}). Tài liệu neo xác nhận rằng các biện pháp kiểm soát PCCC, "
+            "phê duyệt của bộ phận, và giám sát khu vực hạn chế phải được duy trì trong các tài liệu được tạo ra.\n\n"
+            "Vệ sinh chung có thể tiến hành ở các khu vực thông thường sau khi giấy phép làm việc được ký, nhưng các khu vực hạn chế "
+            "yêu cầu ủy quyền đặc biệt và các bước cách ly được lập thành văn bản."
         )
 
     def _mock_anchor_paragraphs(self) -> list[ExtractedParagraph]:
         sample_text = [
-            "PCCC policy requires clear evacuation routes, working extinguishers, posted emergency contacts, and immediate reporting of smoke or ignition risk.",
-            "General Cleaning for office and production areas may be performed during approved work hours using non-flammable materials and signed shift checklists.",
-            "Electrical Maintenance requires lockout, supervisor approval, calibrated tools, and a documented power restoration checklist.",
-            "For Tram_Dien_A, PCCC enforcement is elevated: strictly no unauthorized entry, no stored combustibles, and access must be recorded by Security.",
-            "For Tram_Dien_A, General Cleaning is prohibited unless power shutdown is confirmed and named Electrical personnel perform the work on Day 1.",
-            "Visitor Access must be approved by Security, logged at reception, and matched to a responsible host department.",
-            "Waste Handling must separate ordinary waste, recyclable packaging, and controlled materials before transfer to the external vendor.",
-            "Incident Reporting requires the first observer to notify Security, preserve evidence, and submit a compliance report before the end of shift.",
-            "Work Permit records must include the job owner, hazard controls, required permits, start time, end time, and reviewer signatures.",
-            "Shift Handover must document open risks, locked equipment, temporary bypasses, and pending approvals for the incoming supervisor."
+            "Chính sách nội bộ của VinSmartFuture được ban hành theo quy định của Bộ luật Lao động 2019 và các văn bản hướng dẫn thi hành, nhằm đảm bảo môi trường làm việc chuyên nghiệp và minh bạch cho toàn thể nhân viên.",
+            "Bảng lương VinSmartFuture được xây dựng theo hệ số bậc lương gồm 4 bậc: B1 (12.000.000 VNĐ), B2 (18.000.000 VNĐ), B3 (28.000.000 VNĐ) và M1 (55.000.000 VNĐ), áp dụng thống nhất toàn công ty từ ngày 01/01/2026.",
+            "Tiến độ dự án phải được lập kế hoạch chi tiết với các milestone rõ ràng, quản lý rủi ro định kỳ mỗi sprint, và báo cáo tiến độ gửi Ban Giám đốc vào thứ Sáu hàng tuần.",
+            "Quyết định khen thưởng được ban hành căn cứ vào kết quả đánh giá KPI quý, đóng góp sáng kiến cải tiến, và tham gia tích cực các hoạt động xây dựng văn hóa doanh nghiệp VinSmartFuture.",
+            "Quyết định xử phạt kỷ luật được áp dụng theo Điều 124-127 Bộ luật Lao động 2019, gồm các hình thức: khiển trách, cảnh cáo, tạm đình chỉ công việc, và sa thải trong trường hợp vi phạm nghiêm trọng.",
+            "Đơn tiến cử nhân sự phải nêu rõ năng lực chuyên môn, kết quả công việc trong 12 tháng gần nhất, và cam kết của người tiến cử về tính trung thực và khách quan của thông tin đề xuất.",
+            "Biên bản họp phải ghi đầy đủ thành phần tham dự, nội dung thảo luận, kết luận và phân công công việc, được ký xác nhận bởi chủ trì cuộc họp và thư ký trong vòng 24 giờ sau khi họp.",
+            "Chính sách bảo mật thông tin yêu cầu toàn bộ nhân viên ký cam kết bảo mật khi gia nhập công ty, không chia sẻ tài liệu nội bộ ra ngoài, và báo cáo ngay khi phát hiện rủi ro an ninh thông tin.",
+            "Quy trình tuyển dụng và tiến cử nhân sự tại VinSmartFuture đề cao tính minh bạch, công bằng và dựa trên năng lực; ứng viên được đánh giá qua phỏng vấn kỹ thuật, bài kiểm tra năng lực và phỏng vấn văn hóa.",
+            "Phòng máy chủ (Phong_May_Chu) áp dụng chính sách truy cập nghiêm ngặt: chỉ nhân viên được cấp phép mới được vào, mọi hoạt động phải ghi log, và tất cả thiết bị cá nhân phải được kiểm tra trước khi mang vào."
         ]
         return [
             ExtractedParagraph("built_in_anchor.txt", "txt", index, text)

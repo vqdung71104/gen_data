@@ -97,11 +97,11 @@ class ConfigLoader:
         if int(generation["full_count"]) < int(generation["sample_count"]):
             raise ConfigError("full_count must be greater than or equal to sample_count")
 
-        tram_dien = config.data["restricted_zones"].get("Tram_Dien_A", {})
-        if tram_dien.get("pccc_rule") != "Strictly no unauthorized entry":
-            raise ConfigError("Tram_Dien_A.pccc_rule is not the required hard parameter")
-        if "Only specific electricians" not in tram_dien.get("cleaning_rule", ""):
-            raise ConfigError("Tram_Dien_A.cleaning_rule is not the required hard parameter")
+        phong_may_chu = config.data["restricted_zones"].get("Phong_May_Chu", {})
+        if phong_may_chu.get("pccc_rule") != "Nghiêm cấm truy cập trái phép vào hệ thống máy chủ":
+            raise ConfigError("Phong_May_Chu.pccc_rule is not the required hard parameter")
+        if "Vận hành" not in phong_may_chu.get("authorized_departments", []):
+            raise ConfigError("Phong_May_Chu.authorized_departments must include Vận hành")
 
 
 def build_parser() -> argparse.ArgumentParser:

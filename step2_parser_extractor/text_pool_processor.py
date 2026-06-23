@@ -17,23 +17,22 @@ OUTPUT_ROOT = Path(__file__).resolve().parent.parent / "output"
 
 
 TOPIC_KEYWORDS = {
-    "PCCC": {"pccc", "fire", "smoke", "extinguisher", "evacuation", "combustible"},
-    "General Cleaning": {"cleaning", "clean", "sanitation", "dust", "dry tools"},
-    "Electrical Maintenance": {"electrical", "power", "lockout", "shutdown", "voltage", "isolation"},
-    "Visitor Access": {"visitor", "access", "escort", "reception", "host"},
-    "Emergency Evacuation": {"evacuation", "emergency", "assembly", "alarm"},
-    "Waste Handling": {"waste", "recyclable", "vendor", "disposal"},
-    "Equipment Lockout": {"lockout", "tagout", "locked", "bypass"},
-    "Incident Reporting": {"incident", "reporting", "observer", "evidence"},
-    "Work Permit": {"permit", "approval", "reviewer", "signature"},
-    "Shift Handover": {"handover", "shift", "incoming", "supervisor"},
+    "Chính sách nội bộ": {"chính sách", "nội quy", "quy định", "điều lệ", "hướng dẫn", "quy trình", "ban hành", "nội quy lao động", "quy chế"},
+    "Tiến độ dự án": {"tiến độ", "kế hoạch", "dự án", "deadline", "milestone", "sprint", "giai đoạn", "tiến trình", "kế hoạch dự án"},
+    "Bảng lương": {"lương", "bậc lương", "hệ số", "phụ cấp", "thu nhập", "trả lương", "mức lương", "bảng lương", "lương cơ bản"},
+    "Quyết định khen thưởng": {"khen thưởng", "tuyên dương", "thưởng", "danh hiệu", "chiến sĩ thi đua", "khen ngợi", "vinh danh"},
+    "Quyết định xử phạt": {"xử phạt", "kỷ luật", "vi phạm", "cảnh cáo", "sa thải", "khiển trách", "tạm đình chỉ", "xử lý kỷ luật"},
+    "Đơn tiến cử": {"tiến cử", "đề xuất", "giới thiệu", "ứng viên", "bổ nhiệm", "đề cử", "tiến cử nhân sự"},
+    "Biên bản họp": {"biên bản", "họp", "hội nghị", "thảo luận", "nghị quyết", "kết luận họp", "biên bản cuộc họp"},
 }
 
+DEFAULT_TOPIC = "Chính sách nội bộ"
+
 ZONE_KEYWORDS = {
-    "Tram_Dien_A": {"tram_dien_a", "transformer", "substation", "electrical room", "power shutdown"},
-    "Chemical_Storage": {"chemical", "sds", "spill", "flammable"},
-    "Warehouse_A": {"warehouse", "inventory", "vendor"},
-    "Server_Room": {"server", "network", "data"},
+    "Phong_May_Chu": {"phong_may_chu", "máy chủ", "server", "hạ tầng mạng", "data center", "phòng máy chủ", "network"},
+    "Phong_RnD": {"nghiên cứu", "phát triển", "r&d", "phòng lab", "thí nghiệm", "prototype", "innovation"},
+    "Van_Phong_Chinh": {"văn phòng", "lễ tân", "tiếp khách", "main office", "reception"},
+    "Khu_Luu_Tru": {"lưu trữ", "kho", "tài liệu", "archive", "storage"},
 }
 
 
@@ -81,7 +80,7 @@ class TextPoolProcessor:
 
     def _detect_topic(self, text: str) -> tuple[str, set[str]]:
         lowered = text.lower()
-        best_topic = "Work Permit"
+        best_topic = DEFAULT_TOPIC
         best_matches: set[str] = set()
         for topic, keywords in TOPIC_KEYWORDS.items():
             matches = {word for word in keywords if word.lower() in lowered}

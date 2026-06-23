@@ -52,26 +52,38 @@ class RuleEngine:
             overrides = restricted.get("override_paragraphs", {})
             if department not in authorized:
                 conflict_log.append(
-                    f"{zone}: department '{department}' is not authorized; access language restricted."
+                    f"{zone}: bộ phận '{department}' không có thẩm quyền; nội dung truy cập bị hạn chế."
                 )
             if topic in overrides:
                 selected_text = overrides[topic]
-                conflict_log.append(f"{zone}: topic '{topic}' replaced by restricted-zone override.")
-            elif topic == "General Cleaning" and "PCCC" in restricted.get("pccc_rule", ""):
+                conflict_log.append(f"{zone}: chủ đề '{topic}' được thay thế bởi nội dung ghi đè khu vực hạn chế.")
+            elif topic == "An toàn vệ sinh lao động" and "PCCC" in restricted.get("pccc_rule", ""):
                 selected_text = restricted["cleaning_rule"]
-                conflict_log.append(f"{zone}: cleaning conflict resolved through cleaning_rule.")
+                conflict_log.append(f"{zone}: xung đột vệ sinh được giải quyết thông qua cleaning_rule.")
 
+        company_name = self.config.get("corporation", {}).get("name", "VinSmartFuture")
         sections = [
-            {"heading": "Purpose", "body": selected_text},
             {
-                "heading": "Mandatory Controls",
-                "body": self._controls(topic, department, zone, restricted),
+                "heading": "CHƯƠNG I. NHỮNG QUY ĐỊNH CHUNG",
+                "body": (
+                    f"Điều 1. Mục đích và phạm vi áp dụng\n"
+                    f"Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;\n"
+                    f"Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;\n"
+                    f"Căn cứ yêu cầu hoạt động của {company_name};\n\n"
+                    + selected_text
+                ),
             },
             {
-                "heading": "Evidence and Records",
+                "heading": "CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ",
+                "body": f"Điều 2. {topic}\n" + self._controls(topic, department, zone, restricted),
+            },
+            {
+                "heading": "CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH",
                 "body": (
-                    "The responsible supervisor must retain permits, attendance logs, photographs where relevant, "
-                    "and reviewer signatures under the configured retention policy."
+                    f"Điều 3. Hiệu lực thi hành\n"
+                    f"Quy định này có hiệu lực kể từ ngày ký ban hành và thay thế các văn bản trước đó cùng nội dung. "
+                    f"Mọi thành viên bộ phận {department} có trách nhiệm nghiên cứu, nắm vững và thi hành đúng quy định này. "
+                    f"Trưởng bộ phận {department} chịu trách nhiệm tổ chức triển khai và kiểm tra việc thực hiện."
                 ),
             },
         ]
@@ -89,20 +101,68 @@ class RuleEngine:
         if topic_matches:
             return topic_matches[0]
         return (
-            f"{topic} shall be performed according to approved work hours, documented permits, "
-            "department supervision, and immediate escalation of unsafe conditions."
+            f"{topic} phải được thực hiện theo giờ làm việc được phê duyệt, giấy phép đã lập thành văn bản, "
+            "giám sát của bộ phận, và báo cáo ngay lập tức các điều kiện không an toàn."
         )
 
     def _controls(self, topic: str, department: str, zone: str, restricted: dict[str, Any] | None) -> str:
+        ref = self.config.get("reference_data", {})
+        employees = ref.get("employees", [])
+        projects = ref.get("projects", [])
+        salary_bands = ref.get("salary_bands", {})
+        ceo = ref.get("ceo", "Giám đốc")
+
+        pick_idx = (hash(department + zone) & 0xFFFF) % max(len(employees), 1)
+        proj_idx = (hash(topic + department) & 0xFFFF) % max(len(projects), 1)
+        emp = employees[pick_idx % len(employees)] if employees else {}
+        proj = projects[proj_idx % len(projects)] if projects else {}
+
         if restricted:
             permits = ", ".join(restricted.get("required_permits", []))
             return (
-                f"{department} must confirm authorization for {zone}, obtain {permits}, "
-                f"and apply the hard rule: {restricted.get('pccc_rule')}."
+                f"{department} phải xác nhận thẩm quyền truy cập {zone}, xuất trình {permits}, "
+                f"và tuân thủ quy tắc bắt buộc: {restricted.get('pccc_rule')}.\n"
+                f"Nhân viên phụ trách: {emp.get('name', '')} (Mã: {emp.get('id', '')})."
             )
+
+        if topic == "Bảng lương":
+            bands_text = "; ".join(f"{k}: {v}" for k, v in salary_bands.items())
+            return (
+                f"{department} thực hiện chi trả lương theo bảng hệ số lương VinSmartFuture:\n"
+                f"{bands_text}.\n"
+                f"Lương được thanh toán vào ngày 15 hàng tháng qua tài khoản ngân hàng đăng ký. "
+                f"Mọi thắc mắc về lương liên hệ bộ phận Tài chính."
+            )
+
+        if topic == "Tiến độ dự án":
+            return (
+                f"{department} chịu trách nhiệm triển khai: {proj.get('name', 'dự án')} "
+                f"(Mã: {proj.get('code', '')}, PM: {proj.get('pm', '')}, Deadline: {proj.get('deadline', '')}).\n"
+                f"Báo cáo tiến độ hàng tuần nộp cho {ceo} trước 17h thứ Sáu. "
+                f"Mọi rủi ro ảnh hưởng deadline phải escalate ngay trong 24 giờ."
+            )
+
+        if topic in ("Quyết định khen thưởng", "Quyết định xử phạt"):
+            action = "được khen thưởng" if "khen" in topic else "bị xem xét xử lý"
+            return (
+                f"Căn cứ kết quả đánh giá hiệu suất, nhân viên {emp.get('name', '')} "
+                f"(Mã NV: {emp.get('id', '')}, Chức danh: {emp.get('title', '')}, Bộ phận: {emp.get('dept', department)}) "
+                f"{action} theo quyết định của {ceo}.\n"
+                f"Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự."
+            )
+
+        if topic == "Đơn tiến cử":
+            return (
+                f"Người tiến cử thuộc bộ phận {department} đề xuất nhân sự {emp.get('name', '')} "
+                f"(Mã: {emp.get('id', '')}) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn "
+                f"và kết quả công tác trong 12 tháng gần nhất.\n"
+                f"Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình {ceo} phê duyệt."
+            )
+
         return (
-            f"{department} owns first-line compliance for {topic} at {zone}. "
-            "Any deviation requires supervisor approval before work continues."
+            f"{department} chịu trách nhiệm tuyến đầu về '{topic}' tại khu vực {zone}. "
+            f"Mọi sai lệch so với quy định phải được trưởng bộ phận phê duyệt trước khi thực hiện. "
+            f"Hồ sơ tài liệu được lưu giữ tối thiểu 7 năm theo chính sách lưu trữ của VinSmartFuture."
         )
 
 
@@ -117,12 +177,12 @@ class MatrixGenerator:
     def generate(self, count: int) -> list[MatrixDocument]:
         documents: list[MatrixDocument] = []
         matrix = itertools.product(
-            self.config["topics"],
             self.config["departments"],
             self.config["floors"],
             self.config["zones"],
+            self.config["topics"],
         )
-        for index, (topic, department, floor, zone) in enumerate(matrix, start=1):
+        for index, (department, floor, zone, topic) in enumerate(matrix, start=1):
             if len(documents) >= count:
                 break
             document_id = f"{self.config['formatting']['document_prefix']}-{index:04d}"
@@ -131,7 +191,7 @@ class MatrixGenerator:
             documents.append(
                 MatrixDocument(
                     document_id=document_id,
-                    title=f"{topic} Procedure - {department} - {zone}",
+                    title=f"VSF-DOC-{index:04d} | {topic} — {department}",
                     topic=topic,
                     department=department,
                     floor=floor,

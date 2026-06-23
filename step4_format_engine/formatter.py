@@ -8,7 +8,6 @@ import csv
 import html
 import json
 import logging
-import shutil
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -27,11 +26,14 @@ class DocumentFormatter:
 
     def render_all(self, limit: int | None = None) -> int:
         payloads = self._load_payloads(limit)
-        if self.output_dir.exists():
-            shutil.rmtree(self.output_dir)
         self.output_dir.mkdir(parents=True, exist_ok=True)
-        for payload in payloads:
-            self._render_payload(payload)
+        half = len(payloads) // 2
+        for i, payload in enumerate(payloads):
+            base = self.output_dir / payload["document_id"]
+            if i < half:
+                self._write_pdf(base.with_suffix(".pdf"), payload)
+            else:
+                self._write_md(base.with_suffix(".md"), payload)
         return len(payloads)
 
     def _load_payloads(self, limit: int | None) -> list[dict[str, Any]]:
@@ -41,19 +43,6 @@ class DocumentFormatter:
         if not files:
             raise FileNotFoundError(f"No matrix payloads found in {self.payload_dir}")
         return [json.loads(path.read_text(encoding="utf-8")) for path in files]
-
-    def _render_payload(self, payload: dict[str, Any]) -> None:
-        base = self.output_dir / payload["document_id"]
-        self._write_txt(base.with_suffix(".txt"), payload)
-        self._write_md(base.with_suffix(".md"), payload)
-        self._write_html(base.with_suffix(".html"), payload)
-        self._write_html(base.with_suffix(".htm"), payload)
-        self._write_csv(base.with_suffix(".csv"), payload)
-        self._write_xlsx(base.with_suffix(".xlsx"), payload)
-        self._write_xls(base.with_suffix(".xls"), payload)
-        self._write_docx(base.with_suffix(".docx"), payload)
-        self._write_pptx(base.with_suffix(".pptx"), payload)
-        self._write_pdf(base.with_suffix(".pdf"), payload)
 
     def _plain_lines(self, payload: dict[str, Any]) -> list[str]:
         lines = [
@@ -217,26 +206,98 @@ class DocumentFormatter:
         try:
             from reportlab.lib.pagesizes import A4
             from reportlab.pdfgen import canvas
+            from reportlab.pdfbase import pdfmetrics
+            from reportlab.pdfbase.ttfonts import TTFont
         except ImportError:
             path.write_text("Format: PDF fallback\n" + "\n".join(self._plain_lines(payload)), encoding="utf-8")
             return
+
+        _FONTS_REGISTERED = getattr(self, "_fonts_registered", False)
+        if not _FONTS_REGISTERED:
+            pdfmetrics.registerFont(TTFont("Arial", r"C:\Windows\Fonts\arial.ttf"))
+            pdfmetrics.registerFont(TTFont("Arial-Bold", r"C:\Windows\Fonts\arialbd.ttf"))
+            self._fonts_registered = True
+
+        header_img_path = self._make_header_image()
         pdf = canvas.Canvas(str(path), pagesize=A4)
         width, height = A4
-        y = height - 50
-        pdf.setFont("Helvetica-Bold", 14)
-        pdf.drawString(40, y, payload["title"][:90])
-        y -= 28
-        pdf.setFont("Helvetica", 9)
-        for line in self._wrap_lines(self._plain_lines(payload), 105):
+
+        pdf.drawImage(header_img_path, 0, height - 80, width=width, height=80)
+
+        pdf.setFont("Arial-Bold", 13)
+        y = height - 100
+        title = payload["title"]
+        for chunk in self._wrap_lines([title], 85):
+            pdf.drawString(40, y, chunk)
+            y -= 18
+        y -= 6
+
+        pdf.setFont("Arial", 9)
+        meta = (
+            f"Phòng ban: {payload['department']}  |  Khu vực: {payload['zone']}  |  "
+            f"Tầng: {payload['floor']}  |  Rev: {payload['revision']}"
+        )
+        pdf.drawString(40, y, meta[:120])
+        y -= 20
+
+        pdf.setStrokeColorRGB(0, 0.2, 0.4)
+        pdf.line(40, y, width - 40, y)
+        y -= 14
+
+        pdf.setFont("Arial", 9)
+        content_lines: list[str] = []
+        for section in payload["sections"]:
+            content_lines.append(section["heading"])
+            content_lines.append("")
+            content_lines.extend(section["body"].split("\n"))
+            content_lines.append("")
+        if payload.get("conflict_log"):
+            content_lines.append("Ghi chú xử lý xung đột:")
+            content_lines.extend(f"  - {e}" for e in payload["conflict_log"])
+            content_lines.append("")
+
+        for line in self._wrap_lines(content_lines, 100):
             if y < 50:
-                pdf.drawString(40, 25, self.config["formatting"]["footer_text"])
+                pdf.drawString(40, 30, self.config["formatting"]["footer_text"])
                 pdf.showPage()
-                y = height - 50
-                pdf.setFont("Helvetica", 9)
+                pdf.drawImage(header_img_path, 0, height - 80, width=width, height=80)
+                y = height - 100
+                pdf.setFont("Arial", 9)
+            is_heading = line.startswith("CHƯƠNG")
+            if is_heading:
+                pdf.setFont("Arial-Bold", 10)
             pdf.drawString(40, y, line)
+            if is_heading:
+                pdf.setFont("Arial", 9)
             y -= 14
-        pdf.drawString(40, 25, self.config["formatting"]["footer_text"])
+
+        pdf.drawString(40, 30, self.config["formatting"]["footer_text"])
         pdf.save()
+
+    def _make_header_image(self) -> str:
+        import os
+        import tempfile
+        cache = getattr(self, "_header_img_path", None)
+        if cache and os.path.exists(cache):
+            return cache
+        try:
+            from PIL import Image, ImageDraw
+        except ImportError:
+            tmp = tempfile.NamedTemporaryFile(suffix=".png", delete=False)
+            tmp.close()
+            self._header_img_path = tmp.name
+            return tmp.name
+        corp = self.config.get("corporation", {})
+        img = Image.new("RGB", (842, 80), color=(0, 51, 102))
+        draw = ImageDraw.Draw(img)
+        draw.text((20, 12), corp.get("name", "VinSmartFuture"), fill=(255, 255, 255))
+        draw.text((20, 46), corp.get("headquarters", ""), fill=(180, 210, 240))
+        draw.text((620, 12), corp.get("short_name", "VSF"), fill=(255, 220, 0))
+        tmp = tempfile.NamedTemporaryFile(suffix=".png", delete=False)
+        img.save(tmp.name)
+        tmp.close()
+        self._header_img_path = tmp.name
+        return tmp.name
 
     def _wrap_lines(self, lines: Iterable[str], width: int) -> Iterable[str]:
         for line in lines:

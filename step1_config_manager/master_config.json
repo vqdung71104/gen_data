@@ -1,58 +1,55 @@
 {
   "corporation": {
-    "name": "Northstar Facilities Manufacturing JSC",
-    "short_name": "Northstar FM",
-    "registration_id": "NSFM-2026-REG-001",
-    "headquarters": "Lot A12, Eastern Industrial Park, Ho Chi Minh City",
-    "document_owner": "Corporate Compliance Office",
-    "timezone": "Asia/Saigon"
+    "name": "Công ty Cổ phần Công nghệ VinSmartFuture",
+    "short_name": "VinSmartFuture",
+    "registration_id": "VSF-2026-REG-001",
+    "headquarters": "Tầng 18-20, Tòa nhà VinOffice, 72A Nguyễn Trãi, Thanh Xuân, Hà Nội",
+    "document_owner": "Phòng Nhân sự & Pháp lý",
+    "timezone": "Asia/Ho_Chi_Minh"
   },
   "work_hours": {
     "weekday_start": "08:00",
     "weekday_end": "17:30",
     "overtime_requires_approval": true,
-    "maintenance_window": "Sunday 06:00-12:00"
+    "maintenance_window": "Chủ nhật 06:00-12:00"
   },
   "departments": [
-    "Operations",
-    "Maintenance",
-    "Electrical",
-    "Security",
-    "Warehouse",
-    "Human Resources",
-    "Compliance",
-    "Production",
-    "Quality Control",
-    "Administration"
+    "Kỹ thuật phần mềm",
+    "Kỹ thuật phần cứng",
+    "Nghiên cứu & Phát triển",
+    "Kinh doanh",
+    "Nhân sự",
+    "Tài chính",
+    "Pháp lý & Tuân thủ",
+    "Hành chính",
+    "Kiểm soát chất lượng",
+    "Vận hành"
   ],
   "floors": [
-    "Ground Floor",
-    "Floor 1",
-    "Floor 2",
-    "Floor 3",
-    "Roof Utility Level"
+    "Tầng 18",
+    "Tầng 19",
+    "Tầng 20",
+    "Tầng kỹ thuật",
+    "Tầng trệt"
   ],
   "zones": [
-    "Lobby",
-    "Production_Line_1",
-    "Production_Line_2",
-    "Warehouse_A",
-    "Chemical_Storage",
-    "Tram_Dien_A",
-    "Server_Room",
-    "Roof_Pump_Area"
+    "Van_Phong_Chinh",
+    "Phong_RnD",
+    "Phong_May_Chu",
+    "Khu_Ky_Thuat",
+    "Phong_Hop_Lon",
+    "Khu_Kinh_Doanh",
+    "Khu_Hanh_Chinh",
+    "Khu_Luu_Tru"
   ],
   "topics": [
-    "PCCC",
-    "General Cleaning",
-    "Electrical Maintenance",
-    "Visitor Access",
-    "Emergency Evacuation",
-    "Waste Handling",
-    "Equipment Lockout",
-    "Incident Reporting",
-    "Work Permit",
-    "Shift Handover"
+    "Chính sách nội bộ",
+    "Tiến độ dự án",
+    "Bảng lương",
+    "Quyết định khen thưởng",
+    "Quyết định xử phạt",
+    "Đơn tiến cử",
+    "Biên bản họp"
   ],
   "policy_parameters": {
     "late_submission_fine_vnd": 500000,
@@ -61,80 +58,66 @@
     "document_retention_years": 7,
     "mandatory_training_frequency_days": 180
   },
+  "reference_data": {
+    "ceo": "Nguyễn Minh Khoa",
+    "office_address": "Tầng 18-20, Tòa nhà VinOffice, 72A Nguyễn Trãi, Thanh Xuân, Hà Nội",
+    "employees": [
+      {"id": "VSF-NV-001", "name": "Trần Văn An", "title": "Kỹ sư phần mềm cấp cao", "dept": "Kỹ thuật phần mềm", "band": "B3"},
+      {"id": "VSF-NV-002", "name": "Lê Thị Bình", "title": "Quản lý dự án", "dept": "Nghiên cứu & Phát triển", "band": "M1"},
+      {"id": "VSF-NV-003", "name": "Phạm Quốc Hùng", "title": "Kỹ sư phần cứng", "dept": "Kỹ thuật phần cứng", "band": "B2"},
+      {"id": "VSF-NV-004", "name": "Nguyễn Thị Lan", "title": "Chuyên viên nhân sự", "dept": "Nhân sự", "band": "B1"},
+      {"id": "VSF-NV-005", "name": "Đỗ Văn Minh", "title": "Giám đốc kinh doanh", "dept": "Kinh doanh", "band": "M1"},
+      {"id": "VSF-NV-006", "name": "Hoàng Thị Mai", "title": "Chuyên viên tài chính", "dept": "Tài chính", "band": "B2"},
+      {"id": "VSF-NV-007", "name": "Vũ Đức Thắng", "title": "Kỹ sư QA", "dept": "Kiểm soát chất lượng", "band": "B1"},
+      {"id": "VSF-NV-008", "name": "Bùi Thị Hoa", "title": "Chuyên viên pháp lý", "dept": "Pháp lý & Tuân thủ", "band": "B3"}
+    ],
+    "projects": [
+      {"code": "VSF-PRJ-2026-01", "name": "Hệ thống ERP nội bộ", "deadline": "30/09/2026", "pm": "Lê Thị Bình"},
+      {"code": "VSF-PRJ-2026-02", "name": "Nền tảng IoT thông minh", "deadline": "31/12/2026", "pm": "Trần Văn An"},
+      {"code": "VSF-PRJ-2026-03", "name": "Ứng dụng di động VSF Pay", "deadline": "30/06/2026", "pm": "Đỗ Văn Minh"}
+    ],
+    "salary_bands": {
+      "B1": "12.000.000 VNĐ",
+      "B2": "18.000.000 VNĐ",
+      "B3": "28.000.000 VNĐ",
+      "M1": "55.000.000 VNĐ"
+    }
+  },
   "restricted_zones": {
-    "Tram_Dien_A": {
-      "description": "Primary transformer substation and high-voltage isolation room.",
+    "Phong_May_Chu": {
+      "description": "Phòng máy chủ và hạ tầng mạng lõi của VinSmartFuture.",
       "authorized_departments": [
-        "Electrical",
-        "Maintenance",
-        "Compliance"
+        "Kỹ thuật phần mềm",
+        "Vận hành",
+        "Pháp lý & Tuân thủ"
       ],
       "required_permits": [
-        "Electrical Isolation Permit",
-        "Confined Access Log",
-        "PCCC Hot Work Clearance"
+        "Phiếu đăng ký truy cập máy chủ",
+        "Nhật ký truy cập có phê duyệt",
+        "Biên bản bàn giao thiết bị"
       ],
-      "pccc_rule": "Strictly no unauthorized entry",
-      "cleaning_rule": "Only specific electricians can clean on Day 1 after power shutdown",
+      "pccc_rule": "Nghiêm cấm truy cập trái phép vào hệ thống máy chủ",
+      "cleaning_rule": "Chỉ nhân viên Vận hành được chỉ định mới được vệ sinh phòng máy chủ sau khi xác nhận tắt thiết bị không cần thiết",
       "override_paragraphs": {
-        "PCCC": "For Tram_Dien_A, PCCC enforcement is elevated: strictly no unauthorized entry, no stored combustibles, and all access must be logged by Security and Electrical supervisors before doors are opened.",
-        "General Cleaning": "General cleaning does not apply inside Tram_Dien_A. Only named Electrical personnel may clean on Day 1 after a verified power shutdown, using dry tools and an approved isolation checklist.",
-        "Visitor Access": "Visitors are prohibited from Tram_Dien_A unless the Compliance Office issues a written exception and an Electrical supervisor escorts the visit."
-      }
-    },
-    "Chemical_Storage": {
-      "description": "Controlled chemical inventory and spill-response area.",
-      "authorized_departments": [
-        "Warehouse",
-        "Compliance",
-        "Quality Control"
-      ],
-      "required_permits": [
-        "Chemical Handling Permit",
-        "SDS Review Record"
-      ],
-      "pccc_rule": "Flammable materials must remain within rated cabinets",
-      "cleaning_rule": "Cleaning requires spill kit availability and SDS confirmation",
-      "override_paragraphs": {
-        "General Cleaning": "Cleaning inside Chemical_Storage requires SDS confirmation, active ventilation, spill kit placement at the entrance, and sign-off from Warehouse and Compliance.",
-        "Waste Handling": "Chemical waste must be labeled, sealed, logged, and moved only by personnel trained in the approved disposal route."
+        "Chính sách nội bộ": "Tại Phong_May_Chu, chính sách bảo mật thông tin được áp dụng ở mức tối đa: nghiêm cấm mang thiết bị lưu trữ cá nhân, mọi truy cập phải được ghi log tự động, và nhân viên được cấp quyền phải ký cam kết bảo mật trước khi vào.",
+        "Tiến độ dự án": "Các dự án liên quan đến hạ tầng tại Phong_May_Chu phải có kế hoạch kiểm tra xâm nhập trước khi triển khai, lịch bảo trì được thông báo trước 48 giờ, và phương án dự phòng được phê duyệt bởi Giám đốc Vận hành."
       }
     }
   },
   "formatting": {
-    "document_prefix": "NSFM-RGL",
+    "document_prefix": "VSF-DOC",
     "page_size": "A4",
-    "header_text": "Northstar FM Regulatory Document",
-    "footer_text": "Controlled document - internal use",
+    "header_text": "VinSmartFuture — Tài liệu nội bộ",
+    "footer_text": "Bảo mật nội bộ - không phát tán ra ngoài",
     "formatted_extensions": [
-      "docx",
-      "pptx",
       "pdf",
-      "html",
-      "htm",
-      "csv",
-      "xls",
-      "xlsx",
-      "txt",
       "md"
-    ],
-    "media_extensions": [
-      "bmp",
-      "gif",
-      "jpeg",
-      "jpg",
-      "png",
-      "tif",
-      "tiff",
-      "webp"
     ]
   },
   "generation": {
-    "sample_count": 20,
+    "sample_count": 10,
     "full_count": 500,
     "max_file_size_mib": 50,
-    "padding_min_mib": 5,
-    "padding_max_mib": 48,
     "random_seed": 20260623
   }
 }
