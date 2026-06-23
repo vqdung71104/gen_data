@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-vệ bí mật kinh doanh, bảo vệ bí mật công nghệ, quyền lợi và việc bồi thường trong trường hợp vi phạm.
+Thời gian tạm đình chỉ hành nghề quản lý, thanh lý tài sản đối với trường hợp Quản tài viên là kiểm toán viên hành nghề bị tước quyền sử dụng Giấy chứng nhận đăng ký hành nghề kiểm toán, bị đình chỉ hành nghề kiểm toán theo quy định của pháp luật về xử lý vi phạm hành chính trong lĩnh vực kiểm toán độc lập; quản tài viên là kiểm toán viên bị tước quyền sử dụng chứng chỉ kiểm toán viên theo quy định của pháp luật thực hiện theo quyết định xử phạt vi phạm hành chính của cơ quan có thẩm quyền.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Vũ Đức Thắng (Mã NV: VSF-NV-007, Chức danh: Kỹ sư QA, Bộ phận: Kiểm soát chất lượng) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

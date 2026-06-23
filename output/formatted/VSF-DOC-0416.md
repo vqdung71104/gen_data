@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+4. Nội dung cơ bản của hợp đồng lao động với người chưa đủ 13 tuổi như sau (Ghi cụ thể: Công việc; nơi làm việc; thời hạn của Hợp đồng lao động; mức lương; thời giờ làm việc, thời giờ nghỉ ngơi; trang bị bảo hộ lao động cho người chưa đủ 13 tuổi; chỗ ở cho người chưa đủ 13 tuổi làm việc xa gia đình; việc đảm bảo điều kiện học tập):
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

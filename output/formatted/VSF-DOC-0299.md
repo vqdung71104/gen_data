@@ -12,12 +12,12 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-vệ bí mật kinh doanh, bảo vệ bí mật công nghệ, quyền lợi và việc bồi thường trong trường hợp vi phạm.
+Điều 5. Các trường hợp chưa xem xét xử lý kỷ luật.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
 Kỹ thuật phần cứng phải xác nhận thẩm quyền truy cập Phong_May_Chu, xuất trình Phiếu đăng ký truy cập máy chủ, Nhật ký truy cập có phê duyệt, Biên bản bàn giao thiết bị, và tuân thủ quy tắc bắt buộc: Nghiêm cấm truy cập trái phép vào hệ thống máy chủ.
-Nhân viên phụ trách: Phạm Quốc Hùng (Mã: VSF-NV-003).
+Nhân viên phụ trách: Trần Văn An (Mã: VSF-NV-001).
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH
 Điều 3. Hiệu lực thi hành

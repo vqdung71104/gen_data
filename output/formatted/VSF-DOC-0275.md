@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Nhà nước có kế hoạch, biện pháp tổ chức nhà trẻ, lớp mẫu giáo ở nơi có nhiều lao ửng Mở rộng nhiều loại hình đào mo thuận lợi cho lao động nữ có thêm Ẹhe dự phòng và phù hợp với đặc điểm về cơ thể, sinh lý và chức năng làm mẹ của phụ nữ.
+2. Các dự án đầu tư khai thác khoáng sản không nhằm mục đích kinh doanh, nằm trong phạm vi xây dựng công trình đã được Nhà nước thu hồi đất, giao đất hoặc cho thuê đất thì không phải lập thủ tục cấp giấy chứng nhận đầu tư.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

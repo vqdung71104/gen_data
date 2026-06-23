@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này.
+Chế độ tặng quà được thực hiện đối với các đối tượng sau: Các đối tượng chính sách được quy định tại khoản 1 Điều 2 của Pháp lệnh ưu đãi người có công với cách mạng; các tập thể, cá nhân có thành tích xuất sắc trong chiến đấu, trong lao động sản xuất, có đóng góp đối với hoạt động HĐND; gia đình và cá nhân gặp rủi ro do thiên tai; các tập thể thuộc diện chính sách xã hội, như trung tâm điều dưỡng thương, bệnh binh, trại trẻ mồ côi, người khuyết tật; trường dân tộc nội trú, các đơn vị bộ đội, công an ở biên giới, hải đảo, các cơ quan báo chí…, mức chi cụ thể như sau:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

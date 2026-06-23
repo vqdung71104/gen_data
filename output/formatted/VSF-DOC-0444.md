@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-đ) Mức lương theo cong việc hoặc chức danh, hình thức trả lương, thời hạn trả lương, phụ cấp lương và các khoản bổ sung khác;
+7. Định mức khoán chi hoạt động thường xuyên là mức chi tối đa, bao gồm các khoản tiết kiệm để thực hiện cải cách tiền lương hoặc tiết kiệm để thực hiện các nhiệm vụ khác theo quyết định điều hành hằng năm của cấp có thẩm quyền (nếu có).
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

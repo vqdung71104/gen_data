@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Chương I NHỮNG QUY ĐỊNH CHUNG
+a) Chỉ đạo, kiểm tra, thanh tra, đánh giá hoạt động bảo đảm an toàn sinh học trong phòng xét nghiệm trên phạm vi toàn quốc;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

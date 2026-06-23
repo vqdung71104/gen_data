@@ -42,10 +42,10 @@ class RuleEngine:
     def __init__(self, config: dict[str, Any]) -> None:
         self.config = config
 
-    def resolve(self, topic: str, department: str, zone: str, text_pool: list[dict[str, Any]]) -> tuple[list[dict[str, str]], list[str]]:
+    def resolve(self, topic: str, department: str, zone: str, text_pool: list[dict[str, Any]], document_id: str = "") -> tuple[list[dict[str, str]], list[str]]:
         conflict_log: list[str] = []
         restricted = self.config.get("restricted_zones", {}).get(zone)
-        selected_text = self._select_pool_text(topic, zone, text_pool)
+        selected_text = self._select_pool_text(topic, zone, text_pool, document_id)
 
         if restricted:
             authorized = set(restricted.get("authorized_departments", []))
@@ -89,17 +89,19 @@ class RuleEngine:
         ]
         return sections, conflict_log
 
-    def _select_pool_text(self, topic: str, zone: str, text_pool: list[dict[str, Any]]) -> str:
+    def _select_pool_text(self, topic: str, zone: str, text_pool: list[dict[str, Any]], document_id: str = "") -> str:
         exact_zone = [
             item["text"]
             for item in text_pool
             if item.get("topic") == topic and item.get("zone_constraint") == zone
         ]
         if exact_zone:
-            return exact_zone[0]
+            idx = (hash(document_id + zone) & 0xFFFF) % len(exact_zone)
+            return exact_zone[idx]
         topic_matches = [item["text"] for item in text_pool if item.get("topic") == topic and not item.get("zone_constraint")]
         if topic_matches:
-            return topic_matches[0]
+            idx = (hash(document_id + topic) & 0xFFFF) % len(topic_matches)
+            return topic_matches[idx]
         return (
             f"{topic} phải được thực hiện theo giờ làm việc được phê duyệt, giấy phép đã lập thành văn bản, "
             "giám sát của bộ phận, và báo cáo ngay lập tức các điều kiện không an toàn."
@@ -186,7 +188,7 @@ class MatrixGenerator:
             if len(documents) >= count:
                 break
             document_id = f"{self.config['formatting']['document_prefix']}-{index:04d}"
-            sections, conflict_log = self.rules.resolve(topic, department, zone, self.text_pool)
+            sections, conflict_log = self.rules.resolve(topic, department, zone, self.text_pool, document_id)
             uniqueness_salt = self._salt(document_id, topic, department, floor, zone)
             documents.append(
                 MatrixDocument(

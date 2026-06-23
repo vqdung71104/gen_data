@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+- Phối hợp với các doanh nghiệp hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng để tuyên truyền vận động người lao động tuân thủ hợp đồng, pháp luật nước sở tại, về nước đúng hạn khi kết thúc hợp đồng; cung cấp đầy đủ các thông tin liên quan đến với người lao động có nguyện vọng đi làm việc ở nước ngoài như: công việc, điều kiện làm việc, thời giờ làm việc, thời giờ nghỉ ngơi, yêu cầu về đào tạo, chi phí, mức lương... để người lao động có sự lựa chọn phù hợp.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

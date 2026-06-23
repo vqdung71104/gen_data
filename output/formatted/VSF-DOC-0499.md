@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Nhà nước có kế hoạch, biện pháp tổ chức nhà trẻ, lớp mẫu giáo ở nơi có nhiều lao ửng Mở rộng nhiều loại hình đào mo thuận lợi cho lao động nữ có thêm Ẹhe dự phòng và phù hợp với đặc điểm về cơ thể, sinh lý và chức năng làm mẹ của phụ nữ.
+b) Đề xuất chủ đề, nhiệm vụ và phối hợp với các cơ quan chủ trì thực hiện các kế hoạch thuộc Đề án trong sản xuất, cung cấp sản phẩm, dịch vụ; tham gia tư vấn, đóng góp ý kiến cho các tài liệu, sản phẩm thông tin, tuyên truyền thuộc Đề án;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

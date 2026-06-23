@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-đ) Người lao động được bổ nhiệm làm người quản lý doanh nghiệp của công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điêu lệ;
+3. Trường hợp tổ chức huấn luyện an toàn, vệ sinh lao động cho đối tượng cán bộ làm công tác an toàn, vệ sinh lao động khác với các điều kiện tại khoản 2, mục II, các cơ quan, đơn vị căn cứ vào định mức kinh tế - kỹ thuật này và điều kiện cụ thể điều chỉnh và đề xuất định mức kinh tế - kỹ thuật phù hợp.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử
-Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Bùi Thị Hoa (Mã: VSF-NV-008) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
+Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Lê Thị Bình (Mã: VSF-NV-002) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
 Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình Nguyễn Minh Khoa phê duyệt.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

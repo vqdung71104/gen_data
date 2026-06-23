@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật lao động:
+2.3. Rà soát, đối chiếu kết quả khen thưởng, danh sách đề nghị tặng danh hiệu thi đua và hình thức khen thưởng với tiêu chuẩn theo quy định của Luật Thi đua khen thưởng và các hướng dẫn của Chính phủ, Bộ Nội vụ, Bộ Tài chính, Tổng cục Thuế.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng

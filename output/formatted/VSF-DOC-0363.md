@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-đ) Người lao động được bổ nhiệm làm người quản lý doanh nghiệp của công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điêu lệ;
+d) Đề xuất với Bộ về kiện toàn tổ chức, phương thức vận hành quản lý của bộ máy quản lý nhà nước đối với lĩnh vực giao Cục quản lý thuộc phạm vi quản lý nhà nước của Bộ; trình Bộ phân cấp nhiệm vụ quản lý nhà nước về ngành, lĩnh vực cho chính quyền địa phương;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử
-Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Lê Thị Bình (Mã: VSF-NV-002) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
+Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Bùi Thị Hoa (Mã: VSF-NV-008) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
 Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình Nguyễn Minh Khoa phê duyệt.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật lao động:
+HỘI ĐỒNG THI ĐUA - KHEN THƯỞNG TỈNH BẾN TRE | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số: 25/HD-HĐTĐKT | Bến Tre, ngày 14 tháng 11 năm 2007
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Lê Thị Bình (Mã NV: VSF-NV-002, Chức danh: Quản lý dự án, Bộ phận: Nghiên cứu & Phát triển) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

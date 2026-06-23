@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-vệ bí mật kinh doanh, bảo vệ bí mật công nghệ, quyền lợi và việc bồi thường trong trường hợp vi phạm.
+- Xác định trách nhiệm của cấp ủy đảng, chính quyền, trước hết là người đứng đầu của các cơ quan, tổ chức, đơn vị trong công tác PCTN; nâng cao hiệu quả trong việc thực hiện đồng bộ các giải pháp phòng ngừa tham nhũng, lãng phí, tiêu cực; tăng cường kiểm tra, giám sát, thanh tra kịp thời phát hiện, xử lý nghiêm minh đối với những người có hành vi tham nhũng, bao che, tiếp tay cho tham nhũng; ngăn chặn, xử lý, đẩy lùi các hiện tượng, hành vi vi phạm, nhũng nhiễu, tiêu cực.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Vũ Đức Thắng (Mã NV: VSF-NV-007, Chức danh: Kỹ sư QA, Bộ phận: Kiểm soát chất lượng) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

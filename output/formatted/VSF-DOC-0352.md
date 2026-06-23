@@ -17,7 +17,7 @@ Các dự án liên quan đến hạ tầng tại Phong_May_Chu phải có kế 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án
 Kỹ thuật phần cứng phải xác nhận thẩm quyền truy cập Phong_May_Chu, xuất trình Phiếu đăng ký truy cập máy chủ, Nhật ký truy cập có phê duyệt, Biên bản bàn giao thiết bị, và tuân thủ quy tắc bắt buộc: Nghiêm cấm truy cập trái phép vào hệ thống máy chủ.
-Nhân viên phụ trách: Phạm Quốc Hùng (Mã: VSF-NV-003).
+Nhân viên phụ trách: Trần Văn An (Mã: VSF-NV-001).
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH
 Điều 3. Hiệu lực thi hành

@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+Giúp Bộ trưởng, Chủ nhiệm thực hiện chức năng tham mưu tổng hợp, điều phối giúp Chính phủ, Thủ tướng Chính phủ trong chỉ đạo, điều hành các lĩnh vực: Chuyển đổi số (bao gồm cả Chính phủ số, kinh tế số, xã hội số), dữ liệu số (bao gồm cả cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và cơ sở dữ liệu khác), công nghệ thông tin, công nghệ số, an toàn thông tin, an ninh mạng, tác chiến không gian mạng; cải cách hành chính, cải thiện môi trường kinh doanh và nâng cao năng lực cạnh tranh quốc gia; tham mưu và tổ chức triển khai chuyển đổi số phục vụ công tác chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ; thực hiện nhiệm vụ đơn vị chuyên trách về công nghệ thông tin và an toàn thông tin của Văn phòng Chính phủ.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

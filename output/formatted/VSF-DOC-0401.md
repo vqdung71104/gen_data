@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người sử dụng lao động xây dụng kế hoạch hằng năm và dành kinh phí cho việc đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề, phát triển kỹ năng nghề cho người lao động đang làm việc cho mình; đào tạo cho người lao động trước khi chuyển làm nghề khác cho mình.
+- Hoàn thành nghiên cứu và tham mưu UBND tỉnh triển khai thực hiện kết quả nghiên cứu Đề án “Hợp tác triển khai hành lang kinh tế Quảng Trị (Việt Nam) - Salavan (Lào) - Ubon Ratchathani (Thái Lan)”; tham mưu thực hiện tốt các nội dung Kế hoạch hợp tác trong lĩnh vực hợp tác đầu tư, thương mại, du lịch, truyền thông, lao động giữa 03 tỉnh Quảng Trị - Savannakhet (Lào) - Mukdahan (Thái Lan), giai đoạn 2022 - 2024.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Người` sử fflgmg ủỹ động có trách nhiệm bố trí thời gian, .địa điểm và các điều kiện cần thiết để tổ chức các phiên họp thương lượng tập thể. Thời gian bắt đầu thương lượng không được quá 30 ngày kể từ ngày nhận được yêu cầu thương lượng tập thể, „ .2. Thời gian thương lượng tập thể không được quá 90 ngày kể từ ngày bắt đầu thương lượng, trừ trường hợp các bên có thỏa thuận khác.
+Xét Tờ trình số 238/TTr-UBND ngày 30 tháng 11 năm 2020 của Ủy ban nhân dân tỉnh trình Hội đồng nhân dân tỉnh phê chuẩn Đề án tổ chức lực lượng, huấn luyện, hoạt động và bảo đảm chế độ, chính sách cho dân quân tự vệ trên địa bàn tỉnh giai đoạn 2021 - 2025; Báo cáo thẩm tra của Ban Pháp chế và ý kiến thảo luận của Đại biểu Hội đồng nhân dân tại kỳ họp.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Nhà nước có kế hoạch, biện pháp tổ chức nhà trẻ, lớp mẫu giáo ở nơi có nhiều lao ửng Mở rộng nhiều loại hình đào mo thuận lợi cho lao động nữ có thêm Ẹhe dự phòng và phù hợp với đặc điểm về cơ thể, sinh lý và chức năng làm mẹ của phụ nữ.
+9. Thực hiện các chỉ tiêu về xây dựng tuyến đường văn minh và Khu phố đạt chuẩn “Khu phố không rác” theo Kế hoạch Xây dựng Quận “Văn minh - Sạch đẹp -An toàn” giai đoạn 2010 - 2015 đã đề ra.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

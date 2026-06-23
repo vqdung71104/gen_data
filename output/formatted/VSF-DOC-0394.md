@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-3. Là Trưởng văn phòng đại diện, dự án hoặc chịu trách nhiệm chính về hoạt động của tổ chức quốc tố, tổ chức phi chính phủ nước ngoài tại Việt Nam.
+b) Các Ban của Hội đồng nhân dân tỉnh, Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh tham mưu xây dựng báo cáo theo phân công của Thường trực Hội đồng nhân dân tỉnh đảm bảo chất lượng, tiến độ theo yêu cầu.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

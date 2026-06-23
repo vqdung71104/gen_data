@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Mức lương tối thiểu là mức lương thấp nhất được trả cho người lao động làm công việc giản đơn nhất trong điều kiện lao động bình thường nhằm bảo đảm mức song tối fflleu của người lao động và gia đình họ, phù hợp với điều kiện phát triển kinh tế - xã hội.
+12. Giao Thống đốc Ngân hàng Nhà nước Việt Nam chỉ đạo: (1) Ngân hàng Nhà nước Việt Nam và các ngân hàng thương mại cổ phần tổ chức triển khai Chương trình tín dụng 500 nghìn tỷ đồng nhằm hỗ trợ, thúc đẩy phát triển hạ tầng chiến lược và công nghệ số; (2) các ngân hàng triển khai giải pháp để người dân tạo lập tài khoản an sinh xã hội, phấn đấu 100% người dân Việt Nam có một tài khoản an sinh xã hội; thực hiện rà soát tài khoản ngân hàng của người dân trên VNeID để làm sạch phục vụ chi trả an sinh xã hội, đảm bảo tính minh bạch, tránh lừa đảo, hoàn thành tháng 11/2025.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

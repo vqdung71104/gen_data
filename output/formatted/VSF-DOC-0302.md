@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Chương I NHỮNG QUY ĐỊNH CHUNG
+ĐIỀU KIỆN, TIÊU CHUẨN CHỨC DANH TRƯỞNG PHÒNG, PHÓ TRƯỞNG PHÒNG THUỘC THANH TRA TỈNH; CHÁNH THANH TRA, PHÓ CHÁNH THANH TRA CỦA CƠ QUAN CHUYÊN MÔN THUỘC UBND TỈNH; CHÁNH THANH TRA, PHÓ CHÁNH THANH TRA CÁC HUYỆN, THÀNH PHỐ TRÊN ĐỊA BÀN TỈNH LAI CHÂU (Ban hành kèm theo Quyết định số:41 /2016/QĐ-UBND ngày tháng 11 năm 2016 của Ủy ban nhân dân tỉnh Lai Châu)
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

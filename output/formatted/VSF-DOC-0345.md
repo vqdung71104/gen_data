@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người sử dụng lao động xây dụng kế hoạch hằng năm và dành kinh phí cho việc đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề, phát triển kỹ năng nghề cho người lao động đang làm việc cho mình; đào tạo cho người lao động trước khi chuyển làm nghề khác cho mình.
+Giúp Bộ trưởng, Chủ nhiệm thực hiện chức năng tham mưu tổng hợp, điều phối giúp Chính phủ, Thủ tướng Chính phủ trong chỉ đạo, điều hành các lĩnh vực: Kế hoạch đầu tư, tài chính, ngân sách nhà nước, nợ công, tiền tệ, ngân hàng, chứng khoán, thương mại, giá, thống kê, kế toán, kiểm toán, tiền lương, bảo hiểm xã hội, kinh doanh bảo hiểm, casino, đặt cược, thuế, hải quan, dự trữ quốc gia; phát triển doanh nghiệp (trừ doanh nghiệp FDI do Vụ Quan hệ quốc tế chủ trì, xử lý), hộ kinh doanh; sắp xếp, đổi mới và nâng cao hiệu quả hoạt động của doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người sử dụng lao động xây dụng kế hoạch hằng năm và dành kinh phí cho việc đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề, phát triển kỹ năng nghề cho người lao động đang làm việc cho mình; đào tạo cho người lao động trước khi chuyển làm nghề khác cho mình.
+a) Thực hiện các chương trình, dự án phát triển kinh tế-xã hội ở địa phương một cách có hiệu quả; phát triển kinh tế kết hợp với củng cố quốc phòng-an ninh, xây dựng khu vực phòng thủ, góp phần tăng cường nền quốc phòng toàn dân, gắn với thế trận an ninh nhân dân vững chắc.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

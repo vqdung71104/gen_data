@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-đ) Mức lương theo cong việc hoặc chức danh, hình thức trả lương, thời hạn trả lương, phụ cấp lương và các khoản bổ sung khác;
+- Giá dịch vụ đảm bảo dạy học trong điều kiện bình thường (không ảnh hưởng của dịch bệnh), theo mức lương cơ sở 2.340.000 đồng/tháng. Giá chưa bao gồm: chi phí khấu hao, chi phí dịch vụ khác trong lĩnh vực giáo dục được quy định tại khoản 1 Điều 3 Nghị định số 81/2021/NĐ-CP ngày 27/8/2021 của Chính phủ, học bổng học sinh trường phổ thông dân tộc nội trú và kinh phí nhiệm vụ không thường xuyên...
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

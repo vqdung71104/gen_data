@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Nhà nước có kế hoạch, biện pháp tổ chức nhà trẻ, lớp mẫu giáo ở nơi có nhiều lao ửng Mở rộng nhiều loại hình đào mo thuận lợi cho lao động nữ có thêm Ẹhe dự phòng và phù hợp với đặc điểm về cơ thể, sinh lý và chức năng làm mẹ của phụ nữ.
+b) Xây dựng kế hoạch bồi dưỡng kỹ năng giao tiếp, ứng xử cho cán bộ, công chức, viên chức và lao động trong hoạt động công vụ, hướng tới mục tiêu xây dựng đội ngũ cán bộ, công chức, viên chức và lao động có phẩm chất đạo đức tốt, đạt tiêu chuẩn về văn hóa giao tiếp và ứng xử văn hóa văn minh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

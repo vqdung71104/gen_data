@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Nhà nước có kế hoạch, biện pháp tổ chức nhà trẻ, lớp mẫu giáo ở nơi có nhiều lao ửng Mở rộng nhiều loại hình đào mo thuận lợi cho lao động nữ có thêm Ẹhe dự phòng và phù hợp với đặc điểm về cơ thể, sinh lý và chức năng làm mẹ của phụ nữ.
+Sơ kết 1 năm thực hiện kế hoạch phối hợp xây dựng mô hình “Tổ Công nhân đường phố phòng, chống tội phạm” giữa Công an quận 5 với Công ty TNHH MTV Dịch vụ Công ích quận 5 và được Công an Thành phố, Quận tặng Giấy khen cho 02 tập thể và 13 cá nhân đã có thành tích tốt trong việc tham gia phòng chống tội phạm.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Người` sử fflgmg ủỹ động có trách nhiệm bố trí thời gian, .địa điểm và các điều kiện cần thiết để tổ chức các phiên họp thương lượng tập thể. Thời gian bắt đầu thương lượng không được quá 30 ngày kể từ ngày nhận được yêu cầu thương lượng tập thể, „ .2. Thời gian thương lượng tập thể không được quá 90 ngày kể từ ngày bắt đầu thương lượng, trừ trường hợp các bên có thỏa thuận khác.
+c) Xây dựng chương trình công tác hàng tuần, tháng, quý của Lãnh đạo Bộ; theo dõi, điều phối lịch làm việc và tổ chức các cuộc họp, các buổi làm việc của Lãnh đạo Bộ; chủ trì hoặc phối hợp với các đơn vị chuẩn bị chương trình, nội dung, tài liệu phục vụ Lãnh đạo Bộ dự các buổi làm việc, hội nghị, hội thảo hoặc đi công tác;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

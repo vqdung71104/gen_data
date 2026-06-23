@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Người` sử fflgmg ủỹ động có trách nhiệm bố trí thời gian, .địa điểm và các điều kiện cần thiết để tổ chức các phiên họp thương lượng tập thể. Thời gian bắt đầu thương lượng không được quá 30 ngày kể từ ngày nhận được yêu cầu thương lượng tập thể, „ .2. Thời gian thương lượng tập thể không được quá 90 ngày kể từ ngày bắt đầu thương lượng, trừ trường hợp các bên có thỏa thuận khác.
+2. Tại phiên họp của Thường trực Hội đồng nhân dân tỉnh, Phó Chủ tịch Hội đồng nhân dân tỉnh báo cáo tình hình, kết quả giải quyết kiến nghị của cử tri. Trường hợp cần thiết, Thường trực Hội đồng nhân dân tỉnh quyết định giám sát, khảo sát việc giải quyết kiến nghị của cử tri và phân công các Ban thực hiện khi cần thiết, báo cáo Thường trực Hội đồng nhân dân tỉnh, Hội đồng nhân dân tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Nhà nước có kế hoạch, biện pháp tổ chức nhà trẻ, lớp mẫu giáo ở nơi có nhiều lao ửng Mở rộng nhiều loại hình đào mo thuận lợi cho lao động nữ có thêm Ẹhe dự phòng và phù hợp với đặc điểm về cơ thể, sinh lý và chức năng làm mẹ của phụ nữ.
+2. Trong quá trình xây dựng các chương trình, tài liệu bồi dưỡng, tập huấn kiến thức, kỹ năng thông tin, tuyên truyền, các cơ quan chủ trì (nêu tại khoản 1 Điều này) có trách nhiệm phối hợp với nhau và với các cơ quan liên quan theo kế hoạch thực hiện Đề án của Bộ Thông tin và Truyền thông để đảm bảo khả thi, đồng bộ, tránh thiếu sót hoặc chồng chéo.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

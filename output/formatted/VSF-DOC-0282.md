@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-3. Là Trưởng văn phòng đại diện, dự án hoặc chịu trách nhiệm chính về hoạt động của tổ chức quốc tố, tổ chức phi chính phủ nước ngoài tại Việt Nam.
+Ngày 21/11/2025, Văn phòng Quốc hội có Báo cáo số 4575/BC-VPQH tổng hợp ý kiến của các vị Đại biểu Quốc hội thảo luận tại Tổ, Hội trường và ý kiến góp ý của các Đoàn đại biểu Quốc hội về dự án Luật Thuế TNCN (sửa đổi).
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

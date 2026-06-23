@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-vệ bí mật kinh doanh, bảo vệ bí mật công nghệ, quyền lợi và việc bồi thường trong trường hợp vi phạm.
+Nơi nhận: - Ủy ban Thường vụ Quốc hội; - Chính phủ; - Văn phòng Quốc hội; - Văn phòng Chính phủ; - Bộ Tài chính; - Cục Kiểm tra văn bản và Quản lý xử lý vi phạm hành chính - Bộ Tư pháp; - Thường trực Tỉnh ủy; - Đoàn đại biểu Quốc hội tỉnh; - Thường trực HĐND tỉnh; - UBND tỉnh; - UBMTTQ Việt Nam tỉnh; - Đại biểu HĐND tỉnh; - Các sở, ban, ngành; - VKSND, TAND, THADS tỉnh; - Văn phòng: Tỉnh ủy, Đoàn ĐBQH và HĐND tỉnh, UBND tỉnh; - Đảng ủy, Thường trực HĐND, UBND các xã, phường; - Báo và phát thanh, truyền hình Đồng Nai (đưa tin và đăng tải trên Cổng Thông tin điện tử); - Lưu: VT, Phòng CTHĐND. | CHỦ TỊCH Tôn Ngọc Hạnh
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

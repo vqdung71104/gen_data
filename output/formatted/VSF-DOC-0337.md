@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-CHỦ TICH QUỐC HỘ Đã ký: Nguy: ễn Hu Kĩ VĂN PHÒNG. ĩ CHỦ.TỊCH NƯỚC
+DANH MỤC THÔNG TƯ, QUYẾT ĐỊNH CẦN RÀ SOÁT, SỬA ĐỔI LIÊN QUAN ĐẾN VIỆC NỘP, XUẤT TRÌNH SỔ HỘ KHẨU, SỔ TẠM TRÚ GIẤY HOẶC GIẤY TỜ CÓ YÊU CẦU XÁC NHẬN CỦA ĐỊA PHƯƠNG NƠI CƯ TRÚ Kèm theo Công văn số /VPCP-KSTT ngày tháng năm 2023 của Văn phòng Chính phủ)
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

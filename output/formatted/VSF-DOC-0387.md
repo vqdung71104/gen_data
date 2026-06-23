@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Nhà nước có kế hoạch, biện pháp tổ chức nhà trẻ, lớp mẫu giáo ở nơi có nhiều lao ửng Mở rộng nhiều loại hình đào mo thuận lợi cho lao động nữ có thêm Ẹhe dự phòng và phù hợp với đặc điểm về cơ thể, sinh lý và chức năng làm mẹ của phụ nữ.
+5. Các tổ chức, cá nhân được cấp phép khai thác khoáng sản mà không tuân thủ quy định của pháp luật về khoáng sản, bảo vệ môi trường hoặc không thực hiện đúng cam kết về tiến độ thực hiện dự án, nội dung trong giấy phép được cấp và một trong các trách nhiệm quy định tại các khoản 1, 2, 3 và 4 Điều 22 Quy định này, thì bị đình chỉ hoạt động hoặc thu hồi giấy phép theo quy định của pháp luật.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

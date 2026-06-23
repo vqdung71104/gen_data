@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+Việc tổ chức kiểm tra, giám sát thực hiện ở từng cấp. Trong quá trình kiểm tra, giám sát chú trọng việc đối chiếu với hồ sơ của đơn vị sử dụng để cung cấp thông tin, cụ thể là Báo cáo tình hình tài chính, Báo cáo kết quả hoạt động, Bảng lương các tháng năm 2020, quyết định giao biên chế của cấp có thẩm quyền, Bảng lương tháng 1, tháng 12/2020 và các hồ sơ có liên quan. Ban chỉ đạo các cấp có thể tiến hành nghiệm thu trực tuyến nếu cơ sở hành chính cung cấp đầy đủ hồ sơ theo yêu cầu để đối chiếu, xác minh số liệu.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

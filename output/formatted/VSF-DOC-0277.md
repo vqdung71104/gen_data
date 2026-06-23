@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật lao động:
+3. Trưởng các cụm, khối thi đua, Chánh Thanh tra các Bộ, ngành, tỉnh, thành phố trực thuộc Trung ương, thủ trưởng các vụ, cục, đơn vị; người đứng đầu tổ chức đoàn thể thuộc cơ quan Thanh tra Chính phủ có trách nhiệm cung cấp kịp thời, chính xác các thông tin, tài liệu phục vụ cho công tác thi đua, khen thưởng đối với cá nhân, tập thể thuộc phạm vi quản lý hoặc được phân công phụ trách; dự họp các kỳ họp của Hội đồng khi có yêu cầu của Chủ tịch hoặc Phó Chủ tịch Hội đồng và phải chịu trách nhiệm về những thông tin đã cung cấp.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Hoàng Thị Mai (Mã NV: VSF-NV-006, Chức danh: Chuyên viên tài chính, Bộ phận: Tài chính) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

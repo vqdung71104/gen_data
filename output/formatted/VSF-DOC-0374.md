@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+| STT | Nội dung | Ngày/hệ số | |||| | 1 | Định mức hao phí nhân công tháng | 22 | | 2 | Số ngày nghỉ phép năm theo Luật | 12 | | 3 | Số ngày nghỉ lễ, tết (theo 2025) | 12 | | 4=(2+3)/12 | Số ngày nghỉ phép, lễ, tết bình quân tháng | 2,0 | | 5=(1+4)/1 | Hệ số điều chỉnh công phép, lễ, tết | 1,09 |
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

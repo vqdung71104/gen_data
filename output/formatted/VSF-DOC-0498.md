@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này.
+a) Ủy ban nhân dân cấp xã được giữ lại 28% số thu quỹ phòng, chống thiên tai trên địa bàn các xã, phường, thị trấn để hỗ trợ chi thù lao cho lực lượng trực tiếp thu tại cấp xã là 5%; chi phí hành chính phát sinh liên quan đến công tác thu quỹ phòng, chống thiên tai tại cấp xã là 3%; chi thực hiện các nhiệm vụ phòng, chống thiên tai tại cấp xã là 20%; 72% số tiền thu quỹ phòng, chống thiên tai tại cấp xã còn lại nộp vào tài khoản quỹ ở cấp huyện do Ủy ban nhân dân tỉnh ủy quyền;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

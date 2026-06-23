@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+Ví dụ 6: Đồng chí Nguyễn Văn Đạt, Thượng úy, thời gian công tác trong Quân đội là 10 năm 3 tháng (được tính thâm niên nghề 10%), có thời gian công tác ở xã Sơn Vĩ, Mèo Vạc, Hà Giang (địa bàn có phụ cấp đặc biệt mức 100%, được quy đổi mức 1 năm bằng 1 năm 4 tháng) là 3 năm 6 tháng (thời gian tăng thêm do quy đổi để tính hưởng trợ cấp là 1 năm 2 tháng), hy sinh ngày 10/12/2024, được công nhận là liệt sĩ. Tiền lương tháng đóng bảo hiểm xã hội tại tháng 11/2024 của đồng chí Nguyễn Văn Đạt là:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

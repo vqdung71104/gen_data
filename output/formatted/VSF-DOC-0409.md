@@ -12,12 +12,12 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+## Nguồn 2: Quyết định 499/QĐ-BNV năm 2025 công bố thủ tục hành chính được sửa đổi, bổ sung lĩnh vực lao động, tiền lương và bảo hiểm xã hội thuộc phạm vi chức năng quản lý của Bộ Nội vụ
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương
 Kỹ thuật phần cứng phải xác nhận thẩm quyền truy cập Phong_May_Chu, xuất trình Phiếu đăng ký truy cập máy chủ, Nhật ký truy cập có phê duyệt, Biên bản bàn giao thiết bị, và tuân thủ quy tắc bắt buộc: Nghiêm cấm truy cập trái phép vào hệ thống máy chủ.
-Nhân viên phụ trách: Phạm Quốc Hùng (Mã: VSF-NV-003).
+Nhân viên phụ trách: Trần Văn An (Mã: VSF-NV-001).
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH
 Điều 3. Hiệu lực thi hành

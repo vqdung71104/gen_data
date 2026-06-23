@@ -12,11 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật lao động:
+- Sửa đổi dấu cộng thứ nhất, gạch đầu dòng thứ nhất: “Các khoản chi thường xuyên phục vụ hoạt động bộ máy các cơ quan: Khen thưởng theo chế độ, phúc lợi tập thể; thông tin, tuyên truyền, liên lạc; công tác phí, hội nghị, tổng kết; đoàn ra, đoàn vào; vật tư văn phòng, thanh toán dịch vụ công cộng; cải cách thủ tục hành chính (không bao gồm kinh phí hoạt động của Bộ phận tiếp nhận và trả kết quả tập trung tại Trung tâm Hành chính do Văn phòng UBND thành phố quản lý), ISO, xây dựng rà soát văn bản quy phạm pháp luật; vận hành trụ sở cơ quan; chi hỗ trợ hoạt động cho công tác Đảng, đoàn thể trong cơ quan, kinh phí hoạt động lực lượng tự vệ...”.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

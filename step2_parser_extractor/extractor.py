@@ -151,7 +151,7 @@ class AnchorExtractor:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Extract text from anchor documents")
-    parser.add_argument("--input", type=Path, default=Path("anchors"), help="Anchor file or directory")
+    parser.add_argument("--input", type=Path, default=OUTPUT_ROOT.parent / "md_output" / "md_output", help="Anchor file or directory")
     parser.add_argument("--output", type=Path, default=OUTPUT_ROOT / "extracted_text.json")
     parser.add_argument("--log-level", default="INFO", choices=["DEBUG", "INFO", "WARNING", "ERROR"])
     return parser

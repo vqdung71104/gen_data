@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-CHỦ TICH QUỐC HỘ Đã ký: Nguy: ễn Hu Kĩ VĂN PHÒNG. ĩ CHỦ.TỊCH NƯỚC
+9. Khi cần thiết, Hội đồng nhân dân tỉnh ban hành nghị quyết về việc trả lời chất vấn và trách nhiệm của cơ quan, người bị chất vấn. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chủ trì, phối hợp với Ban của Hội đồng nhân dân tỉnh chuẩn bị dự thảo nghị quyết.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

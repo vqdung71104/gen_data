@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+6. Tiêu chuẩn diện tích trong nhà ăn tập thể của doanh trại, trường và bệnh viện được chia theo đối tượng, gồm chiến sĩ, hạ sĩ quan; sĩ quan cấp úy, cấp tá (hoặc có mức lương cấp bậc hàm từ thiếu úy đến đại tá); cấp tướng (hoặc có mức lương của cấp bậc hàm từ thiếu tướng) trở lên.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-CHỦ TICH QUỐC HỘ Đã ký: Nguy: ễn Hu Kĩ VĂN PHÒNG. ĩ CHỦ.TỊCH NƯỚC
+Vào ngày 20 hàng tháng, cán bộ làm công tác tổng hợp hoạt động của cả Vụ có trách nhiệm phối hợp với các cán bộ phụ trách các Phòng chuyên môn để làm báo cáo công tác của tháng gửi Văn phòng Bộ.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

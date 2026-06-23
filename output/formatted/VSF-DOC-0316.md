@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Chương I NHỮNG QUY ĐỊNH CHUNG
+Tăng cường chỉ đạo, triển khai đồng bộ các giải pháp phòng ngừa tham nhũng theo quy định tại cơ quan, tổ chức, đơn vị, trong đó tập trung một số nội dung cụ thể:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

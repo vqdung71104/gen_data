@@ -12,7 +12,7 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Mức lương tối thiểu là mức lương thấp nhất được trả cho người lao động làm công việc giản đơn nhất trong điều kiện lao động bình thường nhằm bảo đảm mức song tối fflleu của người lao động và gia đình họ, phù hợp với điều kiện phát triển kinh tế - xã hội.
+22. Theo dõi, tổng hợp tình hình công tác của Bộ Khoa học và Công nghệ (đối với lĩnh vực chuyển đổi số quốc gia, công nghệ thông tin, công nghệ số); Bộ Công an (đối với lĩnh vực dữ liệu số, an toàn thông tin, an ninh mạng và Đề án phát triển ứng dụng dữ liệu về dân cư, định danh và xác thực điện tử phục vụ chuyển đổi số quốc gia); Bộ Quốc phòng (đối với lĩnh vực tác chiến không gian mạng); Bộ Nội vụ (đối với lĩnh vực cải cách hành chính); Bộ Tư pháp (đối với lĩnh vực cải cách thủ tục hành chính); Bộ Tài chính (đối với lĩnh vực cải thiện môi trường kinh doanh và nâng cao năng lực cạnh tranh quốc gia).
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương
