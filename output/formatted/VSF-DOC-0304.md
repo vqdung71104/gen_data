@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Phối hợp với các doanh nghiệp hoạt động đưa người lao động đi làm việc ở nước ngoài theo hợp đồng để tuyên truyền vận động người lao động tuân thủ hợp đồng, pháp luật nước sở tại, về nước đúng hạn khi kết thúc hợp đồng; cung cấp đầy đủ các thông tin liên quan đến với người lao động có nguyện vọng đi làm việc ở nước ngoài như: công việc, điều kiện làm việc, thời giờ làm việc, thời giờ nghỉ ngơi, yêu cầu về đào tạo, chi phí, mức lương... để người lao động có sự lựa chọn phù hợp.
+Nơi nhận: - Như Điều 3; - Lãnh đạo Bộ; - Bộ Y tế; - Cục Kiểm soát TTHC (VPCP); - UBND, SNV các tỉnh, TP trực thuộc TW; - Trung tâm CNTT (đăng tải website); - Lưu: VT, Cục Tiền lương và BHXH, VP. | KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Chiến Thắng
+
+1. Danh mục thủ tục hành chính được sửa đổi, bổ sung lĩnh vực lao động, tiền lương và bảo hiểm xã hội thuộc phạm vi chức năng quản lý của Bộ Nội vụ
+
+PHẦN II. NỘI DUNG CỤ THỂ CỦA THỦ TỤC HÀNH CHÍNH ĐƯỢC SỬA ĐỔI, BỔ SUNG LĨNH VỰC LAO ĐỘNG, TIỀN LƯƠNG VÀ BẢO HIỂM XÃ HỘI THUỘC PHẠM VI CHỨC NĂNG QUẢN LÝ CỦA BỘ NỘI VỤ
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

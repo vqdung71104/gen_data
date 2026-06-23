@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Thực hiện tốt các nhiệm vụ, giải pháp phòng, chống dịch bệnh và các bệnh truyền nhiễm khác trên địa bàn tỉnh. Theo dõi, đánh giá và phân tích diễn biến mô hình bệnh tật trên địa bàn tỉnh, đề xuất phương án củng cố và phát triển mạng lưới phòng bệnh, khám chữa bệnh.
+- Phối hợp nghiên cứu, đề xuất giải quyết những vấn đề cấp thiết có liên quan đến công tác dân tộc trên địa bàn;
+
+a) Xây dựng, đề xuất mô hình hệ thống tổ chức bộ máy ngành y tế từ Trung ương đến địa phương phù hợp với quy hoạch phát triển ngành y tế đã được phê duyệt. Xây dựng đề án tổng thể sắp xếp các đơn vị sự nghiệp công lập, doanh nghiệp Nhà nước trực thuộc Bộ Y tế, trình cấp có thẩm quyền phê duyệt;
+
+3. Chủ động nghiên cứu các văn bản pháp luật, nắm bắt thực tế, đề xuất các nội dung liên quan đến chương trình công tác, hoạt động giám sát, khảo sát, thẩm tra của Ban.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử
-Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Bùi Thị Hoa (Mã: VSF-NV-008) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
+Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Đỗ Văn Minh (Mã: VSF-NV-005) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
 Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình Nguyễn Minh Khoa phê duyệt.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

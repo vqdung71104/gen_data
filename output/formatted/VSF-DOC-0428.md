@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Bộ phận Một cửa thông báo kết quả cho Công dân Niu Di-lân.
+Nơi nhận: - Như Điều 3 (thực hiện); - Bộ Ngoại giao; Bộ Giáo dục và Đào tạo; - Cục Kiểm tra VBQPPL - Bộ Tư pháp; - TT Tỉnh ủy, TT. HĐND tỉnh, TT.UBMTTQVN tỉnh; - Chủ tịch, các Phó Chủ tịch UBND tỉnh; - Chánh, Phó VP. UBND tỉnh; - Sở Tư pháp; - Lưu: VT, TH, KT, KGVX. | TM. ỦY BAN NHÂN DÂN KT. CHỦ TỊCH PHÓ CHỦ TỊCH Trần Văn Vĩnh
+
+PHỐI HỢP QUẢN LÝ LƯU HỌC SINH LÀO VÀ CAMPUCHIA ĐẾN HỌC TẬP TRÊN ĐỊA BÀN TỈNH ĐỒNG NAI (Ban hành kèm theo Quyết định số 15/2019/QĐ-UBND ngày 29/3/2019 của Ủy ban nhân dân tỉnh Đồng Nai)
+
+Quy chế này quy định nội dung phối hợp, trách nhiệm phối hợp của các cơ quan, tổ chức có liên quan trong công tác quản lý lưu học sinh Lào và Campuchia đến học tập trên địa bàn tỉnh Đồng Nai.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

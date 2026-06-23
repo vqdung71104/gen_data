@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Điều 3. Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Lao động - Thương binh và Xã hội, Giám đốc Bảo hiểm xã hội tỉnh, Thủ trưởng các Sở, ban, ngành tỉnh, Giám đốc Trung tâm Phục vụ hành chính công tỉnh, Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.
+Văn bản thông báo sau khi doanh nghiệp quản lý, thanh lý tài sản được cấp Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện.
+
+- Kết quả thực hiện thủ tục hành chính: Danh sách chi nhánh, văn phòng đại diện của doanh nghiệp quản lý, thanh lý tài sản tại địa phương được lập và được công bố trên Cổng thông tin điện tử của Sở Tư pháp.
+
++ Bước 3 - Phòng nghiệp vụ thẩm tra và tham mưu Giám đốc Sở Tư pháp thay đổi thông tin về tên, địa chỉ trụ sở, văn phòng đại diện, chi nhánh, người đại diện theo pháp luật, danh sách Quản tài viên hành nghề trong doanh nghiệp trong danh sách Quản tài viên, doanh nghiệp hành nghề quản lý, thanh lý tài sản
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

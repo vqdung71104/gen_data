@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-3.2. Không xây dựng chương trình, kế hoạch hành động cụ thể theo nhiệm vụ được giao; không phân công nhiệm vụ cụ thể cho đơn vị, tổ chức và cá nhân trong triển khai thực hiện hoặc xây dựng chương trình, kế hoạch mang tính hình thức dẫn đến vi phạm của tổ chức hoặc đảng viên.
+2. Lãnh đạo Vụ phối hợp thường xuyên với Chi uỷ, Công đoàn Vụ trong việc xây dựng quy hoạch công chức, kế hoạch công tác và các biện pháp triển khai việc thực hiện nhằm hoàn thành tốt nhiệm vụ chính trị.
+
+## Nguồn 1: Thông tư 40/2021/TT-BGTVT về định mức kinh tế - kỹ thuật công tác thu tiền dịch vụ sử dụng đường bộ đối với các dự án xây dựng đường bộ do Bộ Giao thông vận tải quản lý
+
+Điều 2. Thông tư này áp dụng đối với tổ chức, cá nhân có liên quan đến công tác thu tiền dịch vụ sử dụng đường bộ tại các dự án xây dựng đường bộ do Bộ Giao thông vận tải quản lý.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Trong quá trình thực hiện, nếu có vướng mắc hoặc vấn đề mới phát sinh, Bộ, Thanh tra Bộ, Cơ quan thuộc Chính phủ, Thanh tra Cơ quan thuộc Chính phủ, UBND tỉnh, Thanh tra tỉnh phản ánh kịp thời về Thanh tra Chính phủ (qua Vụ Kế hoạch - Tổng hợp)./.
+Điều 8. Trước ngày 15/12 hàng năm, các Chi cục Thuế xây dựng kế hoạch tự kiểm tra năm kế tiếp đối với các Đội và báo cáo Cục Thuế.
+
+1. Xây dựng chương trình, tiến độ thời gian tiến hành kiểm tra, tổ chức chỉ đạo các thành viên trong đoàn, tổ kiểm tra thực hiện đúng nội dung, đối tượng và thời hạn đã ghi trong quyết định kiểm tra.
+
+1.1. Thời gian tiến hành kiểm tra, tự kiểm tra được thực hiện trong các quý của năm theo kế hoạch kiểm tra, tự kiểm tra được lãnh đạo Tổng cục Thuế, lãnh đạo các Vụ, đơn vị thuộc Tổng cục Thuế, lãnh đạo Cục Thuế, Chi cục Thuế phê duyệt.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

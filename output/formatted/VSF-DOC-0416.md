@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-4. Nội dung cơ bản của hợp đồng lao động với người chưa đủ 13 tuổi như sau (Ghi cụ thể: Công việc; nơi làm việc; thời hạn của Hợp đồng lao động; mức lương; thời giờ làm việc, thời giờ nghỉ ngơi; trang bị bảo hộ lao động cho người chưa đủ 13 tuổi; chỗ ở cho người chưa đủ 13 tuổi làm việc xa gia đình; việc đảm bảo điều kiện học tập):
+- Định mức tiền lương người huấn luyện: Thực hiện theo Thông tư số: 36/2018/TT-BTC ngày 30/3/2018 của Bộ Tài chính.
+
+5. Thực hiện nghiêm công tác kê khai, kiểm soát tài sản, thu nhập (TSTN) để phòng ngừa tham nhũng.
+
+a) Bổ sung 55.000 tỷ đồng nguồn tích lũy cải cách tiền lương của ngân sách trung ương vào dự toán thu ngân sách nhà nước năm 2024, đồng thời bổ sung tương ứng vào dự toán chi ngân sách nhà nước năm 2024, trong đó:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

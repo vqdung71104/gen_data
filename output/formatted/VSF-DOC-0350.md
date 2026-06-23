@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Căn cứ chỉ đạo của Ủy ban nhân dân Thành phố, Nghị quyết Ban Chấp hành Đảng bộ và chỉ tiêu, nhiệm vụ phát triển kinh tế - xã hội năm 2014; Ủy ban nhân dân quận 5 đã tập trung chỉ đạo, triển khai các giải pháp cụ thể để tổ chức thực hiện, kết quả đạt được trong 6 tháng đầu năm 2014 như sau:
+4. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chủ trì, phối hợp với các cơ quan có liên quan chuẩn bị nội dung phiên họp; báo cáo công tác chuẩn bị nội dung cho Chủ tịch Hội đồng nhân dân tỉnh, Phó Chủ tịch Hội đồng nhân dân tỉnh theo lĩnh vực phụ trách để theo dõi; gửi tài liệu đến các Ủy viên của Thường trực Hội đồng nhân dân tỉnh ít nhất trước 01 ngày để nghiên cứu và tham gia ý kiến tại phiên họp; theo dõi, đôn đốc thực hiện nội dung các kết luận của Thường trực Hội đồng nhân dân tỉnh tại các phiên họp, báo cáo định kỳ tại phiên họp hàng tháng.
+
+a) Căn cứ vào nội dung, phạm vi, thời gian thẩm tra, thời gian tổ chức kỳ họp Hội đồng nhân dân tỉnh và tình hình thực tế, Lãnh đạo Ban nghiên cứu báo cáo, đề án, dự thảo nghị quyết; yêu cầu cơ quan trình hồ sơ và các cơ quan hữu quan cung cấp tài liệu có liên quan về vấn đề thẩm tra; có thể tổ chức khảo sát tình hình thực tế tại địa phương về những nội dung liên quan.
+
+2. Tổ chức họp, phân công đại biểu trong Tổ nghiên cứu tài liệu, chuẩn bị đóng góp ý kiến tại kỳ họp Hội đồng nhân dân tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

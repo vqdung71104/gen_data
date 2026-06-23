@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Ví dụ 6: Đồng chí Nguyễn Văn Đạt, Thượng úy, thời gian công tác trong Quân đội là 10 năm 3 tháng (được tính thâm niên nghề 10%), có thời gian công tác ở xã Sơn Vĩ, Mèo Vạc, Hà Giang (địa bàn có phụ cấp đặc biệt mức 100%, được quy đổi mức 1 năm bằng 1 năm 4 tháng) là 3 năm 6 tháng (thời gian tăng thêm do quy đổi để tính hưởng trợ cấp là 1 năm 2 tháng), hy sinh ngày 10/12/2024, được công nhận là liệt sĩ. Tiền lương tháng đóng bảo hiểm xã hội tại tháng 11/2024 của đồng chí Nguyễn Văn Đạt là:
+1. Trách nhiệm và quyền hạn của bác sĩ, y sĩ, lương y ở các tổ chức y tế cơ sở và tuyến huyện khu phố.
+
+c. Trong trường hợp cần cho nghỉ chữa bệnh ngoài bệnh viện, thì các bác sĩ, y sĩ, lương y công tác tại các tổ chức y tế nói trên được chứng nhận cho cán bộ, công nhân, viên chức nghỉ việc từ 1 đến 5 ngày. Sau đó nếu người bệnh chưa khỏi thì cần được khám lại cho chu đáo và xét cần thiết có thể:
+
+d. Riêng đối với các bệnh truyền nhiễm mà thời gian cần cách ly đã được xác định rõ (như quai bị, sởi...) nếu bệnh nhân không có biến chứng, được chữa bệnh ngoài viện thì các bác sĩ, y sĩ, lương y nói trên chứng nhận cho nghỉ 1 lần từ 1 đến 10 ngày, tuỳ theo yêu cầu cách ly của mỗi loại bệnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

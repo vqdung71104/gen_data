@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Đại biểu HĐND đang giữ chức vụ ở các cơ quan khác nếu kiêm nhiệm các chức danh Chủ tịch HĐND, Trưởng ban của HĐND được hưởng phụ cấp kiêm nhiệm hằng tháng bằng 10% mức lương hiện hưởng.
+Điều 7. - Lương y khám bệnh kê đơn, lương y gia truyền và bác sỹ, y sỹ, y học dân tộc muốn đăng ký hành nghề khám bệnh, chữa bệnh phải có các điều kiện sau:
+
+Bộ Y tế cấp giấy phép hành nghề cho các lương y, bác sỹ, y sỹ y học dân tộc tại các cơ sở khám bệnh, chữa bệnh ở trung ương trực thuộc Bộ y tế.
+
+4. Lương y không mang quốc tịch Việt nam muốn hành nghề khám bệnh, chữa bệnh bằng y học cổ truyền dân tộc phải có giấy phép của Bộ Y tế.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

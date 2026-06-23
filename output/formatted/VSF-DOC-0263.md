@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1.2.2. Đối với các cuộc kiểm tra công tác thi đua, khen thưởng khác thời gian thực hiện kiểm tra không quá 05 ngày làm việc.
+2. Chỉ đạo Phòng Nội vụ hoặc Cơ quan Tổ chức - Nội vụ chủ trì, phối hợp với Ban Dân vận cùng cấp thẩm định kết quả tự đánh giá, phân loại công tác dân vận của các phòng, ban chuyên môn, đơn vị sự nghiệp công lập trực thuộc Ủy ban nhân dân cấp huyện và Ủy ban nhân dân cấp xã, tham mưu trình Ủy ban nhân dân cấp huyện xếp loại; đồng thời, tham mưu đề xuất Chủ tịch Ủy ban nhân dân cấp huyện khen thưởng đối với những cơ quan, đơn vị đạt thành tích tiêu biểu.
+
+15. Đề nghị khen thưởng, kỷ luật đối với Trưởng đoàn kiểm toán, Phó trưởng Đoàn kiểm toán, Tổ trưởng Tổ kiểm toán và các thành viên Đoàn kiểm toán khi có thành tích đột xuất hoặc có sai phạm trong thời gian thực hiện nhiệm vụ kiểm toán;
+
+Điều 8. Tiêu chuẩn, nhiệm vụ, khen thưởng người hoạt động không chuyên trách ở cấp xã
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Lê Thị Bình (Mã NV: VSF-NV-002, Chức danh: Quản lý dự án, Bộ phận: Nghiên cứu & Phát triển) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Hoàng Thị Mai (Mã NV: VSF-NV-006, Chức danh: Chuyên viên tài chính, Bộ phận: Tài chính) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

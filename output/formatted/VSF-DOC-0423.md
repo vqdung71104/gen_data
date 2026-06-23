@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-6. Tiêu chuẩn diện tích trong nhà ăn tập thể của doanh trại, trường và bệnh viện được chia theo đối tượng, gồm chiến sĩ, hạ sĩ quan; sĩ quan cấp úy, cấp tá (hoặc có mức lương cấp bậc hàm từ thiếu úy đến đại tá); cấp tướng (hoặc có mức lương của cấp bậc hàm từ thiếu tướng) trở lên.
+Điều 10. Bầu cử, bổ nhiệm, tuyển chọn, cho hưởng phụ cấp người hoạt động không chuyên trách ở cấp xã
+
+Điều 12. Bãi nhiệm, miễn nhiệm, thôi giữ chức danh, thôi việc, nghỉ hưu, cho thôi hưởng phụ cấp người hoạt động không chuyên trách ở cấp xã
+
+- Nghỉ việc không hưởng lương từ 01 tháng trở lên tính từ ngày 01 tháng 5 năm 2021 đến hết ngày 31 tháng 12 năm 2021;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

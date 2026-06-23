@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-| STT | Nội dung | Ngày/hệ số | |||| | 1 | Định mức hao phí nhân công tháng | 22 | | 2 | Số ngày nghỉ phép năm theo Luật | 12 | | 3 | Số ngày nghỉ lễ, tết (theo 2025) | 12 | | 4=(2+3)/12 | Số ngày nghỉ phép, lễ, tết bình quân tháng | 2,0 | | 5=(1+4)/1 | Hệ số điều chỉnh công phép, lễ, tết | 1,09 |
+VỀ VIỆC CÔNG BỐ THỦ TỤC HÀNH CHÍNH ĐƯỢC SỬA ĐỔI, BỔ SUNG LĨNH VỰC LAO ĐỘNG, TIỀN LƯƠNG VÀ BẢO HIỂM XÃ HỘI THUỘC PHẠM VI CHỨC NĂNG QUẢN LÝ CỦA BỘ NỘI VỤ
+
+Điều 1. Công bố kèm theo Quyết định này thủ tục hành chính được sửa đổi, bổ sung lĩnh vực lao động, tiền lương và bảo hiểm xã hội thuộc phạm vi chức năng quản lý của Bộ Nội vụ (có phụ lục kèm theo).
+
+Nơi nhận: - Như Điều 3; - Lãnh đạo Bộ; - Bộ Y tế; - Cục Kiểm soát TTHC (VPCP); - UBND, SNV các tỉnh, TP trực thuộc TW; - Trung tâm CNTT (đăng tải website); - Lưu: VT, Cục Tiền lương và BHXH, VP. | KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Chiến Thắng
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

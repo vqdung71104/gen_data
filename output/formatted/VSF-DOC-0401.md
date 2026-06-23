@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Hoàn thành nghiên cứu và tham mưu UBND tỉnh triển khai thực hiện kết quả nghiên cứu Đề án “Hợp tác triển khai hành lang kinh tế Quảng Trị (Việt Nam) - Salavan (Lào) - Ubon Ratchathani (Thái Lan)”; tham mưu thực hiện tốt các nội dung Kế hoạch hợp tác trong lĩnh vực hợp tác đầu tư, thương mại, du lịch, truyền thông, lao động giữa 03 tỉnh Quảng Trị - Savannakhet (Lào) - Mukdahan (Thái Lan), giai đoạn 2022 - 2024.
+2. Tổ chức thực hiện; Kiểm tra, giám sát tiến độ thực hiện chương trình hành động; báo cáo kết quả thực hiện gửi BHXH Việt Nam (Vụ Kế hoạch và Đầu tư) để tổng hợp, báo cáo Tổng Giám đốc BHXH Việt Nam theo quy định. Đồng thời phản ánh kết quả thực hiện vào báo cáo hàng tháng của đơn vị, đặc biệt là chỉ tiêu phát triển người tham gia, thu, nợ chậm đóng BHXH, BHYT, BHTN.
+
+Căn cứ Nghị quyết số 01/NQ-CP ngày 05/01/2024 của Chính phủ về nhiệm vụ, giải pháp chủ yếu thực hiện Kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2024;
+
+Căn cứ Nghị quyết số 99/2023/NQ-HĐND ngày 07/12/2023 của Hội đồng nhân dân tỉnh về kế hoạch phát triển kinh tế - xã hội năm 2024;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

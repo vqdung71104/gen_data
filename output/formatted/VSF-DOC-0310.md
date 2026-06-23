@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-9. Thực hiện các chỉ tiêu về xây dựng tuyến đường văn minh và Khu phố đạt chuẩn “Khu phố không rác” theo Kế hoạch Xây dựng Quận “Văn minh - Sạch đẹp -An toàn” giai đoạn 2010 - 2015 đã đề ra.
+- Xây dựng và thực hiện kế hoạch, quản lý kinh tế, tài chính và quản lý chất lượng huấn luyện an toàn, vệ sinh lao động.
+
+- Xây dựng và thực hiện kế hoạch, quản lý kinh tế, tài chính và quản lý chất lượng huấn luyện an toàn, vệ sinh lao động.
+
+- Xây dựng và thực hiện kế hoạch, quản lý kinh tế, tài chính và quản lý chất lượng huấn luyện an toàn vệ sinh lao động.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

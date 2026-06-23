@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Hướng dẫn sử dụng mẫu số 04a:
+d) Sử dụng, bảo quản trang thiết bị trong phạm vi được phân công, phát hiện và báo cáo kịp thời những lỗi kỹ thuật của trang thiết bị. Chịu trách nhiệm cá nhân về những phương tiện, tài sản được phân công quản lý;
+
+i) Thực hiện các quy định về y đức, quy tắc ứng xửvà các quy định khác của pháp luật có liên quan;
+
+c) Sử dụng thành thạo máy vi tính và các trang thiết bị, phần mềm tin học ứng dụng phục vụ công tác chuyên môn.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

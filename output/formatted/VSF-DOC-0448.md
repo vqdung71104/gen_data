@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-HỘI ĐỒNG NHÂN DÂN TỈNH SƠN LA KHOÁ XII, KỲ HỌP THỨ MƯỜI BA
+1. Sửa đổi, bổ sung điểm b khoản 1 Điều 12 Nghị quyết số 52/2021/NQ-HĐND được sửa đổi, bổ sung bởi điểm a khoản 2 Điều 1 Nghị quyết số 66/2022/NQ-HĐND và khoản 1 Điều 2 Nghị quyết số 83/2023/NQ-HĐND như sau:
+
+2. Sửa đổi, bổ sung điểm a khoản 3 Điều 12 Nghị quyết số 52/2021/NQ-HĐND được sửa đổi, bổ sung bởi điểm b khoản 2 Điều 1 Nghị quyết số 66/2022/NQ-HĐND và khoản 2 Điều 2 Nghị quyết số 83/2023/NQ-HĐND như sau:
+
+3. Sửa đổi, bổ sung điểm a khoản 1 Điều 13 Nghị quyết số 52/2021/NQ-HĐND được sửa đổi, bổ sung bởi điểm a khoản 3 Điều 1 Nghị quyết số 66/2022/NQ-HĐND và khoản 3 Điều 2 Nghị quyết số 83/2023/NQ-HĐND như sau:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

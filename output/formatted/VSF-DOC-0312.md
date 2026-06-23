@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Triển khai thực hiện song song với kiểm tra, giám sát để kịp thời phát hiện, biểu dương, tôn vinh, khích lệ, khen thưởng, nhân rộng các điển hình tiên tiến, các tập thể, cá nhân có thành tích trong Phong trào thi đua.
+2.3. Đối với Chi cục Thuế: gồm lãnh đạo Chi cục Thuế, Đội trưởng Đội Hành chính - Nhân Sự - Tài vụ - Ấn chỉ, đại diện cấp ủy Đảng, Công đoàn, Đoàn thanh niên, thanh tra nhân dân, công chức được phân công làm công tác thi đua khen thưởng... của đơn vị.
+
+1.1. Đối với các Vụ, đơn vị thuộc và trực thuộc Tổng cục Thuế: Tổ kiểm tra do Lãnh đạo Vụ phân công, thành phần gồm: Lãnh đạo Vụ, đơn vị phụ trách công tác thi đua khen thưởng (hoặc người được ủy quyền), đại diện Ban Chấp hành công đoàn, cán bộ làm công tác thi đua khen thưởng của Vụ, đơn vị và thành viên khác có liên quan do Thủ trưởng đơn vị quyết định.
+
+1.2. Đối với các Phòng thuộc Vụ, đơn vị thuộc và trực thuộc Tổng cục Thuế; Phòng thuộc Cục Thuế: Trưởng phòng phân công bộ phận thực hiện việc tự kiểm tra. Thành phần gồm: Lãnh đạo phòng, cán bộ làm công tác thi đua khen thưởng của Phòng và thành viên khác có liên quan theo yêu cầu của từng đợt tự kiểm tra.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

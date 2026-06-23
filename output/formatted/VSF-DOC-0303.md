@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Sơ kết 1 năm thực hiện kế hoạch phối hợp xây dựng mô hình “Tổ Công nhân đường phố phòng, chống tội phạm” giữa Công an quận 5 với Công ty TNHH MTV Dịch vụ Công ích quận 5 và được Công an Thành phố, Quận tặng Giấy khen cho 02 tập thể và 13 cá nhân đã có thành tích tốt trong việc tham gia phòng chống tội phạm.
+Cuối mỗi quý, năm, căn cứ kế hoạch công tác của Vụ, Lãnh đạo Vụ và toàn thể cán bộ Vụ xây dựng chương trình, kế hoạch công tác cho quý, năm sau.
+
+3. Xây dựng văn bản quy phạm pháp luật, chiến lược, chương trình, kế hoạch, đề án chung về chuyển đổi số phục vụ công tác chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ theo chức năng, nhiệm vụ được giao, trình cấp có thẩm quyền quyết định.
+
+- Phối hợp với Sở Nội vụ, Bảo hiểm xã hội tỉnh và các cơ quan liên quan lập kế hoạch kiểm tra về đóng BHXH, BHTN tại các đơn vị sử dụng lao động có dấu hiệu vi phạm pháp luật.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

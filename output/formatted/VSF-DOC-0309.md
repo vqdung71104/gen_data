@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Quản lý số lượng, chất lượng công chức, viên chức.
+1. Thông tư này hướng dẫn việc thực hiện chế độ bồi dưỡng bằng hiện vật đối với người lao động làm việc trong điều kiện có yếu tố nguy hiểm, độc hại.
+
+2. Thông tư này áp dụng đối với công chức, viên chức, người lao động, học sinh, sinh viên thực tập hay học nghề, tập nghề (sau đây gọi chung là người lao động) làm việc trong các doanh nghiệp, cơ quan, tổ chức, hợp tác xã sau:
+
+a) Các cơ quan hành chính; đơn vị sự nghiệp; lực lượng vũ trang (bao gồm cả lực lượng làm công tác cơ yếu);
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

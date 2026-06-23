@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Khi bổ nhiệm cán bộ phân đội phải tuyển chọn những người có đủ tiêu chuẩn về sức khỏe, chính trị, trình độ, năng lực đủ khả năng chỉ huy đơn vị DQTV hoàn thành nhiệm vụ được giao.
+- Quá trình chuẩn bị nhân sự ban chấp hành và danh sách nhân sự do ban chấp hành đương nhiệm giới thiệu để đại hội tham khảo (không đọc danh sách tại hội trường mà chuyển danh sách về các tổ thảo luận).
+
+- Căn cứ phương án cấu tạo ban chấp hành khóa mới được đại hội thông qua, tham khảo danh sách nhân sự do ban chấp hành đương nhiệm giới thiệu, từng tổ tiến hành đề cử, ứng cử và thảo luận, thống nhất danh sách đề cử, ứng cử.
+
+3. Đoàn Chủ tịch đại hội tổng hợp danh sách những người ứng cử, và được đề cử vào ban chấp hành để Đại hội biểu quyết thông qua danh sách bầu cử (danh sách bầu cử xếp theo thứ tự bảng chữ cái tiếng Việt và phải nhiều hơn số lượng được bầu ít nhất 10%). Sau đó đại hội bầu ban chấp hành khóa mới.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử
-Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Bùi Thị Hoa (Mã: VSF-NV-008) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
+Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Trần Văn An (Mã: VSF-NV-001) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
 Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình Nguyễn Minh Khoa phê duyệt.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

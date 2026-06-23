@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Mục 1: Ghi rõ không kỷ luật hay kỷ luật theo kết luận của tổ chức đảng cấp trên.
+Không có cán bộ, công chức, viên chức và người lao động vi phạm quy tắc ứng xử, đạo đức công vụ, suy thoái về đạo đức, lối sống bị xử lý kỷ luật từ hình thức khiển trách trở lên;
+
+Mỗi trường hợp cán bộ, công chức, viên chức, người lao động bị xử lý kỷ luật với hình thức khiển trách thì trừ 02 điểm/mỗi trường hợp;
+
+Cấp ủy, chính quyền, cơ quan, đơn vị, địa phương bị cấp trên phê bình nhắc nhở bằng văn bản hoặc cán bộ, công chức, viên chức, người lao động bị xử lý kỷ luật từ hình thức cảnh cáo trở lên thì trừ 4 điểm/mỗi trường hợp.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Giúp Bộ trưởng, Chủ nhiệm thực hiện chức năng tham mưu tổng hợp, điều phối giúp Chính phủ, Thủ tướng Chính phủ trong chỉ đạo, điều hành các lĩnh vực: Chuyển đổi số (bao gồm cả Chính phủ số, kinh tế số, xã hội số), dữ liệu số (bao gồm cả cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và cơ sở dữ liệu khác), công nghệ thông tin, công nghệ số, an toàn thông tin, an ninh mạng, tác chiến không gian mạng; cải cách hành chính, cải thiện môi trường kinh doanh và nâng cao năng lực cạnh tranh quốc gia; tham mưu và tổ chức triển khai chuyển đổi số phục vụ công tác chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ; thực hiện nhiệm vụ đơn vị chuyên trách về công nghệ thông tin và an toàn thông tin của Văn phòng Chính phủ.
+Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Tiền lương và Bảo hiểm xã hội, Vụ trưởng Vụ Pháp chế, Thủ trưởng các đơn vị thuộc và trực thuộc Bộ, Thủ trưởng các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./.
+
+2. Chi khoán văn phòng phẩm, thông tin liên lạc, khai thác tài liệu, Internet; tìm kiếm, tra cứu thông tin... cho đại biểu HĐND không hưởng lương từ ngân sách nhà nước
+
+Ngày 27/11/2025, Bộ Tài chính đã nhận được công văn số 11598/VPCP-KTTH ngày 26/11/2025 của Văn phòng Chính phủ, trong đó, Phó Thủ tướng Chính phủ Hồ Đức Phớc có ý kiến: “giao Bộ Tài chính xem xét ý kiến Đại biểu Quốc hội để tiếp thu trình Chính phủ, Quốc hội ngưỡng chịu thuế phù hợp với thuế thu nhập cá nhân sửa đổi, bổ sung”.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

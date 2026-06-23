@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-c) Biên bản nghiệm thu khối lượng, chất lượng công trình thăm dò khoáng sản đã thi công (bản chính);
+c) Các tài liệu tại điểm a, điểm b khoản này được đăng tải trên hệ thống “Họp không giấy” chậm nhất 03 ngày làm việc trước ngày khai mạc kỳ họp thường lệ.
+
+7. Trong trường hợp các dự thảo nghị quyết, đề án, báo cáo gửi đến chậm hơn thời hạn quy định tại khoản 3 Điều này hoặc không phải là văn bản chính thức theo quy định mà các Ban của Hội đồng nhân dân tỉnh không thể thực hiện nhiệm vụ thẩm tra thì các cơ quan trình dự thảo nghị quyết, đề án, báo cáo phải chịu trách nhiệm trước Hội đồng nhân dân tỉnh; Thường trực Hội đồng nhân dân tỉnh có thể xem xét, quyết định không đưa vào nội dung, chương trình kỳ họp.
+
+9. Đối với kỳ họp chuyên đề hoặc kỳ họp để giải quyết công việc phát sinh, đột xuất, thời hạn cơ quan trình dự thảo nghị quyết, báo cáo, đề án gửi tài liệu đến Thường trực Hội đồng nhân dân tỉnh; thời hạn các Ban gửi Báo cáo thẩm tra; thời hạn đăng tải tài liệu trên hệ thống “Họp không giấy” do Thường trực Hội đồng nhân dân tỉnh quyết định.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

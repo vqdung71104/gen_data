@@ -96,7 +96,7 @@ class AnchorExtractor:
                 text=chunk,
             )
             for index, chunk in enumerate(chunks, start=1)
-            if len(chunk) >= 20
+            if len(chunk) >= 80
         ]
 
     def _extract_pdf(self, file_path: Path) -> str:

@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-3. Giấy chứng nhận này có hiệu lực 05 năm kể từ ngày ký.
+b) Chi chuyển tiền, thanh toán cho các giao dịch vãng lai, giao dịch vốn theo quy định của pháp luật về quản lý ngoại hối;
+
+c) Chi chuyển đổi ra các loại ngoại tệ khác theo quy định của Ngân hàng Nhà nước Việt Nam;
+
+đ) Chi rút ngoại tệ tiền mặt cho cá nhân làm việc cho tổ chức khi được cử ra nước ngoài công tác;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

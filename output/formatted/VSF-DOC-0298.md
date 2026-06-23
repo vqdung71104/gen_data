@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Hình thức khen thưởng:
+Căn cứ kết quả thực hiện Phong trào thi đua của các tập thể, cá nhân, các cơ quan, đơn vị, doanh nghiệp thực hiện khen thưởng theo thẩm quyền theo quy định của pháp luật về thi đua, khen thưởng.
+
+Căn cứ thành tích trong tổ chức, thực hiện Phong trào thi đua, việc xét khen thưởng cho các tập thể, cá nhân tiêu biểu, xuất sắc được thực hiện theo quy định của pháp luật về thi đua, khen thưởng.
+
+Trên cơ sở sơ kết, đánh giá kết quả việc thực hiện giai đoạn 1, Vụ Tổ chức cán bộ chủ trì, tham mưu Hội đồng Thi đua - Khen thưởng Bộ tiếp tục triển khai giai đoạn 2 của Phong trào thi đua và tổng kết vào năm 2030.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng

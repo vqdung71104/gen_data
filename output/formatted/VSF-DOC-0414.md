@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-DANH SÁCH GỬI VĂN BẢN
+- Tàu hoả: Quan tài phải bọc kẽm trong có lót ni-lông và chất hút nước, phía ngoài bằng gỗ, phải có đóng xi của công an và y tế, và phải đặt ở toa riêng, kín.
+
+- Máy bay: Khâm liệm như đối với tầu hoả, trên máy bay có ngăn buồng riêng và kín (nếu là máy bay thường)
+
+Trong toa tầu, máy bay, tầu biển, ôtô và buồng dùng để xác người chết không được để bất cứ một vật gì khác ngoài quan tài, ảnh và hoa.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

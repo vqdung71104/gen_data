@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Thành viên vi phạm các quy định hoạt động trên thị trường TPCP tại SGDCKHN sẽ phải chịu một hoặc một số hình thức kỷ luật sau:
+Điều 41. Người nào vi phạm các quy định của Điều lệ này tuỳ theo mức độ vi phạm sẽ bị xử lý kỷ luật, xử lý hành chính hoặc truy cứu trách nhiệm hình sự.
+
+3. Quyết định cảnh cáo, phạt tiền, thu hồi tang vật, giấy phép hành nghề, giấy phép kinh doanh, sản xuất của các tổ chức Nhà nước, tập thể, tư nhân và công dân nếu vi phạm các quy định về vệ sinh, khám bệnh, chữa bệnh và dược.
+
+4. Quyết định khiển trách, cảnh cáo các tổ chức, cá nhân có hành vi cản trở công tác thanh tra y tế, báo cáo sai sự thật, không chấp hành đúng yêu cầu, quyết định của thanh tra.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

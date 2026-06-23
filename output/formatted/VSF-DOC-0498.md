@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Ủy ban nhân dân cấp xã được giữ lại 28% số thu quỹ phòng, chống thiên tai trên địa bàn các xã, phường, thị trấn để hỗ trợ chi thù lao cho lực lượng trực tiếp thu tại cấp xã là 5%; chi phí hành chính phát sinh liên quan đến công tác thu quỹ phòng, chống thiên tai tại cấp xã là 3%; chi thực hiện các nhiệm vụ phòng, chống thiên tai tại cấp xã là 20%; 72% số tiền thu quỹ phòng, chống thiên tai tại cấp xã còn lại nộp vào tài khoản quỹ ở cấp huyện do Ủy ban nhân dân tỉnh ủy quyền;
++ Thông tư số 08a/2010/TT-BTP ngày 25/3/2010 của Bộ Tư pháp về việc ban hành và hướng dẫn việc ghi chép, lưu trữ, sử dụng sổ, biểu mẫu hộ tịch.
+
++ Thông tư số 05/2012/TT-BTP ngày 23/5/2012 của Bộ Tư pháp sửa đổi, bổ sung một số điều của Thông tư số 08.a/2010/TT-BTP ngày 25/3/2010 của Bộ Tư pháp về việc ban hành và hướng dẫn việc ghi chép, lưu trữ, sử dụng sổ, biểu mẫu hộ tịch.
+
++ Thông tư số 09b/2013/TT-BTP ngày 20/5/2013 của Bộ Tư pháp sửa đổi, bổ sung một số điều của Thông tư số 08.a/2010/TT-BTP ngày 25 tháng 3 năm 2010 của Bộ Tư pháp về việc ban hành và hướng dẫn việc ghi chép, lưu trữ, sử dụng sổ, biểu mẫu hộ tịch và Thông tư số 05/2012/TT-BTP ngày 23 tháng 5 năm 2012 của Bộ Tư pháp sửa đổi, bổ sung một số điều của Thông tư số 08.a/2010/TT-BTP.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

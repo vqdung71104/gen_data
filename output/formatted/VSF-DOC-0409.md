@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-## Nguồn 2: Quyết định 499/QĐ-BNV năm 2025 công bố thủ tục hành chính được sửa đổi, bổ sung lĩnh vực lao động, tiền lương và bảo hiểm xã hội thuộc phạm vi chức năng quản lý của Bộ Nội vụ
+Để hoàn thành mục tiêu của tỉnh trong năm 2025 có 23,81% lực lượng lao động trong độ tuổi tham gia BHXH và 95,6% tỷ lệ bao phủ BHYT toàn dân; đến năm 2030 có 35,6% lực lượng lao động trong độ tuổi tham gia BHXH và 98% tỷ lệ bao phủ BHYT toàn dân, trong đó cần khắc phục hiệu quả tình trạng nợ lương, chậm đóng, trốn đóng BHXH và các hành vi gian lận, trục lợi quỹ BHXH, BHYT, BHTN, hạn chế tối đa người hưởng BHXH một lần; tăng cường công tác quản lý nhà nước về BHXH, BHYT, BHTN đảm bảo quyền và lợi ích chính đáng của người lao động, tạo môi trường sản xuất kinh doanh công bằng, lành mạnh; Chủ tịch UBND tỉnh yêu cầu:
+
+- Phối hợp với Bảo hiểm xã hội tỉnh trao đổi thông tin về tổ chức, cá nhân trả thu nhập từ tiền lương; trao đổi thông tin về kết quả kiểm tra và phối hợp công tác kiểm tra đối với tổ chức trả thu nhập trong việc thu BHXH, BHYT, BHTN và thu thuế.
+
+Nhà nước công nhận và bảo hộ quyền sở hữu, quyền thừa kế tài sản và thu nhập hợp pháp của các đơn vị kinh tế và của công dân thuộc các thành phần kinh tế này. Mọi hành vi xâm phạm các quyền đó đều bị xử lý theo pháp luật.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

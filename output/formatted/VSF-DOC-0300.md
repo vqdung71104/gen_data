@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Đề xuất giải pháp phát triển công nghệ, hạ tầng mạng cho Bộ và cho ngành.
+2. Triệu tập, chủ trì các hội nghị Ủy ban Kiểm tra Tổng Liên đoàn và báo cáo hoạt động, đề xuất chương trình hoạt động kiểm tra với Đoàn Chủ tịch, Ban Chấp hành Tổng Liên đoàn.
+
+a) Trên cơ sở đề xuất nhân sự của các sở, ban, ngành, Trung tâm tổng hợp trình Chủ tịch Ủy ban nhân dân tỉnh phê duyệt danh sách nhân sự hoặc thay đổi nhân sự được cử đến làm việc tại Trung tâm.
+
+1. Tổ chức và cá nhân muốn quảng cáo, giới thiệu thuốc trên các phương tiện thông tin đại chúng phải:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử

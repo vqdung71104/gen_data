@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Tuy nhiên, kỷ cương, kỷ luật hành chính vẫn còn một số hạn chế: việc chấp hành giờ giấc, hiệu quả làm việc ở một số cơ quan, đơn vị, địa phương chưa nghiêm; thực hiện chỉ đạo cấp trên còn chậm; công tác kiểm tra, giám sát chưa thường xuyên, xử lý vi phạm chưa kịp thời. Một bộ phận cán bộ, công chức, viên chức còn gây phiền hà cho người dân, doanh nghiệp. Bên cạnh đó, quá trình sắp xếp tổ chức bộ máy, chuyển giao nhiệm vụ từ cấp huyện xuống cấp xã và điều chỉnh phân cấp, phân quyền còn phát sinh vướng mắc, tiềm ẩn tình trạng chồng chéo, đùn đẩy trách nhiệm, ảnh hưởng đến hiệu lực, hiệu quả hoạt động của chính quyền thành phố.
+- Kết quả thực hiện thủ tục hành chính: Quyết định tạm đình chỉ hành nghề quản lý, thanh lý tài sản đối với Quản tài viên.
+
+Quản tài viên bị tạm đình chỉ hành nghề nếu thuộc một trong các trường hợp sau đây:
+
++ Quản tài viên là luật sư bị tước quyền sử dụng chứng chỉ hành nghề luật sư theo quy định của pháp luật về xử lý vi phạm hành chính trong lĩnh vực tư pháp hoặc bị xử lý kỷ luật bằng hình thức tạm đình chỉ tư cách thành viên Đoàn luật sư theo quy định của pháp luật về luật sư.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

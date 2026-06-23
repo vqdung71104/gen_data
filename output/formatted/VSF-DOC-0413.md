@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Căn cứ Nghị quyết số 66/NQ-CP ngày 26 tháng 3 năm 2025 của Chính phủ về Chương trình cắt giảm, đơn giản hóa thủ tục hành chính liên quan đến hoạt động sản xuất, kinh doanh năm 2025 và 2026;
+QUỐC HỘI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Nghị quyết số: 174/2024/QH15 | Hà Nội, ngày 30 tháng 11 năm 2024
+
+Căn cứ kết quả Kỳ họp thứ 8, Quốc hội khóa XV từ ngày 21 tháng 10 năm 2024 đến ngày 13 tháng 11 năm 2024 và từ ngày 20 tháng 11 năm 2024 đến ngày 30 tháng 11 năm 2024;
+
+5. Quốc hội cơ bản tán thành với Báo cáo tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân gửi đến Kỳ họp thứ 8, Quốc hội khóa XV, Báo cáo kết quả giám sát việc giải quyết, trả lời kiến nghị cử tri gửi đến Kỳ họp thứ 7, Quốc hội khóa XV và Báo cáo kết quả tiếp công dân, xử lý đơn thư và giám sát việc giải quyết khiếu nại, tố cáo của công dân gửi đến Quốc hội năm 2024; đánh giá cao nỗ lực của Chính phủ, Thủ tướng Chính phủ, các Bộ, ngành, cơ quan trung ương và chính quyền địa phương trong việc giải quyết, trả lời kiến nghị của cử tri; giải quyết đơn thư khiếu nại, tố cáo do các cơ quan của Quốc hội chuyển đến trong năm 2024.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

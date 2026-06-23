@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Cơ quan, tổ chức, đơn vị có thẩm quyền chưa xem xét xử lý kỷ luật đối với cán bộ, công chức, viên chức vi phạm chính sách dân số và kế hoạch hóa gia đình trong các trường hợp sau:
+3. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với ngân hàng giám sát và phạt tiền từ 35.000.000 đồng đến 50.000.000 đồng đối với thành viên Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc, Phó giám đốc hoặc Phó Tổng giám đốc, nhân viên nghiệp vụ của ngân hàng giám sát thực hiện một trong các hành vi vi phạm sau:
+
+4. Phạt tiền từ 100.000.000 đồng đến 150.000.000 đồng đối với ngân hàng lưu ký thực hiện một trong các hành vi vi phạm sau:
+
+2. Phạt tiền từ 10.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi vi phạm sau:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Lê Thị Bình (Mã NV: VSF-NV-002, Chức danh: Quản lý dự án, Bộ phận: Nghiên cứu & Phát triển) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Hoàng Thị Mai (Mã NV: VSF-NV-006, Chức danh: Chuyên viên tài chính, Bộ phận: Tài chính) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Thời gian bảo quản các loại lương thực, thực phẩm không vượt quá thời gian tối đa cho phép.
+Ti ền trợ cấp phục viên một lần | = | Ti ền lương tháng đóng BHXH của tháng liền kề trước thời điểm phục viên | x | S ố năm công tác trong Quân đội | x | 01 tháng
+
+Ví dụ 5: Đồng chí Hoàng Tuấn Mạnh, 32 tuổi, Thượng uý, Trung đội trưởng, có thời gian công tác trong quân đội là 14 năm 02 tháng (được tính thâm niên nghề là 14%), do đơn vị sáp nhập, không điều chỉnh sắp xếp được, phục viên về địa phương kể từ ngày 01/4/2025. Tiền lương tháng đóng bảo hiểm xã hội của tháng liền kề (tháng 3/2025) trước khi đồng chí Mạnh phục viên là:
+
+Lương Thư ợng úy (hệ số 5,00): | 2.340.000 đ x 5,00 = 11.700.000 đ ồng Ph ụ cấp chức vụ (hệ số 0,20): | 2.340.000 đ x 0,20 = 468.000 đ ồng Ph ụ cấp thâm niên nghề (14%): | 12.168.000 đ x 14% = 1.703.520 đ ồng T ổng số: 13.871.520 đồng/tháng
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

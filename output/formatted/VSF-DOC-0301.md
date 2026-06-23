@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-3. Trường hợp các văn bản được dẫn chiếu tại Nghị quyết này được sửa đổi, bổ sung, thay thế thì áp dụng theo các văn bản sửa đổi, bổ sung, thay thế đó./.
+Tùy tính chất kỳ họp và tình hình thực tế, Thường trực Hội đồng nhân dân tỉnh quyết định thành phần đại biểu mời tham dự kỳ họp.
+
+1. Trên cơ sở đề nghị của Thường trực Hội đồng nhân dân tỉnh, Hội đồng nhân dân tỉnh xem xét, quyết định tổ chức kỳ họp theo một trong các hình thức sau đây:
+
+1. Thường trực Hội đồng nhân dân tỉnh dự kiến chương trình kỳ họp Hội đồng nhân dân tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

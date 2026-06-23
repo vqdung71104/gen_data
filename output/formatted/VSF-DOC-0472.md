@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Chi tiền lương, hoạt động phí cho đại biểu HĐND: Thực hiện theo Điều 3 Nghị quyết 1206/2016/NQ-UBTVQH13 ngày 13 tháng 5 năm 2016 của Ủy ban Thường vụ Quốc hội.
+1. Chậm nhất trước ngày 31 tháng 01 hàng năm, người đứng đầu đơn vị có trách nhiệm rà soát cán bộ, công chức có thành tích xuất sắc được cấp có thẩm quyền công nhận, đủ điều kiện, tiêu chuẩn xét nâng bậc lương trước thời hạn do lập thành tích xuất sắc trong thực hiện nhiệm vụ của đơn vị; trao đổi với cấp ủy lựa chọn cán bộ, công chức có đủ tiêu chuẩn, điều kiện xét nâng bậc lương trước thời hạn do lập thành tích xuất sắc.
+
+2. Các đơn vị lập danh sách đề nghị nâng bậc lương trước thời hạn của cán bộ, công chức thuộc đơn vị mình gửi về Vụ Tổ chức cán bộ trước ngày 31 tháng 01 của năm sau liền kề với năm xét nâng bậc lương trước thời hạn. Nếu quá thời hạn nêu trên, đơn vị nào không có văn bản đề nghị thì coi như đơn vị đó không có nhu cầu xét nâng bậc lương trước thời hạn đối với cán bộ, công chức thuộc phạm vi quản lý.
+
+4. Vụ Tổ chức cán bộ tập hợp danh sách, thẩm định hồ sơ đề nghị của các đơn vị, trình Hội đồng xét nâng bậc lương trước thời hạn do lập thành tích xuất sắc trong thực hiện nhiệm vụ đối với công chức cơ quan Bộ Xây dựng xem xét.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

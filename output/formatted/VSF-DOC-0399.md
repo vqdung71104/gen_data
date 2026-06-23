@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Tài liệu chính thức của phiên họp Thường trực Hội đồng nhân dân tỉnh được cơ quan, tổ chức, cá nhân có liên quan chuẩn bị theo dự kiến chương trình phiên họp. Tài liệu khác do Chủ tịch Hội đồng nhân dân tỉnh quyết định theo đề nghị của Trưởng Ban của Hội đồng nhân dân tỉnh, Chánh Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh.
+5. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chủ trì, phối hợp với Ban được phân công thẩm tra, cơ quan trình dự thảo nghị quyết, đề án và các cơ quan có liên quan rà soát, đảm bảo đầy đủ hồ sơ; thống nhất tiếp thu hoặc không tiếp thu các ý kiến thẩm tra và ý kiến thảo luận của đại biểu Hội đồng nhân dân tỉnh; thống nhất các số liệu tại nội dung, danh mục và phụ lục của dự thảo nghị quyết (nếu có); ký biên bản và hoàn chỉnh dự thảo nghị quyết, đề án để trình ký chứng thực theo quy định.
+
+1. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh có trách nhiệm gửi Phiếu ghi nội dung chất vấn cho đại biểu Hội đồng nhân dân tỉnh chậm nhất là 20 ngày trước ngày khai mạc kỳ họp.
+
+Sau ngày bế mạc kỳ họp, tùy tình hình thực tế, Thường trực Hội đồng nhân dân tỉnh có thể tổ chức họp để đánh giá, rút kinh nghiệm công tác chuẩn bị và tổ chức kỳ họp. Thành phần mời tham dự gồm: Đại diện lãnh đạo Ủy ban nhân dân tỉnh; đại diện Ban Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh; lãnh đạo các Ban của Hội đồng nhân dân tỉnh; lãnh đạo Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh; các cơ quan, cá nhân có liên quan.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

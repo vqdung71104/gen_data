@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Nghị quyết này đã được Hội đồng Thẩm phán Toà án nhân dân tối cao thông qua ngày 05 tháng 11 năm 2004 và có hiệu lực thi hành sau mười lăm ngày, kể từ ngày đăng Công báo.
+2. Cơ quan báo chí được mời tham dự, đưa tin về phiên họp và các hoạt động khác của Thường trực Hội đồng nhân dân tỉnh, trừ phiên họp kín và các nội dung thuộc bí mật nhà nước.
+
+3. Chủ tịch Hội đồng nhân dân tỉnh quyết định việc phát thanh, truyền hình trực tiếp các phiên họp hoặc hoạt động khác của Thường trực Hội đồng nhân dân tỉnh.
+
+4. Tham gia đầy đủ các cuộc họp, các hoạt động giám sát, khảo sát, thẩm tra và các hoạt động khác của Ban. Tham gia thảo luận, chất vấn tại kỳ họp Hội đồng nhân dân tỉnh; phiên họp chất vấn, giải trình của Thường trực Hội đồng nhân dân tỉnh theo sự phân công của Thường trực Hội đồng nhân dân và Trưởng Ban của Hội đồng nhân dân tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

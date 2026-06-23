@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Trường THPT Lương Định Của (thành phố Cần Thơ cǜ);
+VỀ VIỆC CÔNG BỐ DANH MỤC 01 THỦ TỤC HÀNH CHÍNH ĐƯỢC SỬA ĐỔI, BỔ SUNG TRONG LĨNH VỰC LAO ĐỘNG, TIỀN LƯƠNG VÀ BẢO HIỂM XÃ HỘI THUỘC PHẠM VI CHỨC NĂNG QUẢN LÝ CỦA SỞ NỘI VỤ TỈNH BẾN TRE
+
+Căn cứ Quyết định số 499/QĐ-BNV ngày 17 tháng 5 năm 2025 của Bộ Nội vụ về việc công bo thủ tục hành chính được sửa đổi, bổ sung lĩnh lao động, tiền lương và bảo hiểm xã hội thuộc phạm vi chức năng quản lý của Bộ Nội vụ;
+
+Điều 1. Công bố kèm theo Quyết định này danh mục 01 thủ tục hành chính được sửa đổi, bổ sung trong lĩnh vực lao động, tiền lương và bảo hiểm xã hội thuộc phạm vi chức năng quản lý của Sở Nội vụ tỉnh Bến Tre (Phụ lục kèm theo).
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

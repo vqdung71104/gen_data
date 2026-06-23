@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Chú ý: Tổ chức hội nghị lấy ý kiến giới thiệu là chính. Trường hợp các đối tượng lấy ý kiến làm việc ở nhiều địa phương, phân tán, khó tổ chức hội nghị thì có thể gửi công văn nói rõ yêu cầu, kèm theo phiếu lấy ý kiến đến từng người.
+2.2. Đối với hình thức điều động, luân chuyển cán bộ từ xã, phường, thị trấn lên học việc tại huyện, thành phố: Là cán bộ đương chức, nhất là cán bộ trẻ mới được bổ nhiệm vào cán bộ chủ chốt xã, phường, thị trấn; có trình độ văn hoá, chuyên môn, lý luận chính trị và năng lực đáp ứng với yêu cầu công việc nhưng thiếu kinh nghiệm trong công tác thực tiễn về lãnh đạo, quản lý, điều hành.
+
+- Chủ toạ phiên toà giới thiệu những người tiến hành tố tụng và hỏi Kiểm sát viên, những người tham gia tố tụng xem họ có đề nghị thay đổi Thẩm phán, Hội thẩm, Kiểm sát viên, Thư ký Toà án, người giám định, người phiên dịch hay không. (25)
+
+1. Trung tâm Tin học gồm: Giám đốc, các Phó Giám đốc, viên chức và người lao động. Việc bổ nhiệm, miễn nhiệm và cách chức Giám đốc, Phó Giám đốc do Tổng Kiểm toán Nhà nước quyết định.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử
-Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Nguyễn Thị Lan (Mã: VSF-NV-004) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
+Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Bùi Thị Hoa (Mã: VSF-NV-008) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
 Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình Nguyễn Minh Khoa phê duyệt.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

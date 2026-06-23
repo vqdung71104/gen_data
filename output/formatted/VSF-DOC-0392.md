@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-c) Xây dựng chương trình công tác hàng tuần, tháng, quý của Lãnh đạo Bộ; theo dõi, điều phối lịch làm việc và tổ chức các cuộc họp, các buổi làm việc của Lãnh đạo Bộ; chủ trì hoặc phối hợp với các đơn vị chuẩn bị chương trình, nội dung, tài liệu phục vụ Lãnh đạo Bộ dự các buổi làm việc, hội nghị, hội thảo hoặc đi công tác;
+2. Thường trực Hội đồng nhân dân tỉnh cung cấp thông tin, tài liệu khác liên quan đến nội dung kỳ họp khi đại biểu Hội đồng nhân dân tỉnh có yêu cầu.
+
+1. Thường trực Hội đồng nhân dân tỉnh phối hợp với Ủy ban nhân dân tỉnh chỉ đạo triển khai, thực hiện các Nghị quyết của Hội đồng nhân dân tỉnh đã ban hành và chỉ đạo các cơ quan chuyên môn chuẩn bị tờ trình, đề án, dự thảo nghị quyết và các hồ sơ, tài liệu để trình Hội đồng nhân dân tỉnh tại kỳ họp.
+
+1. Mục đích: Việc xây dựng chủ đề, tài liệu phục vụ công tác thông tin, tuyên truyền về dân tộc, tôn giáo để phục vụ tư liệu, tài liệu cho việc sản xuất các sản phẩm thông tin, tuyên truyền trên phương tiện thông tin đại chúng (bao gồm tài liệu phục vụ tuyên truyền bằng các hình thức nghệ thuật và các hoạt động ứng dụng công nghệ thông tin vào công tác thông tin, tuyên truyền) và phục vụ các hình thức thông tin, tuyên truyền khác (phục vụ công tác bồi dưỡng, tập huấn cho các đối tượng làm công tác thông tin, tuyên truyền về dân tộc, tôn giáo trong các ngành, lĩnh vực hoặc phổ biến tại các hội nghị, hội thảo; phục vụ tổ chức tìm hiểu kiến thức).
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

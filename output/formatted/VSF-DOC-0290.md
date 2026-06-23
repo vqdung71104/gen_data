@@ -14,6 +14,10 @@ Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinS
 
 b) Công nghệ thông tin (bao gồm cả nghiên cứu, ứng dụng, phát triển nguồn nhân lực công nghệ thông tin, công nghiệp công nghệ thông tin), công nghệ số (bao gồm cả công nghiệp công nghệ số, công nghiệp bán dẫn, trí tuệ nhân tạo, chuỗi khối, điện toán đám mây và các công nghệ số mới);
 
+22. Theo dõi, tổng hợp tình hình công tác của Bộ Khoa học và Công nghệ (đối với lĩnh vực chuyển đổi số quốc gia, công nghệ thông tin, công nghệ số); Bộ Công an (đối với lĩnh vực dữ liệu số, an toàn thông tin, an ninh mạng và Đề án phát triển ứng dụng dữ liệu về dân cư, định danh và xác thực điện tử phục vụ chuyển đổi số quốc gia); Bộ Quốc phòng (đối với lĩnh vực tác chiến không gian mạng); Bộ Nội vụ (đối với lĩnh vực cải cách hành chính); Bộ Tư pháp (đối với lĩnh vực cải cách thủ tục hành chính); Bộ Tài chính (đối với lĩnh vực cải thiện môi trường kinh doanh và nâng cao năng lực cạnh tranh quốc gia).
+
+Tuy nhiên, do lạm phát cao (chỉ số giá 11,54%), lãi suất cao, ảnh hưởng tiêu cực đến sản xuất - kinh doanh và cải thiện dân sinh, làm chậm tốc độ tăng trưởng các ngành dịch vụ, công nghiệp - xây dựng, nông nghiệp so với cùng kỳ; an ninh trật tự ở một số địa bàn còn diễn biến phức tạp, việc tranh chấp lao động tập thể trên địa bàn gia tăng, tai nạn giao thông tăng cả về số vụ, số người chết, số người bị thương; vấn đề ngập nước, dịch bệnh, vệ sinh an toàn thực phẩm, môi trường sống chưa đáp ứng yêu cầu phát triển của thành phố; thủ tục hành chính còn gây phiền hà cho doanh nghiệp và nhân dân; đời sống nhân dân, nhất là người có thu nhập thấp còn nhiều khó khăn.
+
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương
 Kỹ thuật phần cứng thực hiện chi trả lương theo bảng hệ số lương VinSmartFuture:

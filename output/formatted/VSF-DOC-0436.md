@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-13. Hội Người cao tuổi tỉnh: phối hợp với Sở Y tế và các cơ quan, đơn vị, địa phương có liên quan triển khai thực hiện các nhiệm vụ được giao tại Kế hoạch; triển khai “Tháng hành động vì người cao tuổi Việt Nam”; cuộc vận động “Toàn dân chăm sóc phụng dưỡng và phát huy vai trò người cao tuổi”; đẩy mạnh phong trào “Tuổi cao - Gương sáng”; theo chức năng, nhiệm vụ thực hiện và triển khai nhiệm vụ chăm sóc và phát huy vai trò của người cao tuổi.
+a) Các dự án luật, dự thảo nghị quyết của Quốc hội; dự án pháp lệnh, dự thảo nghị quyết của Ủy ban Thường vụ Quốc hội; dự thảo nghị định của Chính phủ; dự thảo văn bản quy phạm pháp luật chuyên ngành, lĩnh vực theo chương trình, kế hoạch xây dựng pháp luật hàng năm của Bộ và các nghị quyết, cơ chế, chính sách, dự án, đề án theo phân công của Bộ trưởng;
+
+13. Đề xuất trình Bộ danh mục các chương trình, dự án đầu tư thuộc phạm vi quản lý của Cục. Phối hợp với cơ quan quản lý chuyên ngành của Bộ thẩm định các chương trình, dự án đầu tư thuộc phạm vi quản lý của Cục; thực hiện nhiệm vụ chủ đầu tư các chương trình, dự án đầu tư được Bộ trưởng giao.
+
+a) Xây dựng, trình Bộ chương trình, dự án hợp tác quốc tế thuộc phạm vi quản lý của Cục;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

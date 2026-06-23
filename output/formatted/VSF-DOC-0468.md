@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Đề xuất giải pháp phát triển công nghệ, hạ tầng mạng cho Bộ và cho ngành.
++ Bước 3 - Phòng nghiệp vụ thẩm tra hồ sơ và đề xuất ý kiến giải quyết với Giám đốc Sở Tư pháp. Giám đốc cho thay đổi nội dung Giấy đăng ký hoạt động của Trung tâm hỗ trợ kết hôn hoặc văn bản thông báo từ chối thay đổi nội dung Giấy đăng ký hoạt động của Trung tâm hỗ trợ kết hôn.
+
++ Bước 3 - Phòng nghiệp vụ thẩm tra hồ sơ và đề xuất ý kiến giải quyết với Giám đốc Sở Tư pháp.
+
+8. Kết thúc phiên chất vấn, Chủ tọa kỳ họp nhận xét, đánh giá mặt được, chưa được của từng vấn đề và đề xuất, kiến nghị Hội đồng nhân dân tỉnh có biện pháp xử lý trong thời gian tới.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử

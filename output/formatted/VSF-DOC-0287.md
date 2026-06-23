@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh có trách nhiệm gửi Phiếu ghi nội dung chất vấn cho đại biểu Hội đồng nhân dân tỉnh chậm nhất là 20 ngày trước ngày khai mạc kỳ họp.
+Tài liệu chính thức của phiên họp Thường trực Hội đồng nhân dân tỉnh được cơ quan, tổ chức, cá nhân có liên quan chuẩn bị theo dự kiến chương trình phiên họp. Tài liệu khác do Chủ tịch Hội đồng nhân dân tỉnh quyết định theo đề nghị của Trưởng Ban của Hội đồng nhân dân tỉnh, Chánh Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh.
+
+1. Sau khi kết thúc từng nội dung được Thường trực Hội đồng nhân dân tỉnh xem xét, cho ý kiến tại phiên họp, căn cứ ý kiến kết luận của Chủ tịch Hội đồng nhân dân hoặc Phó Chủ tịch Hội đồng nhân dân tỉnh điều hành nội dung phiên họp, Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chủ trì, phối hợp với các Ban của Hội đồng nhân dân tỉnh dự thảo văn bản kết luận của Thường trực Hội đồng nhân dân tỉnh về từng nội dung thuộc lĩnh vực phụ trách trình Chủ tịch Hội đồng nhân dân hoặc Phó Chủ tịch Hội đồng nhân dân tỉnh xem xét, quyết định.
+
+2. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh có trách nhiệm chuẩn bị hồ sơ để Thường trực Hội đồng nhân dân tỉnh cho ý kiến tại phiên họp Thường trực Hội đồng nhân dân tỉnh hoặc lấy ý kiến thành viên Thường trực Hội đồng nhân dân tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

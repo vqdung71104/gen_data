@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-b) Cấp xã: 700.000 đồng/nghị quyết.
+1. Nghị quyết này có hiệu lực thi hành kể từ ngày 26 tháng 01 năm 2026 đến hết ngày 28 tháng 02 năm 2027.
+
+3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị quyết này.
+
+DANH MỤC CÁC VĂN BẢN QUY PHẠM PHÁP LUẬT CẦN SỬA ĐỔI, BỔ SUNG CÓ LIÊN QUAN ĐẾN NGHỊ QUYẾT (Kèm theo Nghị quyết số 66.12/2026/NQ-CP ngày 26 tháng 01 năm 2026 của Chính phủ)
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

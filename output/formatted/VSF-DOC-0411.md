@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-g) Thanh tra lại vụ việc đã có kết luận của Cục thuộc Bộ Tài chính được giao thực hiện chức năng thanh tra chuyên ngành; vụ việc thuộc phạm vi quản lý nhà nước của Bộ Tài chính đã có kết luận của Thanh tra Sở Tài chính nhưng phát hiện có dấu hiệu vi phạm pháp luật qua xem xét, xử lý khiếu nại, tố cáo, kiến nghị, phản ánh;
++ Biên soạn chương trình, nội dung tuyên truyền, phổ biến rộng rãi đến cán bộ, công chức, viên chức và Nhân dân về các biện pháp xử lý hành chính đối với các hành vi vi phạm nếp sống văn hóa trong giao tiếp cộng đồng;
+
+- Tuyên truyền, vận động các tầng lớp Nhân dân không vi phạm luật giao thông đường bộ, không tổ chức và tham gia đua xe trái phép;
+
+- Chấn chỉnh công tác thanh tra, kiểm tra môi trường và kịp thời phát hiện, xử lý các hành vi vi phạm pháp luật về môi trường.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt

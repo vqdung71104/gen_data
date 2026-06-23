@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Chi cho con người: Đảm bảo chi đầy đủ quỹ lương theo biên chế thực tế thực hiện (không được vượt mức biên chế được phê duyệt).
+đ) Trợ cấp thêm hằng tháng bằng 70% mức lương hiện hưởng cộng phụ cấp chức vụ lãnh đạo và phụ cấp thâm niên vượt khung (nếu có). Trợ cấp này được chi trả cùng kỳ lương hằng tháng và không dùng để tính đóng hưởng bảo hiểm xã hội, bảo hiểm y tế;
+
+2. Sinh viên tốt nghiệp các trường đại học, cao đẳng, người không hưởng lương trong các cơ quan, tổ chức, đơn vị của Đảng, Nhà nước, Mặt trận Tổ quốc và các tổ chức chính trị - xã hội khác:
+
+- Được cơ quan có thẩm quyền ký hợp đồng lao động; mức tiền công hằng tháng tương đương mức lương của cán bộ, công chức xã có cùng trình độ và thâm niên công tác.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

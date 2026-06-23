@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-4. Cơ quan báo chí có thể được mời tham dự và đưa tin các nội dung tại kỳ họp Hội đồng nhân dân tỉnh theo quyết định của Thường trực của Hội đồng nhân dân tỉnh.
+1. Dự kiến nội dung, chương trình kỳ họp; thống nhất và biểu quyết thông qua chương trình kỳ họp.
+
+3. Dự kiến các vấn đề đưa ra thảo luận tại phiên họp Hội đồng nhân dân tỉnh hoặc tại phiên thảo luận tổ; chia tổ thảo luận.
+
+4. Bảo đảm thảo luận dân chủ, tạo điều kiện để các đại biểu đóng góp ý kiến; dành thời gian thỏa đáng cho việc chất vấn và trả lời chất vấn tại kỳ họp.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

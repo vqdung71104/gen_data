@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Triển khai Kế hoạch thực hiện Quy hoạch phát triển điện lực Quốc gia thời kỳ 2021-2030, tầm nhìn đến năm 2050 trên địa bàn tỉnh (sau khi Thủ tướng Chính phủ phê duyệt); Quy hoạch phát triển năng lượng Quốc gia thời kỳ 2021-2030, tầm nhìn đến năm 2050 trên địa bàn tỉnh. Đẩy mạnh phát triển công nghiệp trên cơ sở khai thác, phát huy các ngành có lợi thế như: công nghiệp năng lượng, công nghiệp chế biến nông - lâm - thủy sản, công nghiệp phụ trợ, công nghiệp silicat, dệt may...; sản xuất vật liệu xây dựng cao cấp, công nghiệp khai thác và chế biến khoáng sản. Nâng cao chất lượng và khả năng cạnh tranh, tăng hàm lượng công nghệ cao. Đẩy mạnh thu hút các dự án đầu tư công nghiệp lớn, công nghệ tiên tiến.
+1. Sở Tài nguyên và Môi trường là cơ quan chủ trì phối hợp với các Sở: Kế hoạch và Đầu tư, Công Thương, Xây dựng, Lao động Thương binh và Xã hội, Nông nghiệp và Phát triển nông thôn, Công an tỉnh, Cục Thuế tỉnh và Ủy ban nhân dân cấp huyện tiến hành thanh tra, kiểm tra định kỳ hoạt động khoáng sản trên địa bàn tỉnh.
+
+b) Định hướng công tác điều hành giá, báo cáo công tác điều hành giá định kỳ hoặc đột xuất; chiến lược và kế hoạch phát triển nghề thẩm định giá ở Việt Nam.
+
+13. Tổ chức nghiên cứu khoa học hoặc hợp tác nghiên cứu khoa học với các đơn vị trong và ngoài ngành theo kế hoạch và nội dung được cấp có thẩm quyền phê duyệt.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

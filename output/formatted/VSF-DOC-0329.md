@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Các Ban của Hội đồng nhân dân tỉnh gửi báo cáo thẩm tra đến Thường trực Hội đồng nhân dân tỉnh và cơ quan trình dự thảo nghị quyết, báo cáo, đề án chậm nhất là 05 ngày trước ngày khai mạc kỳ họp thường lệ.
+1.7. Đoàn kiểm tra và đơn vị thống nhất nội dung biên bản và cùng ký vào biên bản.
+
+2.6. Biên bản tự kiểm tra phải được thông qua từng thành viên trong tổ kiểm tra để thống nhất và cùng ký vào biên bản.
+
+1.2. Nhận biên bản kiểm tra và yêu cầu giải thích nội dung biên bản kiểm tra. Nếu có phát sinh những vấn đề chưa thống nhất giữa đơn vị và đoàn, tổ kiểm tra thì đơn vị được kiểm tra có quyền kiến nghị, bảo lưu ý kiến của mình. Ý kiến bảo lưu và kiến nghị của đơn vị được kiểm tra được ghi vào biên bản kiểm tra.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

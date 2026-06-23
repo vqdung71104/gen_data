@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Xét Tờ trình số 279/TTr-HĐND ngày 11 tháng 9 năm 2025 của Ban Pháp chế của Hội đồng nhân dân tỉnh về dự thảo Nghị quyết ban hành Quy chế làm việc của Hội đồng nhân dân tỉnh, Thường trực Hội đồng nhân dân tỉnh, các Ban của Hội đồng nhân dân tỉnh, Tổ đại biểu Hội đồng nhân dân tỉnh và đại biểu Hội đồng nhân dân tỉnh Đắk Lắk; Báo cáo thẩm tra số 71/BC-HĐND ngày 13 tháng 9 năm 2025 của Ban Dân tộc của Hội đồng nhân dân tỉnh; Báo cáo 85/BC-HĐND ngày 14 tháng 9 năm 2025 của Ban Pháp chế Hội đồng nhân dân tỉnh về việc tiếp thu, giải trình ý kiến thẩm tra dự thảo Nghị quyết; ý kiến thảo luận của đại biểu Hội đồng nhân dân tỉnh tại kỳ họp;
+- Tổ chức thực hiện có hiệu quả Kết luận số 52-KL/TW ngày 30 tháng 5 năm 2019 của Ban Bí thư Trung ương Đảng “về tiếp tục thực hiện Nghị quyết Trung ương 7 khóa X về xây dựng đội ngũ trí thức trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước”.
+
+Chính phủ đã trình Ủy ban Thường vụ Quốc hội dự thảo Nghị quyết về tiêu chuẩn của đơn vị hành chính. Trên cơ sở đó, ngày 06/12/2025, Ủy ban Pháp luật và Tư pháp của Quốc hội đã họp Phiên toàn thể lần thứ 10 để thẩm tra dự thảo Nghị quyết (Nghị quyết sẽ thông qua trong thời gian diễn ra kỳ họp 10).
+
+[4] Nghị quyết số 332/NQ-CP ngày 15/10/2025 của Chính phủ về số lượng cấp phó của phòng chuyên môn và tương đương, Trung tâm Phục vụ hành chính công thuộc Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc trung ương.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

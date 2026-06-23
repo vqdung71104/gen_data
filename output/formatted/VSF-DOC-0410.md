@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Việc xét đề nghị tặng danh hiệu Nghệ nhân, Thợ giỏi của cấp cơ sở được hoàn thành và gửi hồ sơ đăng ký xét tặng danh hiệu Nghệ nhân, Thợ giỏi cấp tỉnh về Sở Công Thương, định kỳ trước ngày 30/6 của năm tổ chức xét tặng hoặc theo thời gian yêu cầu của cơ quan Thường trực Hội đồng xét duyệt cấp tỉnh.
+2.2. Báo cáo bằng văn bản về công tác thi đua, khen thưởng theo đúng nội dung quy định tại kế hoạch kiểm tra hàng năm của Tổng cục Thuế (Cục Thuế) và các nội dung cần thiết khác.
+
+1.2.1. Đối với các cuộc kiểm tra công tác thi đua, khen thưởng do lãnh đạo Tổng cục Thuế ký quyết định kiểm tra có nhiều đơn vị được kiểm tra, nội dung kiểm tra nhiều và phức tạp, thời gian thực hiện kiểm tra tại các đơn vị không quá 10 ngày làm việc.
+
+1.2.2. Đối với các cuộc kiểm tra công tác thi đua, khen thưởng khác thời gian thực hiện kiểm tra không quá 05 ngày làm việc.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng

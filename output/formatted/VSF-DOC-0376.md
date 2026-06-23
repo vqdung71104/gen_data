@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-19. Lập biên bản vi phạm hành chính, ra quyết định xử phạt và áp dụng các biện pháp khắc phục hậu quả hoặc yêu cầu Trưởng Đoàn kiểm toán, Phó trưởng Đoàn kiểm toán, Tổ trưởng Tổ kiểm toán, Kiểm toán viên nhà nước lập biên bản vi phạm hành chính; yêu cầu Trưởng Đoàn kiểm toán ra quyết định xử phạt và áp dụng các biện pháp khắc phục hậu quả theo quy định của Pháp lệnh Xử phạt vi phạm hành chính trong lĩnh vực Kiểm toán nhà nước.
+4. Kịp thời thông báo ngay cho cơ quan, đơn vị có thẩm quyền biết các thông tin về hành vi vi phạm pháp luật.
+
+5. Không được vi phạm các chuẩn mực về thuần phong mỹ tục để bảo đảm sự văn minh, tiến bộ của xã hội.
+
+6. Không được lợi dụng chức vụ, quyền hạn khi tham gia các hoạt động xã hội để tiếp tay hoặc bao che cho các hành vi vi phạm pháp luật dưới mọi hình thức.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

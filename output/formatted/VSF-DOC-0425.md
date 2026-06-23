@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-3. Thời hiệu kỷ luật (Điều 4)
+2. Tăng cường hoạt động thanh tra, kiểm tra công vụ; xây dựng cơ chế giám sát, phát hiện vi phạm
+
+- Các cơ quan dân cử, Mặt trận tổ quốc, các tổ chức chính trị - xã hội, các doanh nghiệp, các cơ quan thông tấn, báo chí và Nhân dân tăng cường giám sát hoạt động công vụ của các cấp chính quyền, các cơ quan, tổ chức, đơn vị có liên quan; kịp thời có ý kiến phản ánh đến UBND các cấp về hành vi vi phạm kỷ cương, kỷ luật công vụ, nhất là hành vi gây khó khăn, vướng mắc, phiền hà cho người dân và doanh nghiệp trong giải quyết công việc.
+
+- Tăng cường chỉ đạo hướng dẫn, triển khai công tác thanh tra, kiểm tra, giám sát việc thực hiện tuyển dụng, bổ nhiệm, đào tạo, bồi dưỡng, điều động, luân chuyển, biệt phái, miễn nhiệm, khen thưởng, xử lý kỷ luật cán bộ, công chức, viên chức có vi phạm trong thi hành công vụ theo quy định. Định kỳ hằng năm rà soát, tổng hợp, xây dựng kế hoạch tiến hành các cuộc thanh tra hoạt động công vụ, gửi Thanh tra tỉnh tổng hợp chung vào Kế hoạch thanh tra hàng năm của tỉnh theo đúng thời hạn quy định.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

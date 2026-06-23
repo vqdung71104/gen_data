@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-## Nguồn 1: Quyết định 2089/QĐ-BKHCN năm 2014 về phân cấp quản lý công, viên chức trong đơn vị trực thuộc Bộ Khoa học và Công nghệ
+Chi tổ chức cuộc thi, hội thi sân khấu, thi trên mạng internet, thi trên sóng phát thanh - truyền hình có thêm chi thuê dẫn chương trình, thuê diễn văn nghệ lồng ghép tiểu phẩm pháp luật; chi phí hậu kỳ, hội trường, trang thiết bị và các khoản chi khác phục vụ cuộc thi: mức chi thực hiện theo quy định tại điểm c khoản 13 Điều 3 Thông tư số 56/2023/TT-BTC và theo chứng từ chi thực tế hợp pháp được cấp có thẩm quyền phê duyệt trong dự toán ngân sách hàng năm.
+
+c) Mức chi tổ chức cuộc thi sân khấu, thi trên internet, có thêm mức chi đặc thù: thực hiện theo quy định tại điểm c khoản 13 Điều 3 Thông tư số 56/2023/TT-BTC.
+
+d) Chi giải thưởng: thực hiện theo quy định tại điểm d khoản 13 Điều 3 Thông tư số 56/2023/TT-BTC.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

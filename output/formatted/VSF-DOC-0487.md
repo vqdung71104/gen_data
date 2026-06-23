@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Căn cứ Nghị định số 39/2012/NĐ-CP ngày 27/04/2012 của Chính phủ về việc sửa đổi, bổ sung một số điều của Nghị định số 42/2010/NĐ-CP ngày 15/04/2010 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thi đua, khen thưởng và Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng;
+3. Việc xét tặng danh hiệu Nghệ nhân, Thợ giỏi do Hội đồng thẩm định và xét tặng danh hiệu Nghệ nhân, Thợ giỏi (sau đây gọi tắt là Hội đồng), thẩm định và xét chọn hồ sơ, trình UBND tỉnh quyết định;
+
+4. Người bị kỷ luật buộc thôi việc hoặc bị truy cứu trách nhiệm hình sự không được xét tặng danh hiệu Nghệ nhân, Thợ giỏi;
+
+5. Khi xét tặng danh hiệu nghệ nhân Bình Định, nếu đạt tiêu chuẩn Nghệ nhân ưu tú, thì Hội đồng xét tặng cấp tỉnh xét đề nghị tặng danh hiệu Nghệ nhân ưu tú mà không phải tiến hành xét lại ở cấp cơ sở;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Các tổ chức, cá nhân được cấp phép khai thác khoáng sản mà không tuân thủ quy định của pháp luật về khoáng sản, bảo vệ môi trường hoặc không thực hiện đúng cam kết về tiến độ thực hiện dự án, nội dung trong giấy phép được cấp và một trong các trách nhiệm quy định tại các khoản 1, 2, 3 và 4 Điều 22 Quy định này, thì bị đình chỉ hoạt động hoặc thu hồi giấy phép theo quy định của pháp luật.
+h) Văn bản xác nhận có vốn chủ sở hữu ít nhất bằng 30% tổng số vốn đầu tư của dự án đầu tư khai thác khoáng sản (bản chính hoặc bản sao có chứng thực).
+
+c) Dự án đầu tư khai thác tận thu khoáng sản kèm theo quyết định phê duyệt (bản chính);
+
+2. Các dự án đầu tư khai thác khoáng sản không nhằm mục đích kinh doanh, nằm trong phạm vi xây dựng công trình đã được Nhà nước thu hồi đất, giao đất hoặc cho thuê đất thì không phải lập thủ tục cấp giấy chứng nhận đầu tư.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

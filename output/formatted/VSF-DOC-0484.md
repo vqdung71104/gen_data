@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Lãnh đạo Vụ có trách nhiệm động viên và tạo điều kiện để tổ chức chính trị, các tổ chức chính trị-xã hội trong Vụ hoạt động có hiệu quả.
+a) Ban hành các văn bản về lĩnh vực giáo dục thuộc thẩm quyền của Chủ tịch Ủy ban nhân dân tỉnh theo phân công;
+
+b) Quyết định đưa tiếng dân tộc thiểu số vào dạy học theo quy định của Chính phủ và các quy định khác của pháp luật có liên quan;
+
+đ) Quyết định cho phép thành lập, giải thể, chấm dứt hoạt động cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông do cơ quan đại diện ngoại giao nước ngoài, tổ chức quốc tế liên chính phủ đề nghị theo quy định của pháp luật hiện hành;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

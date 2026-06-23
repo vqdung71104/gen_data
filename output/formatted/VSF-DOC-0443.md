@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Trong quá trình xây dựng các chương trình, tài liệu bồi dưỡng, tập huấn kiến thức, kỹ năng thông tin, tuyên truyền, các cơ quan chủ trì (nêu tại khoản 1 Điều này) có trách nhiệm phối hợp với nhau và với các cơ quan liên quan theo kế hoạch thực hiện Đề án của Bộ Thông tin và Truyền thông để đảm bảo khả thi, đồng bộ, tránh thiếu sót hoặc chồng chéo.
+2. Tuyến y tế cơ sở có trách nhiệm quản lý sức khoẻ cho người cao tuổi, thương binh, bệnh binh, người tàn tật; có kế hoạch kiểm tra sức khoẻ định kỳ đối với những bệnh dễ xảy ra tai biến đột xuất.
+
+Điều 31. Phụ nữ có quyền được các cơ sở y tế quản lý và theo dõi sức khoẻ trong thời kỳ thai nghén, được chăm sóc sức khoẻ khi sinh con, được lựa chọn các biện pháp sinh đẻ có kế hoạch, được đến các cơ sở y tế để chữa vô sinh theo yêu cầu của mình.
+
+(2) Các cơ quan, đơn vị, doanh nghiệp căn cứ Kế hoạch này và đặc điểm, tình hình, yêu cầu, nhiệm vụ của đơn vị để phát động, triển khai Phong trào thi đua với nội dung, tiêu chí cụ thể, hình thức phù hợp, thiết thực, hiệu quả, tạo sự chuyển biến mạnh mẽ về nhận thức, quyết tâm cao hơn nữa trong hành động của các cấp ủy Đảng, chính quyền và các tầng lớp cán bộ, công chức, viên chức, người lao động trong toàn đơn vị, thực hiện thắng lợi kế hoạch đề ra, đồng thời góp phần cùng cả nước thực hiện thắng lợi cuộc cách mạng khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số. Khuyến khích phát động, triển khai Phong trào thi đua gắn với các phong trào thi đua khác đảm bảo nội dung tiết kiệm, thiết thực, hiệu quả.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

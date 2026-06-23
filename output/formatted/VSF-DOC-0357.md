@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1. Giao Ủy ban nhân dân tỉnh tổ chức thực hiện Nghị quyết.
+6. Trình bày dự thảo Nghị quyết trước khi Hội đồng nhân dân tỉnh biểu quyết thông qua nếu được chủ tọa phân công.
+
+1. Đại diện cơ quan, tổ chức trình dự thảo nghị quyết, đề án, báo cáo, tờ trình thuyết trình trước Hội đồng nhân dân tỉnh.
+
+2. Trưởng ban hoặc Phó Trưởng ban của Hội đồng nhân dân tỉnh được phân công thẩm tra dự thảo nghị quyết, đề án, báo cáo, tờ trình trình bày báo cáo thẩm tra.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

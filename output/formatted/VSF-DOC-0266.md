@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Thường trực, các Ban, các Tổ đại biểu và đại biểu Hội đồng nhân dân thành phố giám sát chặt chẽ trong quá trình tổ chức triển khai thực hiện Nghị quyết.
+b) Đối với dự thảo nghị quyết cá biệt, hồ sơ gồm có: tờ trình; dự thảo nghị quyết; bản thuyết minh, bản tổng hợp ý kiến (nếu có).
+
+Tùy tính chất kỳ họp và tình hình thực tế, Thường trực Hội đồng nhân dân tỉnh quyết định thành phần đại biểu mời tham dự kỳ họp.
+
+1. Trên cơ sở đề nghị của Thường trực Hội đồng nhân dân tỉnh, Hội đồng nhân dân tỉnh xem xét, quyết định tổ chức kỳ họp theo một trong các hình thức sau đây:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

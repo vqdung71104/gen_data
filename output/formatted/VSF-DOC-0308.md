@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Tại phiên họp của Thường trực Hội đồng nhân dân tỉnh, Phó Chủ tịch Hội đồng nhân dân tỉnh báo cáo tình hình, kết quả giải quyết kiến nghị của cử tri. Trường hợp cần thiết, Thường trực Hội đồng nhân dân tỉnh quyết định giám sát, khảo sát việc giải quyết kiến nghị của cử tri và phân công các Ban thực hiện khi cần thiết, báo cáo Thường trực Hội đồng nhân dân tỉnh, Hội đồng nhân dân tỉnh.
+3. Tùy vào tính chất, nội dung của phiên họp, Thường trực Hội đồng nhân dân tỉnh quyết định việc phát thanh, truyền hình trực tiếp.
+
+4. Cơ quan báo chí có thể được mời tham dự và đưa tin các nội dung tại kỳ họp Hội đồng nhân dân tỉnh theo quyết định của Thường trực của Hội đồng nhân dân tỉnh.
+
+Nội dung các phiên họp toàn thể, phiên họp Tổ đại biểu Hội đồng nhân dân tỉnh phải được lập thành biên bản và ký xác thực theo quy định.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

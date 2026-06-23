@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-c) Nội dung công việc: Xem xét duyệt, ký đối với Chứng chỉ kiểm định viên.
+2. Tham mưu cho đảng ủy, chính quyền cấp xã thực hiện quản lý nhà nước về công tác quốc phòng địa phương; chỉ đạo, quản lý, điều hành thực hiện nhiệm vụ quốc phòng, quân sự ở địa phương; chỉ huy thống nhất các lực lượng vũ trang khi có tình huống về quốc phòng theo quy định của pháp luật.
+
+a) Chủ trì tham mưu cho đảng ủy, chính quyền cấp xã tổ chức bồi dưỡng, tập huấn, huấn luyện, diễn tập chiến đấu trong khu vực phòng thủ, phòng thủ dân sự, tìm kiếm, cứu nạn;
+
+b) Chủ trì, phối hợp với cơ quan chức năng cùng cấp xây dựng văn kiện tác chiến và thực hiện nhiệm vụ sẵn sàng chiến đấu, chiến đấu;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

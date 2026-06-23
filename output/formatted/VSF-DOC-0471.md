@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Vụ tổ chức họp toàn thể công chức mỗi tháng một lần để đánh giá tình hình thực hiện kế hoạch công tác trong tháng và triển khai kế hoạch công tác tháng tiếp theo của Vụ. Trong trường hợp cần thiết, Vụ trưởng có thể triệu tập cuộc họp đột xuất để triển khai thực hiện công việc.
+1. Đề xuất, xây dựng các chiến lược, đề án, dự án, kế hoạch về công nghệ thông tin trong hoạt động của Kiểm toán Nhà nước trình Tổng Kiểm toán Nhà nước và tổ chức triển khai thực hiện sau khi được Tổng Kiểm toán Nhà nước phê duyệt;
+
+b) Trực tiếp chỉ đạo công tác kiểm toán trong các lĩnh vực: ngân sách địa phương; đầu tư xây dựng cơ bản; chương trình mục tiêu quốc gia; các dự án vay nợ, viện trợ chính phủ. Chủ tịch Hội đồng Kiểm toán Nhà nước trong trường hợp đối tượng kiểm toán liên quan đến lĩnh vực ngân sách địa phương, đầu tư xây dựng cơ bản, chương trình mục tiêu quốc gia và lĩnh vực khác theo sự phân công của Tổng Kiểm toán Nhà nước.
+
+1. Căn cứ Kế hoạch này, Tổng cục trưởng, Thủ trưởng các đơn vị trực thuộc Bộ; Giám đốc Công an tỉnh, thành phố trực thuộc Trung ương, Giám đốc Sở cảnh sát phòng cháy và chữa cháy có trách nhiệm chỉ đạo xây dựng kế hoạch, tổ chức thực hiện tại đơn vị, địa phương mình; định kỳ 6 tháng (trước ngày 15/6), 01 năm (trước ngày 15/10) báo cáo kết quả thực hiện về Bộ (qua Vụ Pháp chế) để tổng hợp báo cáo lãnh đạo Bộ.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

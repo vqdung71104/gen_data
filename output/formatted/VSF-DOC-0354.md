@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Căn cứ Thông tư 01/2007/TT-VPCP đã quy định: đối với các đơn vị thuộc lĩnh vực sản xuất kinh doanh đối tượng xét công nhận Tập thể Lao động xuất sắc là các đơn vị cơ sở và các tập thể trực thuộc cơ sở như: công ty, xí nghiệp, phòng, phân xưởng, tổ, đội (đối với tổ đội trực thuộc công ty, xí nghiệp). Hội đồng Thi đua - Khen thưởng tỉnh lưu ý đối với khối doanh nghiệp nhà nước và các công ty cổ phần, ngoài việc tham gia đăng ký cụm, khối thi đua theo Quyết định 1681/QĐ-UBND ngày 25/7/2006 của UBND tỉnh thì tại đơn vị cơ sở khi tổng kết năm phải tổ chức bình xét danh hiệu Thi đua theo Luật Thi đua, Khen thưởng quy định, nếu xét tập thể đủ tiêu chuẩn theo quy định tại Điều 27 Luật Thi đua, Khen thưởng thì đề nghị về Hội đồng Thi đua - Khen thưởng tỉnh (qua Ban Thi đua - Khen thưởng tỉnh) xem xét trình UBND tỉnh quyết định công nhận danh hiệu tập thể Lao động xuất sắc.
+Vụ Tổ chức cán bộ là vụ tổng hợp thuộc Bộ Y tế, có chức năng tham mưu, giúp Bộ trưởng Bộ Y tế quản lý về lĩnh vực tổ chức bộ máy, công chức, viên chức và người lao động, công tác thi đua, khen thưởng thuộc thẩm quyền quản lý nhà nước của Bộ Y tế theo quy định của pháp luật.
+
+a) Chủ trì, phối hợp với các đơn vị có liên quan xây dựng các văn bản quy phạm pháp luật, văn bản hướng dẫn về công tác thi đua, khen thưởng thuộc phạm vi quản lý của Bộ;
+
+b) Tham mưu giúp Bộ trưởng trong việc hưởng ứng, tham gia các phong trào thi đua do Thủ tướng Chính phủ phát động; tổ chức phát động và chỉ đạo triển khai các phong trào thi đua trong ngành y tế; sơ kết, tổng kết các phong trào thi đua; phát hiện, bồi dưỡng, nhân rộng các điển hình tiên tiến; phổ biến kinh nghiệm, đề xuất cải tiến, đổi mới công tác thi đua, khen thưởng;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng

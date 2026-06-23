@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-## Nguồn 7: Công văn 189/SNV-LĐTLBHXH về phân vùng áp dụng mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động trên địa bàn Thành phố Hồ Chí Minh từ ngày 01/7/2025 do Sở Nội vụ Thành phố Hồ Chí Minh ban hành
+3. Thời gian tăng thêm do quy đổi nêu trên được tính hưởng chế độ trợ cấp một lần với mức cứ một năm tăng thêm do quy đổi được trợ cấp bằng 1 tháng tiền lương hiện hưởng.
+
+Ví dụ 7: Đồng chí Đỗ Xuân Quỳnh, Thượng úy (hệ số lương 5,0), công tác tại quần đảo Trường Sa, nơi có phụ cấp khu vực hệ số 1,0 và phụ cấp đặc biệt mức 100% từ tháng 5/2015 đến tháng 4/2017 và từ tháng 8/2020 đến tháng 8/2021 (thời gian công tác được quy đổi mức 1 năm bằng 1 năm 4 tháng là 3 năm 1 tháng; thời gian tăng thêm do quy đổi để tính hưởng trợ cấp là 1 năm), có thời gian công tác trong Quân đội là 12 năm 3 tháng (được tính thâm niên nghề 12%), tháng 12/2024 được chuyển ngành sang Sở Nội vụ thành phố Đà Nẵng. Tiền lương tháng đóng bảo hiểm xã hội tại thời điểm chuyển ngành của đồng chí Quỳnh là:
+
+Lương Thư ợng úy (hệ số 5,0): | 2.340.000 đ x 5,0 = 11.700.000 đ ồng Ph ụ cấp thâm niên nghề (12%) | 11.700.000 đ x 12% = 1.404.000 đ ồng T ổng số: 13.104.000 đồng/tháng.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

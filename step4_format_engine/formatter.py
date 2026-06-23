@@ -28,13 +28,18 @@ class DocumentFormatter:
         payloads = self._load_payloads(limit)
         self.output_dir.mkdir(parents=True, exist_ok=True)
         half = len(payloads) // 2
+        count = 0
         for i, payload in enumerate(payloads):
             base = self.output_dir / payload["document_id"]
-            if i < half:
-                self._write_pdf(base.with_suffix(".pdf"), payload)
-            else:
-                self._write_md(base.with_suffix(".md"), payload)
-        return len(payloads)
+            try:
+                if i < half:
+                    self._write_pdf(base.with_suffix(".pdf"), payload)
+                else:
+                    self._write_md(base.with_suffix(".md"), payload)
+                count += 1
+            except PermissionError as exc:
+                LOGGER.warning("Skipped %s (file locked): %s", base.name, exc)
+        return count
 
     def _load_payloads(self, limit: int | None) -> list[dict[str, Any]]:
         files = sorted(self.payload_dir.glob("*.json"))

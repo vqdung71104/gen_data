@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Ban thường vụ triệu tập hội nghị ban chấp hành, để thực hiện các công việc:
+d) Quyết định thời gian, chương trình, chỉ đạo việc chuẩn bị và Chủ tọa phiên họp Thường trực Hội đồng nhân dân tỉnh; thảo luận và quyết định những vấn đề thuộc nhiệm vụ, quyền hạn của Thường trực Hội đồng nhân dân tỉnh; yêu cầu các cơ quan, tổ chức, cá nhân giải trình các vấn đề liên quan đến nhiệm vụ, quyền hạn của Thường trực Hội đồng nhân dân tỉnh tại phiên họp Thường trực Hội đồng nhân dân tỉnh.
+
+b) Trường hợp được Thường trực Hội đồng nhân dân tỉnh phân công hoặc Chủ tịch Hội đồng nhân dân, Phó Chủ tịch Hội đồng nhân dân tỉnh phụ trách lĩnh vực ủy quyền, Ủy viên của Thường trực Hội đồng nhân dân tỉnh chủ trì cuộc họp, cuộc làm việc với lãnh đạo sở, ngành, địa phương, cơ quan, tổ chức, cá nhân và báo cáo kết quả với Thường trực Hội đồng nhân dân, Chủ tịch Hội đồng nhân dân, Phó Chủ tịch Hội đồng nhân dân tỉnh phụ trách lĩnh vực.
+
+c) Tham gia các phiên họp Thường trực Hội đồng nhân dân tỉnh, thảo luận và quyết định những vấn đề thuộc nhiệm vụ, quyền hạn của Thường trực Hội đồng nhân dân tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

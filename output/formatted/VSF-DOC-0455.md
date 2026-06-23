@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-c) Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh phối hợp với các Ban của Hội đồng nhân dân tỉnh tổng hợp, tham mưu nội dung và dự thảo kết luận của chủ trì hội nghị;
+5. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh có trách nhiệm ghi biên bản diễn biến phiên họp hoặc tổng hợp các phiếu biểu quyết và lưu giữ; phối hợp cơ quan được giao chủ trì hoàn thiện văn bản để trình ký.
+
+b) Căn cứ Nghị quyết về kế hoạch tổ chức kỳ họp thường lệ trong năm và Nghị quyết chương trình giám sát của Hội đồng nhân dân tỉnh, các Ban của Hội đồng nhân dân tỉnh và Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh đề xuất với Thường trực Hội đồng nhân dân tỉnh xây dựng chương trình, kế hoạch hoạt động năm của Thường trực Hội đồng nhân dân tỉnh.
+
+Tài liệu chính thức của phiên họp Thường trực Hội đồng nhân dân tỉnh được cơ quan, tổ chức, cá nhân có liên quan chuẩn bị theo dự kiến chương trình phiên họp. Tài liệu khác do Chủ tịch Hội đồng nhân dân tỉnh quyết định theo đề nghị của Trưởng Ban của Hội đồng nhân dân tỉnh, Chánh Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

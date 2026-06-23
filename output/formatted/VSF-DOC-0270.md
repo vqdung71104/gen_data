@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Cục Thuế các tỉnh, thành phố trực thuộc Trung ương thành lập đoàn kiểm tra công tác thi đua, khen thưởng đối với các Phòng, Chi cục Thuế theo kế hoạch năm hoặc đột xuất (theo vụ việc) theo chỉ đạo của lãnh đạo Cục Thuế
+1. Các thành viên trong Hội đồng Thi đua - Khen thưởng Bộ chủ động, tích cực tham gia giám sát việc thực hiện Phong trào thi đua này theo phân công nhiệm vụ.
+
+b) Tham mưu phân công trách nhiệm các thành viên trong Hội đồng Thi đua - Khen thưởng Bộ trong việc chỉ đạo, hướng dẫn, giám sát thực hiện Phong trào thi đua này.
+
+c) Phân công rõ trách nhiệm của từng thành viên Hội đồng Thi đua - Khen thưởng của đơn vị trong quá trình chỉ đạo, hướng dẫn, giám sát việc tổ chức thực hiện Kế hoạch Phong trào thi đua.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-c) Trực tiếp phụ trách các đơn vị: Văn phòng Kiểm toán Nhà nước; Tạp chí Kiểm toán; các Kiểm toán Nhà nước chuyên ngành: VI và VII; Kiểm toán Nhà nước khu vực IV; Ban Quản lý các dự án đầu tư xây dựng của Kiểm toán Nhà nước.
+Nơi nhận: - Như trên; - Bộ Tài chính (để b/c); - Các Phó Giám đốc BHXH Việt Nam; - Văn phòng Đảng ủy; - Ban Quản lý Dự án ĐTXD; - Lưu: VT, TCCB. | GIÁM ĐỐC Lê Hùng Sơn
+
+a) Điều hòa phối hợp hoạt động các Ban của Hội đồng nhân dân tỉnh, Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh; chỉ đạo trực tiếp hoạt động các Ban của Hội đồng nhân dân được Thường trực Hội đồng nhân dân, Chủ tịch Hội đồng nhân dân tỉnh phân công phụ trách. Chủ động giải quyết công việc được phân công theo lĩnh vực phụ trách bảo đảm tiến độ, chất lượng; đối với những vấn đề lớn, tính chất nhạy cảm, phức tạp thì báo cáo Thường trực Hội đồng nhân dân và Chủ tịch Hội đồng nhân dân tỉnh để chỉ đạo và quyết định.
+
+c) Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chịu trách nhiệm tổng hợp, tham mưu nội dung đề xuất của các cơ quan và trình Thường trực Hội đồng nhân dân tỉnh quyết định chương trình, kế hoạch.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

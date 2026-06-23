@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Căn cứ Nghị định số 199/2013/NĐ-CP ngày 26/11/2013 của Chính phủ Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn;
+Về số lượng các phòng chuyên môn thuộc Ủy ban nhân dân cấp xã, trước mắt đề nghị các địa phương thực hiện theo đúng quy định tại Điều 15 Nghị định số 150/2025/NĐ-CP ngày 12/6/2025[3]. Hiện nay, Bộ Nội vụ đang xây dựng dự thảo Nghị định sửa đổi, bổ sung Nghị định số 150/2025/NĐ-CP nêu trên. Theo đó, Bộ Nội vụ sẽ nghiên cứu phản ánh, kiến nghị của các địa phương để hoàn thiện dự thảo Nghị định báo cáo cấp có thẩm quyền về sửa đổi, bổ sung quy định khung số lượng cơ quan chuyên môn thuộc Ủy ban nhân dân cấp xã, bảo đảm phù hợp với phân loại đơn vị hành chính cấp xã.
+
+12. Kiến nghị của tỉnh Tây Ninh: Đề nghị Trung ương xem xét tăng số lượng biên chế cho các phòng chuyên môn thuộc cấp xã và tăng số lượng cấp phó cho các phòng chuyên môn nhằm đảm bảo nguồn nhân sự hoàn thành tốt nhiệm vụ chính trị được giao, nghiên cứu giảm, số hóa các thủ tục hành chính, giúp giảm tải công việc cho cán bộ, công chức, viên chức cấp xã.
+
+Bộ Nội vụ kính gửi Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương nghiên cứu, triển khai thực hiện./.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

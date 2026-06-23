@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Dự án Luật Thuế TNCN (sửa đổi) đã được Chính phủ trình Quốc hội tại Tờ trình số 985/TTr-CP ngày 24/10/2025.
+a) Căn cứ Kế hoạch này, xây dựng và tổ chức thực hiện có hiệu quả kế hoạch thông tin, tuyên truyền CCHC năm 2023 của cơ quan, đơn vị, địa phương, đảm bảo đầy đủ các nội dung và hình thức tuyên truyền phù hợp với tình hình, điều kiện của cơ quan, đơn vị, địa phương trong đó cần có đổi mới để đem lại hiệu quả thiết thực.
+
+a) Theo dõi, đôn đốc, kiểm tra các sở, ban, ngành tỉnh, UBND các huyện, thành phố, thị xã triển khai thực hiện Kế hoạch này. Chủ động xây dựng nội dung trọng tâm của CCHC cần tập trung tuyên truyền trong năm 2023.
+
+Trên đây là Kế hoạch thông tin, tuyên truyền về công tác cải cách hành chính năm 2023 trên địa bàn tỉnh. Quá trình thực hiện Kế hoạch, nếu phát sinh vấn đề khó khăn, vướng mắc, các cơ quan, đơn vị báo cáo Ủy ban nhân dân tỉnh (qua Sở Nội vụ tổng hợp) xem xét, giải quyết./.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

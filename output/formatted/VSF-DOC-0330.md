@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-PHỤC HỒI SỨC KHOẺ BẰNG YẾU TỐ THIÊN NHIÊN
+Trong từng kỳ tuyển dụng, Ủy ban nhân dân cấp huyện được quyết định lựa chọn một số ngành đào tạo tương ứng với trình độ chuyên môn, nghiệp vụ của chức danh công chức cấp xã cần tuyển dụng quy định tại khoản 1, khoản 4, khoản 5, khoản 6 Điều này tại từng xã, phường, thị trấn (không được trùng với ngành đào tạo của công chức hiện có mặt tại cùng 01 chức danh công chức).
+
+10. Công chức hiện đang công tác (kể cả người tập sự) đã được xếp lương theo đúng quy định ở trình độ chuyên môn, nghiệp vụ của ngành đào tạo không thuộc ngành đào tạo quy định tại khoản 1, khoản 2, khoản 3, khoản 4, khoản 5, khoản 6, khoản 7 Điều này thì ngành đào tạo đã được xếp lương vẫn được tiếp tục công nhận là ngành đào tạo phù hợp với yêu cầu nhiệm vụ của chức danh đang đảm nhiệm (trừ trường hợp pháp luật có quy định khác).
+
+a) Trực tiếp giúp Ủy ban nhân dân tỉnh thực hiện các nhiệm vụ, quyền hạn quy định tại điểm đ, điểm e, điểm k khoản 2 Điều 32 Nghị định số 33/2023/NĐ-CP.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

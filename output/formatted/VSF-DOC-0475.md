@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Các hội nghị lấy ý kiến giới thiệu của cấp nào do ban thường vụ công đoàn cấp đó triệu tập và chủ trì.
+c) Được đánh giá hoàn thành tốt nhiệm vụ trở lên 03 năm liên tục trước khi đề nghị bổ nhiệm; được quy hoạch vào chức danh bổ nhiệm hoặc tương đương trở lên, trừ các trường hợp được bổ nhiệm qua thi tuyển các chức danh lãnh đạo cấp phòng (nếu có);
+
+d) Đã được bổ nhiệm vào ngạch Thanh tra viên trở lên (không áp dụng đối với trường hợp điều động, bổ nhiệm từ các cơ quan, đơn vị, bộ phận khác sang cơ quan thanh tra nhà nước);
+
+e) Đối với chức danh Chánh Thanh tra cấp sở, cấp huyện trước khi bổ nhiệm phải có văn bản đồng ý của Chánh Thanh tra tỉnh.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử
-Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Bùi Thị Hoa (Mã: VSF-NV-008) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
+Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Trần Văn An (Mã: VSF-NV-001) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
 Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình Nguyễn Minh Khoa phê duyệt.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

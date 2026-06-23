@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Lương y gia truyền.
+đ) Thông báo ý kiến của Bộ trưởng phê duyệt quy hoạch cán bộ lãnh đạo, quản lý; chủ trương bổ nhiệm, bổ nhiệm lại các chức danh lãnh đạo có hệ số phụ cấp từ 0,8 trở lên trong các đơn vị trực thuộc Tổng cục Tiêu chuẩn Đo lường Chất lượng, Ban Quản lý khu công nghệ cao Hòa lạc, Viện Năng lượng nguyên tử Việt Nam, Viện ứng dụng công nghệ;
+
+b) Quyết định nâng bậc lương, phụ cấp thâm niên vượt khung và phụ cấp khác đối với công chức thuộc khối cơ quan Bộ (trừ các chức danh do Bộ trưởng quyết định);
+
+c) Xác nhận danh sách những người hưởng lương và phụ cấp lương theo đề nghị của các đơn vị trực thuộc Bộ (nếu có);
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

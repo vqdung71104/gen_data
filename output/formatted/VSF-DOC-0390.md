@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-4. Các chức danh người hoạt động không chuyên trách ở cấp xã quy định tại khoản 8, khoản 11, khoản 12 Điều 2 Nghị quyết số 73/2023/NQ-HĐND (sau đây gọi chung là chức danh giúp việc cho cấp ủy đảng cấp xã): Do Đảng ủy cấp xã đánh giá, xếp loại chất lượng; xử lý kỷ luật.
+1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với công ty đầu tư chứng khoán riêng lẻ tự quản lý vốn thực hiện một trong các hành vi vi phạm sau:
+
+2. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với công ty đầu tư chứng khoán riêng lẻ tự quản lý vốn thực hiện một trong các hành vi vi phạm sau:
+
+1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với Trung tâm lưu ký chứng khoán, thành viên lưu ký chứng khoán, ngân hàng thanh toán thực hiện một trong các hành vi vi phạm sau:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Lê Thị Bình (Mã NV: VSF-NV-002, Chức danh: Quản lý dự án, Bộ phận: Nghiên cứu & Phát triển) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

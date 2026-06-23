@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Căn cứ Nghị định số 74/2024/NĐ-CP ngày 30 tháng 6 năm 2024 của Chính phủ quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động.
+Để bảo đảm chất lượng khám bệnh, chữa bệnh cho cán bộ, công nhân, viên chức, từ nay trở đi, chỉ có các bác sĩ, y sĩ, lương y công tác trong các cơ sở y tế Nhà nước và được thủ trưởng đơn vị phân công mới có quyền khám bệnh, cấp đơn điều trị và chứng nhận cho cán bộ, công nhân, viên chức hưởng chế độ nghỉ ốm và bồi dưỡng ốm.
+
+Các cơ quan xí nghiệp, công, nông, lâm trường, bệnh xá, bệnh viện cần lập danh sách và chữ ký của các bác sĩ, y sĩ, lương y nói trên để đăng ký với Sở, Ty y tế và cơ quan quản lý quỹ bảo hiểm xã hội (công đoàn cơ sở và liên hiệp công đoàn địa phương, công đoàn ngành).
+
+2. Các bác sĩ, y sĩ, lương y không được ủy nhiệm khám bệnh cho cán bộ, công nhân, viên chức, các bác sĩ, y sĩ thực tập, sinh viên và học sinh y sĩ, các cán bộ y tế dân lập ở xã, hợp tác xã, các bác sĩ, lương y làm nghề tư, không có quyền cấp đơn thuốc, giấy chứng nhận nghỉ ốm và bồi dưỡng cho cán bộ, công nhân, viên chức. Những giấy chứng nhận đó không có giá trị thanh toán trợ cấp bảo hiểm xã hội, tiền thuốc men và bồi dưỡng.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-I. SẢN XUẤT CHƯƠNG TRÌNH
+- Kiểm tra, theo dõi việc, tổng hợp kết thực hiện Chỉ thị 10/CT-TTg ngày 22/4/2019 của Thủ tướng Chính phủ; Chỉ thị số 07/CT-UBND ngày 12/5/2022 của UBND tỉnh về Tiếp tục triển khai thực hiện Chỉ thị số 10/CT-TTg ngày 22/4/2019 của Thủ tướng Chính phủ về tăng cường xử lý, ngăn chặn có hiệu quả tình trạng nhũng nhiễu, gây phiền hà cho người dân, doanh nghiệp trong giải quyết công việc trên địa bàn tỉnh gửi về Thanh tra tỉnh để tổng hợp chung trong báo cáo kết quả phòng, chống tham nhũng cấp tỉnh.
+
+- Thực hiện các nhiệm vụ khác trong công tác PCTN theo quy định pháp luật và khi được Tỉnh ủy, UBND tỉnh giao.
+
+- Chủ trì, phối hợp với Hiệp hội doanh nghiệp tỉnh hướng dẫn, theo dõi, tổng hợp kết quả công tác PCTN trong các doanh nghiệp, tổ chức khu vực ngoài nhà nước.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

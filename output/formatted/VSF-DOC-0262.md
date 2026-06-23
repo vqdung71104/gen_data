@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Được trợ cấp thêm hàng tháng bằng 70% mức lương hiện hưởng cộng phụ cấp chức vụ lãnh đạo và phụ cấp thâm niên vượt khung (nếu có). Trợ cấp này được chi trả cùng kỳ lương hằng tháng và không dùng để tính đóng hưởng bảo hiểm xã hội, bảo hiểm y tế.
+Các cơ quan xí nghiệp, công, nông, lâm trường, bệnh xá, bệnh viện cần lập danh sách và chữ ký của các bác sĩ, y sĩ, lương y nói trên để đăng ký với Sở, Ty y tế và cơ quan quản lý quỹ bảo hiểm xã hội (công đoàn cơ sở và liên hiệp công đoàn địa phương, công đoàn ngành).
+
+2. Các bác sĩ, y sĩ, lương y không được ủy nhiệm khám bệnh cho cán bộ, công nhân, viên chức, các bác sĩ, y sĩ thực tập, sinh viên và học sinh y sĩ, các cán bộ y tế dân lập ở xã, hợp tác xã, các bác sĩ, lương y làm nghề tư, không có quyền cấp đơn thuốc, giấy chứng nhận nghỉ ốm và bồi dưỡng cho cán bộ, công nhân, viên chức. Những giấy chứng nhận đó không có giá trị thanh toán trợ cấp bảo hiểm xã hội, tiền thuốc men và bồi dưỡng.
+
+II. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA BÁC SĨ, Y SĨ, LƯƠNG Y CÁC CẤP TRONG VIỆC CẤP GIẤY CHỨNG NHẬN CHO CÁN BỘ, CÔNG NHÂN, VIÊN CHỨC NGHỈ CHỮA BỆNH NGOÀI VIỆN
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

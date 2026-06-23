@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-7. Định mức khoán chi hoạt động thường xuyên là mức chi tối đa, bao gồm các khoản tiết kiệm để thực hiện cải cách tiền lương hoặc tiết kiệm để thực hiện các nhiệm vụ khác theo quyết định điều hành hằng năm của cấp có thẩm quyền (nếu có).
+- Quỹ tiền lương, tiền công, phụ cấp của số biên chế thực có mặt tính đến thời điểm đặt hàng (không vượt quá số biên chế được duyệt): Được xác định trên cơ sở mức lương thực tế theo ngạch, bậc, chức vụ, phụ cấp và các khoản đóng góp theo chế độ.
+
+- Quỹ tiền lương, tiền công, phụ cấp của số biên chế được duyệt nhưng chưa tuyển dụng: Được xác định theo mức lương cơ sở, hệ số lương bậc 1 (hệ số thấp nhất trong các ngạch lương) và các khoản đóng góp theo chế độ./.
+
+Bước 10: Tính tổng chi phí tiền lương, các khoản chi phí đóng: (15) = (8) + (14).
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

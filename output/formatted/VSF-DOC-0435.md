@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Phòng Hành chính - Tổng hợp;
+c) Cung cấp thông tin định kỳ cho báo chí bằng văn bản hoặc thông tin trực tiếp tại các cuộc giao ban báo chí hàng tuần do Ban Tuyên giáo Trung ương, Bộ Thông tin và Truyền thông và Hội Nhà báo Việt Nam tổ chức trong trường hợp cần thiết;
+
+d) Cung cấp thông tin kịp thời, chính xác cho Cổng thông tin điện tử của Chính phủ theo quy định hiện hành.
+
+Điều 5. Phát ngôn và tổ chức cung cấp thông tin định kỳ của Tổng cục, Cục thuộc Bộ
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

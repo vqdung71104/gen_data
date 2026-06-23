@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-VII. TỔ CHỨC THỰC HIỆN
+2. Trong thực thi công vụ, cán bộ, công chức, viên chức phải làm và không được làm, theo những quy định trong Bộ luật Lao động, Pháp lệnh Cán bộ công chức, Luật phòng, chống tham nhũng và các văn bản pháp luật khác có liên quan.
+
+1. Trong giao tiếp và ứng xử, cán bộ, công chức, viên chức phải có thái độ lịch sự, tôn trọng. Ngôn ngữ giao tiếp phải rõ ràng, mạch lạc, không nói tục, nói tiếng lóng, quát nạt.
+
+a) Thực hiện đúng nguyên tắc, thẩm quyền, trình tự, thủ tục được quy định trong các văn bản pháp luật có liên quan;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

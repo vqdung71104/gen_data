@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Tăng cường chỉ đạo, triển khai đồng bộ các giải pháp phòng ngừa tham nhũng theo quy định tại cơ quan, tổ chức, đơn vị, trong đó tập trung một số nội dung cụ thể:
+Việc thừa nhận chứng chỉ hành nghề khám bệnh, chữa bệnh giữa các nước được thực hiện theo quy định của thỏa thuận quốc tế hoặc điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+Điều 23. Sử dụng ngôn ngữ trong khám bệnh, chữa bệnh tại Việt Nam của người nước ngoài, người Việt Nam định cư ở nước ngoài
+
+1. Người nước ngoài, người Việt Nam định cư ở nước ngoài trực tiếp khám bệnh, chữa bệnh cho người Việt Nam phải biết tiếng Việt thành thạo; trường hợp không biết tiếng Việt thành thạo thì phải đăng ký ngôn ngữ sử dụng và có người phiên dịch.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

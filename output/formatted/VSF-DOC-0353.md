@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-V. TRÁCH NHIỆM CỦA BÁC SĨ, Y SĨ, LƯƠNG Y TRONG VIỆC CẤP GIẤY CHỨNG NHẬN NGHỈ ỐM
+2.2. Trong thời gian luân chuyển, tăng cường mà hoàn thành nhiệm vụ thì được xét nâng bậc lương trước thời hạn 12 tháng so với thời gian quy định; được ưu tiên xem xét, bổ nhiệm vào chức danh cán bộ lãnh đạo thích hợp khi tổ chức có nhu cầu;
+
+b) Trường hợp cán bộ điều động, luân chuyển, tăng cường có gia đình chuyển đi theo thì được trợ cấp tiền tàu xe, cước hành lý cho các thành viên đi cùng và được trợ cấp chuyển vùng bằng 12 tháng lương tối thiểu chung cho một hộ;
+
+3.1. Được giữ nguyên lương, phụ cấp và các quyền lợi khác (nếu có). Trường hợp địa bàn đến công tác có phụ cấp khu vực, phụ cấp đặc biệt cao hơn thì được hưởng mức phụ cấp cao hơn;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

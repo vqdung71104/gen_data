@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Căn cứ thành tích trong tổ chức, thực hiện Phong trào thi đua, việc xét khen thưởng cho các tập thể, cá nhân tiêu biểu, xuất sắc được thực hiện theo quy định của pháp luật về thi đua, khen thưởng.
+1.1. Tuyên truyền, giáo dục chính trị, tư tưởng cho toàn thể cán bộ, công chức, viên chức và người lao động thuộc thẩm quyền quản lý, nhất là những người bị tác động, ảnh hưởng do sắp xếp tổ chức bộ máy, phát huy tinh thần trách nhiệm, vì lợi ích chung, hy sinh lợi ích cá nhân (nếu có) để thực hiện chủ trương của Đảng, tạo sự đồng thuận trong cán bộ, đảng viên và Nhân dân. Kịp thời khen thưởng, động viên đối với các tập thể, cá nhân có nhiều thành tích, đóng góp cho cơ quan, đơn vị trong quá trình thực hiện sắp xếp tổ chức bộ máy gắn với tinh giản biên chế, cơ cấu lại, nâng cao chất lượng đội ngũ cán bộ, công chức, viên chức.
+
+Vụ Tổ chức cán bộ là vụ tổng hợp thuộc Bộ Y tế, có chức năng tham mưu, giúp Bộ trưởng Bộ Y tế quản lý về lĩnh vực tổ chức bộ máy, công chức, viên chức và người lao động, công tác thi đua, khen thưởng thuộc thẩm quyền quản lý nhà nước của Bộ Y tế theo quy định của pháp luật.
+
+a) Chủ trì, phối hợp với các đơn vị có liên quan xây dựng các văn bản quy phạm pháp luật, văn bản hướng dẫn về công tác thi đua, khen thưởng thuộc phạm vi quản lý của Bộ;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng

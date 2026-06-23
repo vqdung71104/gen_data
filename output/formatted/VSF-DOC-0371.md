@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Điều 1. Đối với chủ tọa kỳ họp
+4. Bảo đảm thảo luận dân chủ, tạo điều kiện để các đại biểu đóng góp ý kiến; dành thời gian thỏa đáng cho việc chất vấn và trả lời chất vấn tại kỳ họp.
+
+5. Chỉ đạo việc tổ chức đường dây điện thoại trực tiếp tiếp nhận ý kiến, kiến nghị của cử tri trong thời gian diễn ra kỳ họp.
+
+6. Chỉ đạo việc tổng hợp ý kiến thảo luận tổ của đại biểu tại kỳ họp Hội đồng nhân dân tỉnh và tại phiên thảo luận tổ.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

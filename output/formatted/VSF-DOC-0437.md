@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Việc tổ chức kiểm tra, giám sát thực hiện ở từng cấp. Trong quá trình kiểm tra, giám sát chú trọng việc đối chiếu với hồ sơ của đơn vị sử dụng để cung cấp thông tin, cụ thể là Báo cáo tình hình tài chính, Báo cáo kết quả hoạt động, Bảng lương các tháng năm 2020, quyết định giao biên chế của cấp có thẩm quyền, Bảng lương tháng 1, tháng 12/2020 và các hồ sơ có liên quan. Ban chỉ đạo các cấp có thể tiến hành nghiệm thu trực tuyến nếu cơ sở hành chính cung cấp đầy đủ hồ sơ theo yêu cầu để đối chiếu, xác minh số liệu.
+2. Các bác sĩ, y sĩ, lương y không được uỷ nhiệm khám bệnh cho cán bộ, công nhân, viên chức, các bác sĩ, y sĩ thực tập, sinh viên và học sinh y sĩ, các cán bộ y tế dân lập ở xã, hợp tác xã, các bác sĩ, y sĩ, lương y làm nghề tư, không có quyền cấp đơn thuốc, giấy chứng nhận nghỉ ốm và bồi dưỡng cho cán bộ, công nhân, viên chức. Những giấy chứng nhận đó không có giá trị thanh toán trợ cấp bảo hiểm xã hội, tiền thuốc men và bồi dưỡng.
+
+II. TRÁCH NHIỆM VÀ QUYỀN HẠN CỦA BÁC SĨ, Y SĨ, LƯƠNG Y CÁC CẤP TRONG VIỆC CẤP GIẤY CHỨNG NHẬN CHO CÁN BỘ, CÔNG NHÂN, VIÊN CHỨC CHỮA BỆNH NGOÀI VIỆN
+
+1. Trách nhiệm và quyền hạn của bác sĩ, y sĩ, lương y ở các tổ chức y tế cơ sở và tuyến huyện khu phố.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

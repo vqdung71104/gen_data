@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-5. Chủ trì, phối hợp với các cơ quan, đơn vị liên quan xây dựng, quản lý, vận hành và sử dụng Hệ thống thông tin báo cáo Chính phủ, Hệ thống thông tin chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ và Trung tâm thông tin, chỉ đạo điều hành của Chính phủ, Thủ tướng Chính phủ.
+- Nếu chết do vũ khí vi sinh vật thì khi khâm liệm phải tẩm chất sát khuẩn hoặc phủ một lớp vôi bột lên trên, dưới và xung quanh xác chết. Việc chôn cất phải tiến hành ngay trong vòng 24 giờ.
+
+5. Khi lập khu nghĩa địa phải có ý kiến của cơ quan y tế địa phương để bảo đảm yêu cầu về vệ sinh phòng bệnh. Khu nghĩa địa phải cách khu dân cư ít nhất 30 m (nếu ở đó nhân dân dùng nước máy) và 100 m (nếu ở đó nhân dân dùng nước giếng).
+
+- Nghĩa trang hoặc địa điểm hoả táng cũng phải theo đúng các quy định vệ sinh như nghĩa trang mai táng. Điều cần lưu ý là mạch nước ngầm phải sâu 3 - 4 m để nhà hoả táng có thể thiết kế 2 tầng, tầng dưới đặt ngầm dưới đất.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

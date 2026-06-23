@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
+- Định mức trên được định mức cho Trạm thu phí thực hiện thu theo hình thức một dừng (MTC), trường hợp trạm thu phí có cả 2 hình thức thu thì định mức được điều chỉnh nhân với hệ số k như sau:
+
 Tiền lương bộ phận quản lý công ty bao gồm hội đồng quản trị và ban giám đốc, các phòng ban chức năng đối với hoạt động thu tiền.
+
+- Đối với các trạm có số làn thu phí MTC hoặc hỗn hợp ≥ 3 làn thì định mức trên điều chỉnh hệ số 0,8.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

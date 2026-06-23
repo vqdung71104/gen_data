@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-1.2. Đối với các Phòng thuộc Vụ, đơn vị thuộc và trực thuộc Tổng cục Thuế; Phòng thuộc Cục Thuế: Trưởng phòng phân công bộ phận thực hiện việc tự kiểm tra. Thành phần gồm: Lãnh đạo phòng, cán bộ làm công tác thi đua khen thưởng của Phòng và thành viên khác có liên quan theo yêu cầu của từng đợt tự kiểm tra.
+Qua thời gian triển khai, thực hiện đã giúp cho các sở, ban, ngành, đoàn thể, tỉnh, các huyện thị và cơ sở bình xét thi đua năm 2006 đạt được nhiều kết quả thiết thực. Tuy nhiên, trong thực tế việc bình xét thi đua, khen thưởng cũng còn những vướng mắc.
+
+1/ Đối với Hội đồng Thi đua - Khen thưởng cấp xã, phường, thị trấn nay bổ sung Chủ tịch công đoàn cơ sở làm thành viên Hội đồng.
+
+2/ Về tính số ngày nghỉ trong năm để xét khen thưởng: cá nhân nếu nghỉ làm việc liên tục 2 tháng trở lên (tính từ 40 ngày trở lên theo chế độ làm việc) thì không thuộc diện xem xét, bình bầu danh hiệu Lao động tiên tiến, Chiến sĩ tiên tiến. Số ngày nghỉ này không tính số ngày nghỉ phép năm và nghỉ lễ, tết theo quy định của Luật Lao động.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

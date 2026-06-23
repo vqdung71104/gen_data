@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-a) Xét nâng bậc lương trước thời hạn 12 tháng so với thời gian giữ bậc để xét nâng bậc lương thường xuyên đối với trường hợp đạt được một trong những thành tích quy định từ số thứ tự (TT) 1 đến số thứ tự (TT) 16 của Phụ lục kèm theo Quy chế này.
+c) Phối hợp với Sở Giao thông Vận tải tăng cường phổ biến, giáo dục pháp luật về an toàn giao thông cho học sinh, sinh viên; yêu cầu phụ huynh và học sinh các cấp học ký cam kết chấp hành Luật Giao thông đường bộ. Xây dựng nội quy, quy chế trong trường học, quy định mức kỷ luật và thực hiện nghiêm đối với học sinh vi phạm các quy định về an toàn giao thông.
+
+a) Phối hợp tuyên truyền thực hiện quy chế văn hóa công sở tại các cơ quan hành chính nhà nước về giao tiếp và ứng xử văn hóa văn minh cho cán bộ, công chức, viên chức và lao động khi thực thi nhiệm vụ.
+
+Chủ trì, phối hợp các cấp, các ngành chỉ đạo, tổ chức triển khai thực hiện an sinh xã hội, phòng, chống tệ nạn xã hội và tiếp nhận nuôi dưỡng các đối tượng lang thang cơ nhỡ.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

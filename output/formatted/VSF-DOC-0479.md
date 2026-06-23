@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Hoạt động thương mại - dịch vụ trên địa bàn Quận nhìn chung ổn định. Sức mua bán mặc dù tăng cao trong dịp Tết nhưng giảm dần từ sau quý I. Giá cả các mặt hàng lương thực, thực phẩm thiết yếu có chiều hướng tăng nhẹ do giá xăng dầu gia tăng tác động trực tiếp đến chi phí đầu vào trong hoạt động kinh doanh, các mặt hàng thuộc chương trình bình ổn giá được bán giá thấp hơn giá thị trường từ 5-10%. Tại các siêu thị, trung tâm thương mại duy trì thường xuyên chương trình khuyến mại, giảm giá hàng hóa nên không khí mua sắm có phần sôi động hơn ở khu vực chợ truyền thống.
+2. Có văn bản xác nhận quá trình thực hành, trừ trường hợp là lương y, người có bài thuốc gia truyền hoặc có phương pháp chữa bệnh gia truyền.
+
+d) Lợi dụng việc xác minh tài sản, thu nhập để gây khó khăn, phiền hà, cản trở hoạt động bình thường của người được xác minh; tiết lộ thông tin về tài sản, thu nhập của người được xác minh trái pháp luật;
+
+3. Lãnh đạo Vụ phối hợp chặt chẽ với tổ chức chính trị, các tổ chức chính trị-xã hội trong việc nhận xét, đánh giá, phân loại, nâng ngạch, nâng bậc lương, khen thưởng, kỷ luật và chăm lo đời sống cho công chức của Vụ.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

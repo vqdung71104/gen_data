@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Điều 16. Trình tự chất vấn và trả lời chất vấn tại kỳ họp
+a) Chủ tịch Hội đồng nhân dân tỉnh chỉ đạo việc chuẩn bị nội dung phiên họp Thường trực Hội đồng nhân dân tỉnh. Phó Chủ tịch Hội đồng nhân dân, thành viên của Thường trực Hội đồng nhân dân tỉnh chỉ đạo chuẩn bị nội dung theo phân công của Thường trực Hội đồng nhân dân, Chủ tịch Hội đồng nhân dân tỉnh.
+
+Chủ tịch Hội đồng nhân dân tỉnh hoặc Phó Chủ tịch Hội đồng nhân dân tỉnh trong trường hợp khuyết Chủ tịch Hội đồng nhân dân tỉnh hoặc Chủ tịch Hội đồng nhân dân tỉnh không thể tham dự phiên họp, chủ trì phiên họp.
+
+Điều 31. Văn bản kết luận về nội dung phiên họp Thường trực Hội đồng nhân dân tỉnh
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

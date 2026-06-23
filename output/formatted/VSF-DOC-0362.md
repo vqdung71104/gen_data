@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-d) Tiếp nhận, thẩm định hồ sơ đề nghị kỷ luật đối với công chức, viên chức thuộc thẩm quyền quyết định của Bộ trưởng;
+4. Đề nghị các cơ quan thông tấn, báo chí phát hiện, biểu dương, tôn vinh những tấm gương tốt, cách làm hay, mô hình hiệu quả trong việc thực hiện Quy tắc ứng xử này; phê phán, lên án các hành vi vi phạm Quy tắc.
+
+h) Thực hiện các biện pháp cụ thể để tăng cường kỷ luật, kỷ cương hành chính trong các đơn vị thuộc Cục;
+
+c) Tổ chức quản lý việc thu, sử dụng phí, lệ phí, xử phạt vi phạm hành chính trong phạm vi lĩnh vực được giao theo quy định của pháp luật.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Trần Văn An (Mã NV: VSF-NV-001, Chức danh: Kỹ sư phần mềm cấp cao, Bộ phận: Kỹ thuật phần mềm) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

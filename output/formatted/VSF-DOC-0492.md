@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-b) Trường hợp có thay đổi quy mô, công suất, thông số chủ yếu của các hoạt động được cấp phép phải bổ sung: bản sao quyết định phê duyệt điều chỉnh, bổ sung quy hoạch, chủ trương đầu tư, dự án đầu tư; bản sao báo cáo đánh giá tác động môi trường hoặc kế hoạch bảo vệ môi trường; bản sao thông báo thẩm định thiết kế cơ sở, bản vẽ thiết kế của dự án điều chỉnh.”
+- Phối hợp với Sở Nội vụ, Bảo hiểm xã hội tỉnh và các cơ quan liên quan lập kế hoạch kiểm tra về đóng BHXH, BHTN tại các đơn vị sử dụng lao động có dấu hiệu vi phạm pháp luật.
+
+b) Trong thời hạn 30 ngày làm việc, kể từ ngày nhận đủ báo cáo bằng văn bản nhu cầu kiểm định kỹ thuật an toàn lao động của các cơ quan, đơn vị, Cơ quan An toàn, bảo hộ lao động quân đội tổng hợp, xây kế hoạch kiểm định kỹ thuật an toàn lao động của Bộ Quốc phòng;
+
+a) Xây dựng kế hoạch và tổ chức thực hiện kế hoạch kiểm định kỹ thuật an toàn lao động theo thẩm quyền được giao;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

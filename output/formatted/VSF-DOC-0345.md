@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Giúp Bộ trưởng, Chủ nhiệm thực hiện chức năng tham mưu tổng hợp, điều phối giúp Chính phủ, Thủ tướng Chính phủ trong chỉ đạo, điều hành các lĩnh vực: Kế hoạch đầu tư, tài chính, ngân sách nhà nước, nợ công, tiền tệ, ngân hàng, chứng khoán, thương mại, giá, thống kê, kế toán, kiểm toán, tiền lương, bảo hiểm xã hội, kinh doanh bảo hiểm, casino, đặt cược, thuế, hải quan, dự trữ quốc gia; phát triển doanh nghiệp (trừ doanh nghiệp FDI do Vụ Quan hệ quốc tế chủ trì, xử lý), hộ kinh doanh; sắp xếp, đổi mới và nâng cao hiệu quả hoạt động của doanh nghiệp nhà nước, doanh nghiệp có vốn nhà nước.
+## Nguồn 2: Kế hoạch 1677/KH-UBND năm 2021 thực hiện Đề án “Phát triển nguồn nhân lực tỉnh Kon Tum đến năm 2030, tầm nhìn đến năm 2050” giai đoạn 2021-2025
+
+TRIỂN KHAI THỰC HIỆN ĐỀ ÁN “PHÁT TRIỂN NGUỒN NHÂN LỰC TỈNH KON TUM ĐẾN NĂM 2030, TẦM NHÌN ĐẾN NĂM 2050” GIAI ĐOẠN 2021-2025
+
+Ủy ban nhân dân tỉnh Kon Tum ban hành Kế hoạch triển khai thực hiện Đề án “Phát triển nguồn nhân lực tỉnh Kon Tum đến năm 2030, tầm nhìn đến năm 2050” giai đoạn 2021-2025, cụ thể như sau:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

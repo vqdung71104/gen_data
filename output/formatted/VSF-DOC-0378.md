@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-10. Người bị chất vấn có trách nhiệm báo cáo bằng văn bản về kết quả thực hiện trả lời chất vấn, gửi Thường trực Hội đồng nhân dân tỉnh và đại biểu Hội đồng nhân dân chất vấn trước ngày khai mạc kỳ họp tiếp theo của Hội đồng nhân dân tỉnh 10 ngày.
+b) Đại biểu không tham dự kỳ họp, phiên họp thì phải có lý do và phải báo cáo trước với Chủ tịch Hội đồng nhân dân tỉnh. Trường hợp đại biểu không tham dự các kỳ họp liên tục trong 01 năm mà không có lý do thì Thường trực Hội đồng nhân dân tỉnh phải báo cáo Hội đồng nhân dân tỉnh để bãi nhiệm đại biểu Hội đồng nhân dân đó.
+
+b) Trong thời gian Hội đồng nhân dân tỉnh họp, đại biểu gửi chất vấn đến Thường trực Hội đồng nhân dân tỉnh. Người bị chất vấn phải trả lời trước Hội đồng nhân dân tỉnh tại kỳ họp đó. Trong trường hợp cần điều tra, xác minh thì Hội đồng nhân dân tỉnh có thể quyết định cho trả lời tại kỳ họp sau của Hội đồng nhân dân tỉnh hoặc cho trả lời bằng văn bản gửi đến đại biểu đã chất vấn và Thường trực Hội đồng nhân dân tỉnh.
+
+c) Trong thời gian giữa hai kỳ họp Hội đồng nhân dân tỉnh, chất vấn của đại biểu Hội đồng nhân dân tỉnh được gửi đến Thường trực Hội đồng nhân dân tỉnh để chuyển đến người bị chất vấn và quyết định thời hạn trả lời chất vấn.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Xác định trách nhiệm của cấp ủy đảng, chính quyền, trước hết là người đứng đầu của các cơ quan, tổ chức, đơn vị trong công tác PCTN; nâng cao hiệu quả trong việc thực hiện đồng bộ các giải pháp phòng ngừa tham nhũng, lãng phí, tiêu cực; tăng cường kiểm tra, giám sát, thanh tra kịp thời phát hiện, xử lý nghiêm minh đối với những người có hành vi tham nhũng, bao che, tiếp tay cho tham nhũng; ngăn chặn, xử lý, đẩy lùi các hiện tượng, hành vi vi phạm, nhũng nhiễu, tiêu cực.
+1.2. Thời gian chấp hành quyết định kỷ luật của tổ chức đảng, đảng viên khi có quyết định thay đổi hình thức kỷ luật được tính cả thời gian đã chấp hành của các quyết định kỷ luật trước đó (tính đủ 12 tháng).
+
+- Trách nhiệm trực tiếp là trách nhiệm của đảng viên trực tiếp thực hiện nhiệm vụ trong lãnh đạo, chỉ đạo, quản lý và tổ chức thực hiện mà có vi phạm.
+
+- Trách nhiệm liên đới là trách nhiệm của đảng viên cùng chịu trách nhiệm về vi phạm khi thực hiện chức trách, nhiệm vụ được giao hoặc khi trong cơ quan, tổ chức, đơn vị cấp dưới trực tiếp phụ trách, cán bộ dưới quyền trực tiếp quản lý, phụ trách có vi phạm.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) bị xem xét xử lý theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

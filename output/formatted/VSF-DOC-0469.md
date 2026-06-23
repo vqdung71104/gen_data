@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Điều 5. Công tác chuẩn bị kỳ họp Hội đồng nhân dân tỉnh
+6. Thường trực Hội đồng nhân dân tỉnh chỉ đạo việc chuẩn bị hồ sơ dự thảo nghị quyết trình kỳ họp.
+
+b) Đối với dự thảo nghị quyết cá biệt, hồ sơ gồm có: tờ trình; dự thảo nghị quyết; bản thuyết minh, bản tổng hợp ý kiến (nếu có).
+
+Tùy tính chất kỳ họp và tình hình thực tế, Thường trực Hội đồng nhân dân tỉnh quyết định thành phần đại biểu mời tham dự kỳ họp.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

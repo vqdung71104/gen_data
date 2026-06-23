@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-9. Khi cần thiết, Hội đồng nhân dân tỉnh ban hành nghị quyết về việc trả lời chất vấn và trách nhiệm của cơ quan, người bị chất vấn. Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chủ trì, phối hợp với Ban của Hội đồng nhân dân tỉnh chuẩn bị dự thảo nghị quyết.
+1. Trong quá trình giải quyết các công việc theo phân công của Thường trực Hội đồng nhân dân tỉnh, Ban của Hội đồng nhân dân tỉnh chịu trách nhiệm chủ trì tham mưu các nội dung lĩnh vực chuyên môn cụ thể và trực tiếp báo cáo Thường trực Hội đồng nhân dân tỉnh để quyết định và ký ban hành; đối với các nội dung, nhiệm vụ tổng hợp chung hoạt động của Hội đồng nhân dân, Thường trực Hội đồng nhân dân tỉnh thì Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chịu trách nhiệm chủ trì tổng hợp chung và tham mưu, báo cáo Thường trực Hội đồng nhân dân tỉnh.
+
+2. Chánh Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chủ trì, phối hợp với các Trưởng Ban của Hội đồng nhân dân tỉnh tham mưu Thường trực Hội đồng nhân dân tỉnh điều hòa hoạt động của các Ban Hội đồng nhân dân tỉnh.
+
+3. Chánh Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh chịu trách nhiệm bố trí số lượng công chức tham mưu, giúp việc, phục vụ các Ban đảm bảo chuyên môn, năng lực phù hợp theo yêu cầu vị trí việc làm.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

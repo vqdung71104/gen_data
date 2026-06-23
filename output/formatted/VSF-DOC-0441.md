@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Đẩy mạnh việc triển khai thực hiện các Chương trình, Nghị quyết để nâng cao trình độ học vấn của nguồn nhân lực để đảm bảo cung cấp kiến thức phổ thông cơ bản, giúp nguồn nhân lực tiếp tục học nghề hoặc học lên trình độ cao.
+Căn cứ Nghị quyết số 66/NQ-CP ngày 26 tháng 3 năm 2025 của Chính phủ về Chương trình cắt giảm, đơn giản hóa thủ tục hành chính liên quan đến hoạt động sản xuất, kinh doanh năm 2025 và 2026;
+
+g) Quy định của pháp luật về mối quan hệ giữa Nhà nước và Nhân dân; quyền, nghĩa vụ và trách nhiệm của cá nhân, tổ chức trong việc tham gia và giám sát tiến trình CCHC. Nâng cao nhận thức, đổi mới tư duy và hành động sáng tạo; đổi mới lề lối làm việc, phương thức quản trị hiện đại, trên cơ sở đẩy mạnh ứng dụng công nghệ thông tin, thực hiện chuyển đổi số trong hoạt động của các cơ quan hành chính nhà nước. Tăng cường chỉ đạo, điều hành, xử lý công việc trên môi trường số; tổ chức họp, hội nghị bằng hình thức trực tuyến, hạn chế giấy tờ.
+
+c) Tuyên truyền qua Tổng đài 1022 của tỉnh, app TiengiangS, tuyên truyền trực tiếp thông qua các hội nghị, cuộc họp, giao ban, tờ rơi... đến đội ngũ cán bộ, công chức, viên chức và người lao động trong cơ quan, đơn vị; thông qua sinh hoạt các tổ chức đảng, đoàn thể, tổ chức chính trị - xã hội, xã hội tự nguyện tới hội viên và quần chúng nhân dân; thông qua Tổ công nghệ số cộng đồng, đội ngũ cộng tác viên và người thân trong gia đình.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

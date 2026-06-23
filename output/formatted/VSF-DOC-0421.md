@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Đối với nội dung điều chuyển chức năng, nhiệm vụ giữa các cơ quan liên quan đến thủ tục hành chính thì thực hiện theo nguyên tắc sau:
+| Thị trường | Loại trái phiếu/tín phiếu | Thời hạn (ngày) | Cho vay trong tháng | | Đi vay trong tháng | | |||||||| | | | | KL | GT | KL | GT | | 1. Trái phiếu nội tệ niêm yết trong đó: | CP | | | | | | | | | | | | | | | | CQ | | | | | | | | | | | | | | | | BL | | | | | | | | | | | | | | | | Tổng cộng | | | | | | | 2. Tín phiếu niêm yết trong đó: | KBNN | | | | | | | | | | | | | | | | NHNN | | | | | | | | | | | | | | | | Tổng cộng | | | | | | | 3. Trái phiếu bằng ngoại tệ (USD) trong đó: | CP | | | | | | | | | | | | | | | | CQ | | | | | | | | | | | | | | | | BL | | | | | | | | | | | | | | | | Tổng cộng | | | | | | | 4. Tín phiếu bằng ngoại tệ (USD) trong đó: | KBNN | | | | | | | | | | | | | | | | NHNN | | | | | | | | | | | | | | | | Tổng cộng | | | | | |
+
+| Thị trường | Loại trái phiếu/tín phiếu | Thời hạn (ngày) | Cho vay trong tháng | | Đi vay trong tháng | | |||||||| | | | | KL | GT | KL | GT | | 1. Trái phiếu nội tệ niêm yết trong đó: | CP | | | | | | | | | | | | | | | | CQ | | | | | | | | | | | | | | | | BL | | | | | | | | | | | | | | | | Tổng cộng | | | | | | | 2. Tín phiếu niêm yết trong đó: | KBNN | | | | | | | | | | | | | | | | NHNN | | | | | | | | | | | | | | | | Tổng cộng | | | | | | | 3. Trái phiếu bằng ngoại tệ (USD) trong đó: | CP | | | | | | | | | | | | | | | | CQ | | | | | | | | | | | | | | | | BL | | | | | | | | | | | | | | | | Tổng cộng | | | | | | | 4. Tín phiếu bằng ngoại tệ (USD) trong đó: | KBNN | | | | | | | | | | | | | | | | NHNN | | | | | | | | | | | | | | | | Tổng cộng | | | | | |
+
+Báo cáo ghi nhận khối lượng trái phiếu của thành viên vào cuối kỳ báo cáo bao gồm:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

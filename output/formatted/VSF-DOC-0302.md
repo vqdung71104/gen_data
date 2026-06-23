@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-ĐIỀU KIỆN, TIÊU CHUẨN CHỨC DANH TRƯỞNG PHÒNG, PHÓ TRƯỞNG PHÒNG THUỘC THANH TRA TỈNH; CHÁNH THANH TRA, PHÓ CHÁNH THANH TRA CỦA CƠ QUAN CHUYÊN MÔN THUỘC UBND TỈNH; CHÁNH THANH TRA, PHÓ CHÁNH THANH TRA CÁC HUYỆN, THÀNH PHỐ TRÊN ĐỊA BÀN TỈNH LAI CHÂU (Ban hành kèm theo Quyết định số:41 /2016/QĐ-UBND ngày tháng 11 năm 2016 của Ủy ban nhân dân tỉnh Lai Châu)
+NỘI DUNG ĐỊNH HƯỚNG THANH TRA CỦA CÁC BỘ, NGÀNH (Kèm theo Văn bản 2354/TTCP-KHTH ngày 23/10/2023 của Thanh tra Chính phủ)
+
+1 Quy định về việc TCTD cơ cấu lại thời hạn trả nợ, miễn, giảm lãi, phí, giữ nguyên nhóm nợ nhằm hỗ trợ khách hàng chịu ảnh hưởng do dịch Covid- 19.
+
+1. Kế hoạch 05/KH-UBND về công tác phòng, chống tham nhũng trên địa bàn tỉnh Đồng Nai năm 2023 — source_id: `555470` 2. Quyết định 1211/QĐ-UBND năm 2022 về Quy định tiêu chí, thang điểm và phương pháp đánh giá, phân loại công tác dân vận của các cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập trên địa bàn tỉnh Quảng Ngãi — source_id: `539189`
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Chính sách nội bộ

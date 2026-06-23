@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Tham mưu nâng cao chất lượng công tác lập và quản lý thực hiện các quy hoạch trên địa bàn. Đẩy nhanh tiến độ lập, điều chỉnh, bổ sung các quy hoạch vùng, quy hoạch xây dựng, đô thị, nông thôn và các quy hoạch liên quan theo thẩm quyền.
+8. Chấn chỉnh việc cấp phép đầu tư, tuân thủ các nguyên tắc bảo đảm môi trường ngay từ khâu xây dựng và phê duyệt quy hoạch dự án đầu tư đồng thời tăng cường công tác hậu kiểm.
+
+9. Tăng cường trật tự, kỷ cương trong quản lý đô thị, dự án và xây dựng; đẩy nhanh tiến độ thực hiện các dự án đầu tư nâng cấp hạ tầng kỹ thuật góp phần giảm ngập, ùn tắc giao thông.
+
+12. Giải quyết có hiệu quả những vấn đề xã hội bức xúc như giải tỏa, bồi thường, tái định cư, dạy nghề và việc làm cho những người chịu ảnh hưởng bởi các dự án; ô nhiễm môi trường; thực hiện việc tiếp công dân và giải quyết đơn thư khiếu nại, tố cáo của công dân.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

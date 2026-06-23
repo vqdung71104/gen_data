@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-b) Thực hiện việc xem xét, biểu quyết, bỏ phiếu đề nghị tặng danh hiệu thi đua, hình thức khen thưởng thuộc thẩm quyền của Tổng Thanh tra Chính phủ; tham gia ý kiến đối với các trường hợp hiệp y khen thưởng cấp Nhà nước đối với cá nhân, tập thể Thanh tra Bộ, ngành, địa phương và rà soát đơn thư khiếu nại, tố cáo, các vụ việc vi phạm pháp luật đối với các trường hợp đề nghị khen thưởng cấp Nhà nước khi có yêu cầu của Tổng Thanh tra Chính phủ;
+Các bộ, ngành, địa phương tiến hành sơ kết, xét khen thưởng cho tập thể, cá nhân đạt thành tích xuất sắc theo thẩm quyền và lựa chọn tập thể, cá nhân xuất sắc tiêu biểu để đề nghị Thủ tướng Chính phủ tặng thưởng Bằng khen.
+
+Các bộ, ngành, địa phương tiến hành tổng kết, xét khen thưởng cho tập thể, cá nhân đạt thành tích xuất sắc theo thẩm quyền và lựa chọn tập thể, cá nhân tiêu biểu xuất sắc nhất để đề nghị Thủ tướng Chính phủ tặng thưởng Bằng khen hoặc trình Chủ tịch nước tặng thưởng Huân chương Lao động hạng Ba.
+
+Trình tự, thủ tục khen thưởng thực hiện theo quy định của pháp luật về thi đua, khen thưởng.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Nguyễn Thị Lan (Mã NV: VSF-NV-004, Chức danh: Chuyên viên nhân sự, Bộ phận: Nhân sự) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Bùi Thị Hoa (Mã NV: VSF-NV-008, Chức danh: Chuyên viên pháp lý, Bộ phận: Pháp lý & Tuân thủ) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

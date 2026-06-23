@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-3. Trưởng các cụm, khối thi đua, Chánh Thanh tra các Bộ, ngành, tỉnh, thành phố trực thuộc Trung ương, thủ trưởng các vụ, cục, đơn vị; người đứng đầu tổ chức đoàn thể thuộc cơ quan Thanh tra Chính phủ có trách nhiệm cung cấp kịp thời, chính xác các thông tin, tài liệu phục vụ cho công tác thi đua, khen thưởng đối với cá nhân, tập thể thuộc phạm vi quản lý hoặc được phân công phụ trách; dự họp các kỳ họp của Hội đồng khi có yêu cầu của Chủ tịch hoặc Phó Chủ tịch Hội đồng và phải chịu trách nhiệm về những thông tin đã cung cấp.
+3. Khen thưởng người hoạt động không chuyên trách ở cấp xã: Thực hiện theo quy định tại khoản 5 Điều 36 Nghị định số 33/2023/NĐ-CP.
+
+b. Người đề nghị xét tặng danh hiệu không thuộc điểm a khoản 1 Điều này nộp hồ sơ tại UBND xã nơi đang cư trú hoặc nơi tổ chức sản xuất hành nghề.
+
+3. Được khen thưởng hoặc xét tặng các danh hiệu cao quý của Nhà nước khi có thành tích trong sự nghiệp bảo vệ sức khoẻ nhân dân.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định khen thưởng
-Căn cứ kết quả đánh giá hiệu suất, nhân viên Hoàng Thị Mai (Mã NV: VSF-NV-006, Chức danh: Chuyên viên tài chính, Bộ phận: Tài chính) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
+Căn cứ kết quả đánh giá hiệu suất, nhân viên Phạm Quốc Hùng (Mã NV: VSF-NV-003, Chức danh: Kỹ sư phần cứng, Bộ phận: Kỹ thuật phần cứng) được khen thưởng theo quyết định của Nguyễn Minh Khoa.
 Quyết định có hiệu lực từ ngày ký và được lưu vào hồ sơ nhân sự.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

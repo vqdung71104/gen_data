@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-12. Giao Thống đốc Ngân hàng Nhà nước Việt Nam chỉ đạo: (1) Ngân hàng Nhà nước Việt Nam và các ngân hàng thương mại cổ phần tổ chức triển khai Chương trình tín dụng 500 nghìn tỷ đồng nhằm hỗ trợ, thúc đẩy phát triển hạ tầng chiến lược và công nghệ số; (2) các ngân hàng triển khai giải pháp để người dân tạo lập tài khoản an sinh xã hội, phấn đấu 100% người dân Việt Nam có một tài khoản an sinh xã hội; thực hiện rà soát tài khoản ngân hàng của người dân trên VNeID để làm sạch phục vụ chi trả an sinh xã hội, đảm bảo tính minh bạch, tránh lừa đảo, hoàn thành tháng 11/2025.
+1. Chỉ đạo rà soát, đánh giá toàn diện tác động của dịch Covid-19 đến phát triển kinh tế - xã hội của địa phương về: tăng trưởng kinh tế (các chỉ tiêu như GRDP, thu ngân sách nhà nước, xuất nhập khẩu, khách du lịch...); đánh giá tình hình sản xuất kinh doanh của doanh nghiệp (số lượng doanh nghiệp, hộ kinh doanh, hợp tác xã giải thể, tạm dừng hoạt động, tình hình huy động vốn, trả lương cho người lao động, nhập khẩu nguyên vật liệu đầu vào, tiêu thụ sản phẩm...); đời sống người dân (tình hình cung ứng lương thực, thực phẩm, giá cả một số mặt hàng thiết yếu,...); công nhân và người lao động (số lượng người lao động mất việc, tạm ngừng việc, giảm lương, hỗ trợ bảo hiểm thất nghiệp,...); các đối tượng xã hội bị ảnh hưởng (số lượng đối tượng bảo trợ xã hội, hộ nghèo, người có công với cách mạng cần hỗ trợ,...).
+
+Điều 5. - Hội y học cổ truyền dân tộc Việt nam có trách nhiệm động viên, giới thiệu lương y tham gia nghiên cứu và truyền thụ những kinh nghiệm khám bệnh, chữa bệnh, nuôi trồng dược liệu và sản xuất thuốc học dân tộc giỏi.
+
+- Phát huy truyền thống, sức mạnh tổng hợp các nguồn lực của Bộ Xây dựng, sự tham gia tích cực của cán bộ, công chức, viên chức, người lao động đối với công tác phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số trong các lĩnh vực quản lý nhà nước thuộc chức năng nhiệm vụ của Bộ Xây dựng, góp phần thúc đẩy sự phát triển mạnh mẽ trong “kỷ nguyên mới - kỷ nguyên giàu mạnh và hùng cường”, góp phần phấn đấu cùng cả nước tiến đến năm 2030 trở thành nước đang phát triển có công nghiệp hiện đại, thu nhập trung bình cao, đến năm 2045 trở thành nước phát triển, thu nhập cao.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Bảng lương

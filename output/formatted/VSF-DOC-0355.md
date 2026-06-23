@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-d) Thực hiện các thủ tục và ký quyết định tiếp nhận, điều động, biệt phái, thuyên chuyển công tác, cho thôi việc, tạm đình chỉ công tác đối với công chức các đơn vị thuộc khối cơ quan Bộ;
+- Bỏ phiếu kỷ luật phải theo đúng kết luận của tổ chức đảng cấp trên (trừ trường hợp phát hiện có tình tiết mới làm thay đổi bản chất vụ việc).
+
+- Mục 1: Ghi rõ không kỷ luật hay kỷ luật theo kết luận của tổ chức đảng cấp trên.
+
+(áp dụng trong trường hợp bỏ phiếu kỷ luật theo kết luận của tổ chức đảng cấp trên)
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt

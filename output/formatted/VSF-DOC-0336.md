@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-2. Khi tham dự các phiên họp toàn thể tại hội trường hoặc họp Tổ thảo luận, các đại biểu không trao đổi việc riêng, không tự ý đi lại, không đọc sách, báo, tài liệu không liên quan đến kỳ họp. Đại biểu chỉ được phát biểu khi đã đăng ký với chủ tọa kỳ họp và được chủ tọa kỳ họp cho phép.
+11. Sửa đổi, bổ sung khoản 11 Điều 14 Nghị quyết số 52/2021/NQ-HĐND được sửa đổi, bổ sung bởi điểm e khoản 4 Điều 1 Nghị quyết số 66/2022/NQ-HĐND như sau:
+
+12. Sửa đổi, bổ sung điểm b khoản 12 Điều 14 Nghị quyết số 52/2021/NQ-HĐND được sửa đổi, bổ sung bởi điểm g khoản 4 Điều 1 Nghị quyết số 66/2022/NQ-HĐND như sau:
+
+1. Sửa đổi, bổ sung điểm b khoản 1 Điều 12 Nghị quyết số 52/2021/NQ-HĐND được sửa đổi, bổ sung bởi điểm a khoản 2 Điều 1 Nghị quyết số 66/2022/NQ-HĐND và khoản 1 Điều 2 Nghị quyết số 83/2023/NQ-HĐND như sau:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

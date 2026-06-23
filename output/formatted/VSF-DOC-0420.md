@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Điều 18. Biên bản Kỳ họp
+1. Chủ tịch Hội đồng nhân dân tỉnh ký chứng thực các Nghị quyết của Hội đồng nhân dân, biên bản kỳ họp Hội đồng nhân dân tỉnh; thay mặt Thường trực Hội đồng nhân dân tỉnh ký các Nghị quyết của Thường trực Hội đồng nhân dân tỉnh và các văn bản có tính chất quan trọng của Thường trực Hội đồng nhân dân tỉnh và các văn bản khác theo thẩm quyền.
+
+Thời gian hoàn thành báo cáo: trước ngày 25 của tháng báo cáo (đối với báo cáo tháng); trước ngày 20/6 hằng năm của năm báo cáo (đối với báo cáo 6 tháng); trước ngày 20/11 của năm báo cáo (đối với báo cáo năm); 20 ngày trước ngày khai mạc kỳ họp tổng kết hoạt động của nhiệm kỳ (đối với báo cáo tổng kết nhiệm kỳ). Riêng đối với báo cáo chuyên đề, thực hiện theo yêu cầu của cơ quan đề nghị báo cáo.
+
+1. Thường trực Hội đồng nhân dân tỉnh tổ chức phiên họp định kỳ 02 lần/tháng để xem xét, giải quyết các công việc theo thẩm quyền. Ngoài ra, có thể họp đột xuất để kịp thời giải quyết công việc cấp bách, cần thiết thuộc thẩm quyền.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

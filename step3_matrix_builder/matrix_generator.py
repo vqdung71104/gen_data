@@ -97,11 +97,13 @@ class RuleEngine:
         ]
         if exact_zone:
             idx = (hash(document_id + zone) & 0xFFFF) % len(exact_zone)
-            return exact_zone[idx]
+            selected = [exact_zone[(idx + i) % len(exact_zone)] for i in range(3)]
+            return "\n\n".join(selected)
         topic_matches = [item["text"] for item in text_pool if item.get("topic") == topic and not item.get("zone_constraint")]
         if topic_matches:
             idx = (hash(document_id + topic) & 0xFFFF) % len(topic_matches)
-            return topic_matches[idx]
+            selected = [topic_matches[(idx + i) % len(topic_matches)] for i in range(3)]
+            return "\n\n".join(selected)
         return (
             f"{topic} phải được thực hiện theo giờ làm việc được phê duyệt, giấy phép đã lập thành văn bản, "
             "giám sát của bộ phận, và báo cáo ngay lập tức các điều kiện không an toàn."

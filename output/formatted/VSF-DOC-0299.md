@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Điều 5. Các trường hợp chưa xem xét xử lý kỷ luật.
+Doanh nghiệp quản lý, thanh lý tài sản bị tạm đình chỉ hành nghề quản lý, thanh lý tài sản trong các trường hợp sau đây:
+
+10. Gia hạn quyết định tạm đình chỉ hành nghề quản lý, thanh lý tài sản đối với Quản tài viên, doanh nghiệp quản lý, thanh lý tài sản
+
+- Trong trường hợp thời gian tạm đình chỉ đã hết mà lý do tạm đình chỉ hành nghề quản lý, thanh lý tài sản vẫn còn thì thời gian tạm đình chỉ tiếp tục được kéo dài, mỗi lần không quá 12 tháng.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt

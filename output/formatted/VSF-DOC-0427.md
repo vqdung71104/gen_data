@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Xét Tờ trình số 238/TTr-UBND ngày 30 tháng 11 năm 2020 của Ủy ban nhân dân tỉnh trình Hội đồng nhân dân tỉnh phê chuẩn Đề án tổ chức lực lượng, huấn luyện, hoạt động và bảo đảm chế độ, chính sách cho dân quân tự vệ trên địa bàn tỉnh giai đoạn 2021 - 2025; Báo cáo thẩm tra của Ban Pháp chế và ý kiến thảo luận của Đại biểu Hội đồng nhân dân tại kỳ họp.
+Nghị quyết này đã được Hội đồng nhân dân thành phố Huế khóa VIII, Kỳ họp chuyên đề lần thứ 29 thông qua ngày 25 tháng 12 năm 2025./.
+
+Điều 5. Chi rà soát hoàn thiện nội dung, thể thức, kỹ thuật trình bày các dự thảo nghị quyết của HĐND
+
+1. Rà soát hoàn thiện nội dung, thể thức, kỹ thuật trình bày các dự thảo nghị quyết của HĐND
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

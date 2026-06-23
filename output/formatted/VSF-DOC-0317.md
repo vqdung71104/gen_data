@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Xây dựng và thực hiện kế hoạch, quản lý kinh tế, tài chính và quản lý chất lượng huấn luyện an toàn vệ sinh lao động.
+1. Thường trực Hội đồng nhân dân tỉnh chỉ đạo việc phối hợp với Ban Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh lập kế hoạch tiếp xúc cử tri; đôn đốc Tổ đại biểu Hội đồng nhân dân tỉnh tổ chức cho đại biểu Hội đồng nhân dân tỉnh tiếp xúc cử tri, thu thập ý kiến, kiến nghị của cử tri; tổng hợp ý kiến, nguyện vọng của cử tri để báo cáo tại kỳ họp Hội đồng nhân dân tỉnh; theo dõi tình hình, kết quả giải quyết kiến nghị của cử tri.
+
+5. Thực hiện nhiệm vụ được phân công theo chương trình, kế hoạch công tác của Ban.
+
+a) Chương trình, kế hoạch, báo cáo hoạt động 06 tháng, hằng năm của Ban và những vấn đề khác thuộc nhiệm vụ, quyền hạn của Ban;
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

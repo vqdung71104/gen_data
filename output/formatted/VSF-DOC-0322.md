@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Định mức tiêu chuẩn doanh cụ trong Công an được phân chia theo tiêu chuẩn sử dụng doanh cụ trong nhà ở tập thể doanh trại, nhà làm việc cho các đối tượng, phòng trực ban, phòng họp, phòng giao ban, phòng khách, phòng truyền thống, phòng hỏi cung bị can, phòng văn thư, bảo mật, phòng nhà ăn, phòng học.
+- Chế độ chi phiên họp Thường trực HĐND thực hiện theo quy định tại Điều 6 của Nghị quyết này.
+
+3. Soạn thảo báo cáo tổng hợp ý kiến tiếp xúc cử tri của Tổ đại biểu HĐND phục vụ kỳ họp HĐND
+
+4. Soạn thảo báo cáo tổng hợp ý kiến cử tri của Thường trực HĐND trình tại kỳ họp HĐND
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Biên bản họp

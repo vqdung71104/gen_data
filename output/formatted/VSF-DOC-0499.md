@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-b) Đề xuất chủ đề, nhiệm vụ và phối hợp với các cơ quan chủ trì thực hiện các kế hoạch thuộc Đề án trong sản xuất, cung cấp sản phẩm, dịch vụ; tham gia tư vấn, đóng góp ý kiến cho các tài liệu, sản phẩm thông tin, tuyên truyền thuộc Đề án;
+e) Lập kế hoạch dự trù vật tư, trang thiết bị, hoá chất, sinh phẩm, thuốc của khoa;
+
+đ) Lĩnh vật tư, hoá chất, thuốc theo kế hoạch của khoa, định kỳ kiểm kê, đối chiếu các thiết bị dụng cụ trong lĩnh vực được giao;
+
+16. Tổ chức thực hiện, kiểm tra, giám sát dịch vụ công thuộc phạm vi quản lý; thẩm định, thẩm tra đề cương; kiểm tra, nghiệm thu, xác nhận kết quả thực hiện dự án và lưu trữ hồ sơ kết quả dự án trong lĩnh vực tài nguyên nước thuộc phạm vi quản lý của Bộ; tổng hợp kết quả điều tra cơ bản, quy hoạch tài nguyên nước thuộc phạm vi quản lý của Bộ; tổng hợp kết quả điều tra cơ bản, tình hình khai thác sử dụng nước do các Bộ, ngành và địa phương thực hiện.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án

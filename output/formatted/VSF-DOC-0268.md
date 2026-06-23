@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-Xây dựng kế hoạch cụ thể, tổ chức các hoạt động “đền ơn đáp nghĩa”; tu sửa, viếng nghĩa trang liệt sỹ; thăm và tặng quà các thương binh, bệnh binh, gia đình liệt sĩ, gia đình có công với nước, Mẹ Việt Nam Anh hùng,....
+7. Tiếp tục triển khai Kế hoạch “Ngày pháp luật Nước Cộng hòa Xã hội chủ nghĩa Việt Nam” năm 2014 và tuần lễ kỷ niệm “Ngày pháp luật Nước Cộng hòa Xã hội chủ nghĩa Việt Nam - 9/11”.
+
+b) Các cơ quan, tổ chức căn cứ chức năng, nhiệm vụ quản lý được giao tổ chức các hội nghị, hội thảo, xin ý kiến chuyên gia đánh giá về đề xuất các chủ đề cụ thể cần thông tin, tuyên truyền để đăng ký kế hoạch thực hiện.
+
+4. Bộ Thông tin và Truyền thông rà soát, tổng hợp kế hoạch thực hiện các mục tiêu, nhiệm vụ của Đề án và đề xuất dự toán ngân sách trung ương gửi Bộ Tài chính trước ngày 20 tháng 7 hằng năm.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Tiến độ dự án
-Kỹ thuật phần mềm chịu trách nhiệm triển khai: Ứng dụng di động VSF Pay (Mã: VSF-PRJ-2026-03, PM: Đỗ Văn Minh, Deadline: 30/06/2026).
+Kỹ thuật phần mềm chịu trách nhiệm triển khai: Nền tảng IoT thông minh (Mã: VSF-PRJ-2026-02, PM: Trần Văn An, Deadline: 31/12/2026).
 Báo cáo tiến độ hàng tuần nộp cho Nguyễn Minh Khoa trước 17h thứ Sáu. Mọi rủi ro ảnh hưởng deadline phải escalate ngay trong 24 giờ.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

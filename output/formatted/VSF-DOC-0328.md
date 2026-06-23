@@ -12,11 +12,15 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-9. Đề xuất mức độ hỗ trợ của nhà nước
+1. Phải đề cao trách nhiệm nêu gương của người đứng đầu. Không lợi dụng vị trí công tác để bổ nhiệm người thân quen; chủ động xin thôi giữ chức vụ khi nhận thấy bản thân còn hạn chế về năng lực và uy tín thấp. Tâm huyết, tận tụy, gương mẫu làm tròn chức trách, nhiệm vụ được giao; không vướng vào “tư duy nhiệm kỳ”.
+
+3. Cấu tạo ban chấp hành cần kết hợp hài hòa giữa 3 độ tuổi, cơ cấu phải trên cơ sở bảo đảm tiêu chuẩn. Những nơi cần cơ cấu ủy viên ban chấp hành, nhưng không lựa chọn được người có đủ tiêu chuẩn, điều kiện thì không gò ép giới thiệu người tham gia ban chấp hành.
+
+- Đề xuất ý kiến của mình về các ủy viên ban chấp hành đương nhiệm tiếp tục tham gia, hoặc không tiếp tục tham gia ban chấp hành khóa mới.
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Đơn tiến cử
-Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Lê Thị Bình (Mã: VSF-NV-002) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
+Người tiến cử thuộc bộ phận Kỹ thuật phần cứng đề xuất nhân sự Hoàng Thị Mai (Mã: VSF-NV-006) cho vị trí phù hợp, căn cứ vào năng lực chuyên môn và kết quả công tác trong 12 tháng gần nhất.
 Đơn tiến cử gửi về Phòng Nhân sự để tổng hợp và trình Nguyễn Minh Khoa phê duyệt.
 
 ## CHƯƠNG III. ĐIỀU KHOẢN THI HÀNH

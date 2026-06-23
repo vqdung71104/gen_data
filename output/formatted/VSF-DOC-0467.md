@@ -12,7 +12,11 @@ Căn cứ Bộ luật Lao động nước CHXHCN Việt Nam ngày 20/11/2019;
 Căn cứ Nghị định 145/2020/NĐ-CP ngày 14/12/2020 của Chính phủ;
 Căn cứ yêu cầu hoạt động của Công ty Cổ phần Công nghệ VinSmartFuture;
 
-- Thực hiện tốt thanh tra đột xuất khi phát hiện có dấu hiệu vi phạm và thanh tra các vụ việc do Chủ tịch UBND tỉnh giao, gắn hoạt động thanh tra với giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng. Từng bước đổi mới công tác thanh tra, không ngừng nâng cao hiệu quả thanh tra, phát hiện, xử lý vi phạm, bảo đảm nghiêm minh, chính xác, kịp thời, đồng thời tăng cường hoạt động đôn đốc, kiểm tra việc thực hiện các kết luận, kiến nghị, quyết định xử lý sau thanh tra, nhất là tăng tỷ lệ thu hồi tiền và tài sản do vi phạm, tiêu cực, tham nhũng.
+3. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với một trong các hành vi vi phạm sau:
+
+4. Phạt tiền từ 100.000.000 đồng đến 150.000.000 đồng đối với một trong các hành vi vi phạm sau:
+
+1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi vi phạm sau:
 
 ## CHƯƠNG II. NỘI DUNG VÀ QUY ĐỊNH CỤ THỂ
 Điều 2. Quyết định xử phạt
